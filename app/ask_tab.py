@@ -55,9 +55,18 @@ def _sources_table(srcs: list[dict]) -> pd.DataFrame:
 
 def render_ask():
     if not rag.available():
-        st.warning("The search index is missing. Run `python scripts/10_rag_index.py --out .` first "
-                   "(needs `pip install -r requirements-rag.txt`).")
-        return
+        url, sha = rag.index_source()
+        if not url:
+            st.warning("The search index is missing. Run `python scripts/10_rag_index.py --out .` first "
+                       "(needs `pip install -r requirements-rag.txt`), or set LEGMAP_INDEX_URL to a "
+                       "prebuilt index zip.")
+            return
+        try:
+            with st.spinner("Downloading the search index (about 90 MB, first visit only)..."):
+                rag.download_index(url, sha)
+        except Exception as e:  # noqa: BLE001
+            st.error(f"Could not download the search index: {e}")
+            return
     codes = _issue_codes()
 
     st.subheader("Ask about bills and lobbying, 2017-2022")

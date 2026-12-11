@@ -23,6 +23,8 @@ streamlit run app/streamlit_app.py
 
 **Ask** 탭은 로컬 검색 인덱스(약 100MB, git에 넣지 않음)가 필요합니다. `pip install -r requirements-rag.txt` 후 `python scripts/10_rag_index.py --out .`로 만듭니다(노트북 CPU로 30~60분, API 호출 없음). 문서 약 11만 개를 `BAAI/bge-small-en-v1.5`로 임베딩해 의미 검색과 키워드 검색(BM25)을 함께 하고, 두 순위를 RRF로 합칩니다. 찾은 법안에는 그래프에서 발의자와 로비 기업을 덧붙입니다. 답변을 받으려면 사용자가 탭에 자기 Claude API 키를 직접 넣어야 하며, 앱은 `.env`, 환경 변수, 로컬 로그인에서 키를 읽지 않고 키를 저장하지도 않습니다. 키가 없으면 검색 결과만 보여줍니다. 질문 하나에 Claude Sonnet 5.5는 약 $0.03, Haiku 5.5는 약 $0.002입니다.
 
+인덱스를 직접 만들지 않고, 환경 변수 `LEGMAP_INDEX_URL`, `LEGMAP_INDEX_SHA256`에 미리 만든 인덱스 zip 주소를 넣으면 처음 쓸 때 내려받습니다. `fastembed`가 설치되어 있으면 PyTorch 없이 질문을 임베딩합니다. 배포 방법은 `docs/DEPLOY.md`를 보세요.
+
 테스트: `pip install -r requirements-dev.txt` 후 `pytest`.
 
 ## 데이터

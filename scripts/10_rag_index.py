@@ -92,12 +92,28 @@ def lobby_docs() -> pd.DataFrame:
         firm=d.firm, bill_ids=d.bill_ids.fillna(""), text=text))
 
 
+def pack(root: Path):
+    import hashlib
+    import zipfile
+    src, dist = rag_dir(root), root / "dist"
+    dist.mkdir(exist_ok=True)
+    z = dist / "rag-index-v1.zip"
+    with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+        for name in ("docs.parquet", "dense.npy", "meta.json"):
+            zf.write(src / name, name)
+    print(z, round(z.stat().st_size / 2**20, 1), "MB", "sha256", hashlib.sha256(z.read_bytes()).hexdigest())
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--limit", type=int, default=0, help="index only the first N docs of each kind")
     ap.add_argument("--batch", type=int, default=64)
+    ap.add_argument("--pack", action="store_true",
+                    help="only zip the built index into dist/ for a GitHub release and print its sha256")
     a = ap.parse_args()
+    if a.pack:
+        return pack(a.out)
     t0 = time.time()
 
     bills, lobby = bill_docs(), lobby_docs()

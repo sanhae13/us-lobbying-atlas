@@ -95,6 +95,10 @@ reads a key from `.env`, environment variables or a local login, and the key is 
 Without a key the tab shows the sources only. A question costs roughly $0.03 with
 Claude Sonnet 5.5 or $0.002 with Claude Haiku 5.5.
 
+Instead of building it, you can point the app at a prebuilt index zip with the environment
+variables `LEGMAP_INDEX_URL` and `LEGMAP_INDEX_SHA256`; it is downloaded on first use. With
+`fastembed` installed the app embeds queries without PyTorch. See `docs/DEPLOY.md`.
+
 Tests: `pip install -r requirements-dev.txt; pytest`.
 
 ## Rebuild
