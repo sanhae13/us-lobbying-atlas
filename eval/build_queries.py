@@ -11,9 +11,12 @@ Sets
   E_topic             topical question; silver relevance = text matches a regex of the topic's
                       key terms, chosen so the question itself avoids those terms
 """
-import json, re
+import json
+import re
 from pathlib import Path
+
 import pandas as pd
+
 ROOT = Path(__file__).resolve().parents[1]
 W = ROOT / "eval"
 d = pd.read_parquet(ROOT / "build/rag/docs.parquet")

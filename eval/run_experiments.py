@@ -13,10 +13,9 @@ import json
 import time
 from pathlib import Path
 
+import harness as h
 import numpy as np
 import pandas as pd
-
-import harness as h
 
 OUT = h.ROOT / "eval" / "results"
 BGE_PREFIX = "Represent this sentence for searching relevant passages: "
