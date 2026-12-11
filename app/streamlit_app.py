@@ -8,9 +8,10 @@ from pathlib import Path
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+from analysis_tab import render_analysis  # noqa: E402
 from ask_tab import render_ask  # noqa: E402
 from graph_tab import render_graph  # noqa: E402
-from legmap import graph, issue_map, load, vecs  # noqa: E402
+from legmap import align, graph, issue_map, load, vecs  # noqa: E402
 from map_tab import render_map  # noqa: E402
 
 st.set_page_config(page_title="US Lobbying Atlas", layout="wide", initial_sidebar_state="collapsed")
@@ -50,35 +51,43 @@ st.caption(f"U.S. bills (115th-117th Congress) and corporate lobbying, 2017-2022
            f"placed in yearly word-vector spaces. Showing **{year}**; open the ☰ menu at the top "
            "left to change the year and read how links are made.")
 
-tab_map, tab_words, tab_graph, tab_ask, tab_data = st.tabs(
-    ["Issue map", "Words", "Graph", "Ask", "Data"])
+tab_map, tab_words, tab_graph, tab_ask, tab_analysis, tab_data = st.tabs(
+    ["Issue map", "Words", "Graph", "Ask", "Analysis", "Data"])
 
 
 @st.cache_data(show_spinner=False)
-def neighbors(y: int, word: str, k: int):
-    words, m = load.word_vectors(y)
+def neighbors(period: str, word: str, k: int):
+    words, m = align.space(period)
     return vecs.word_neighbors(words, m, word, k)
 
 
 @st.cache_data(show_spinner=False)
-def vocab(y: int):
-    words, _ = load.word_vectors(y)
+def vocab(period: str):
+    words, _ = align.space(period)
     return words.sort_values("count", ascending=False)
 
 
 with tab_words:
-    st.subheader(f"Word neighbors in {year} bill text")
-    c1, c2 = st.columns([3, 1])
-    word = c1.text_input("Word", value="pandemic")
+    quarters = align.quarterly_dir().exists()
+    c0, c1, c2 = st.columns([1, 2, 1])
+    q = c0.selectbox("Quarter", ["Whole year", "Q1", "Q2", "Q3", "Q4"] if quarters else ["Whole year"],
+                     help="Quarterly spaces are trained on one quarter's bills (663-3,300 each), so rare "
+                          "words have noisier neighbors than in the yearly space.")
+    period = str(year) if q == "Whole year" else f"{year}q{q[1]}"
+    label = str(year) if q == "Whole year" else f"{year} {q}"
+    st.subheader(f"Word neighbors in {label} bill text")
+    word = c1.text_input("Word", value="pandemic").strip().lower()
     k = c2.number_input("Neighbors", 5, 50, 15)
-    res = neighbors(year, word, int(k))
+    res = neighbors(period, word, int(k))
     if word and res.empty:
-        st.info(f"'{word}' is not in the {year} vocabulary (words appearing at least 5 times).")
+        st.info(f"'{word}' is not in the {label} vocabulary "
+                f"({'words appearing at least 5 times' if q == 'Whole year' else 'words kept: 30+ uses'}).")
     else:
         st.dataframe(res, hide_index=True, width="stretch")
-    st.caption("Cosine similarity in the 300-d Word2Vec space trained on that year's bill texts.")
-    with st.expander("Most frequent words this year"):
-        st.dataframe(vocab(year).head(200), hide_index=True, width="stretch")
+    st.caption("Cosine similarity in the 300-d Word2Vec space trained on that period's bill texts. "
+               "To follow a word across years, use the Analysis tab.")
+    with st.expander("Most frequent words in this period"):
+        st.dataframe(vocab(period).head(200), hide_index=True, width="stretch")
 
 with tab_map:
     if issue_map.coords_path().exists():
@@ -94,6 +103,9 @@ with tab_graph:
 
 with tab_ask:
     render_ask()
+
+with tab_analysis:
+    render_analysis()
 
 
 @st.cache_data(show_spinner=False)

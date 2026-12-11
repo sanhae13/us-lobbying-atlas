@@ -14,10 +14,10 @@ testpaths = ["tests"]
 
 [tool.ruff]
 line-length = 110
-extend-exclude = ["source", "raw", ".venv"]
+extend-exclude = ["source", "raw", ".venv", "notebooks"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["legmap", "map_tab", "graph_tab", "ask_tab"]
+known-first-party = ["legmap", "map_tab", "graph_tab", "ask_tab", "analysis_tab"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I"]
