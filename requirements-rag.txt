@@ -1,0 +1,5 @@
+# Ask tab: local search index (scripts/10_rag_index.py) and answers via the Claude API
+-r requirements.txt
+sentence-transformers>=3.0   # bge-small-en-v1.5 embeddings, CPU is fine
+rank-bm25>=0.2.2
+anthropic>=0.80

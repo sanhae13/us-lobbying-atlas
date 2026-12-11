@@ -1,0 +1,21 @@
+# private / local only
+PRIVATE_NOTES.md
+private_patterns.txt
+.env
+source/
+raw/
+.venv/
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# never commit raw or licensed data
+*.zip
+*.model
+*.npy
+*.pkl
+*.bin
+build/rag/

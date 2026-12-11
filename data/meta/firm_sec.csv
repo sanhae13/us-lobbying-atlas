@@ -1,0 +1,1157 @@
+firm_id,cik,sec_name,ticker,sic,sic_description,match
+F0001,,,,,,none
+F0002,1770787,"10x Genomics, Inc.",TXG,3826,Laboratory Analytical Instruments,"name, listed"
+F0003,910638,3D SYSTEMS CORP,DDD,7372,Services-Prepackaged Software,"name, listed"
+F0004,66740,3M CO,MMM,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0005,,,,,,none
+F0006,1888654,"5E Advanced Materials, Inc.",FEAM,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),"name, listed"
+F0007,1555279,908 Devices Inc.,MASS,3826,Laboratory Analytical Instruments,"name, listed"
+F0008,91142,SMITH A O CORP,AOS,3630,Household Appliances,"name, listed"
+F0009,1015739,AWARE INC /MA/,AWRE,7372,Services-Prepackaged Software,"name, listed"
+F0010,1750,AAR CORP,AIR,3720,Aircraft & Parts,"name, listed"
+F0011,1800,ABBOTT LABORATORIES,ABT,2834,Pharmaceutical Preparations,"name, listed"
+F0012,1551152,AbbVie Inc.,ABBV,2834,Pharmaceutical Preparations,"name, listed"
+F0013,,,,,,none
+F0014,,,,,,none
+F0015,,,,,,none
+F0016,934549,ACACIA RESEARCH CORP,ACTG,6794,Patent Owners & Lessors,"name, listed"
+F0017,1520697,"Acadia Healthcare Company, Inc.",ACHC,8093,"Services-Specialty Outpatient Facilities, NEC","name, listed"
+F0018,1070494,ACADIA PHARMACEUTICALS INC,ACAD,2834,Pharmaceutical Preparations,"name, listed"
+F0019,75252,ACCENDRA HEALTH INC/VA/,ACCH,5047,"Wholesale-Medical, Dental & Hospital Equipment & Supplies","name, listed"
+F0020,,,,,,none
+F0021,1138723,ACCURAY INC,ARAY,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0022,1069308,Acer Therapeutics Inc.,,2834,Pharmaceutical Preparations,name
+F0023,1711239,Acessa Health Inc.,,,,name
+F0024,935036,"ACI WORLDWIDE, INC.",ACIW,7372,Services-Prepackaged Software,"name, listed"
+F0025,1495451,"Acuity Brands Lighting, Inc.",,3640,Electric Lighting & Wiring Equipment,name
+F0026,1725255,AdaptHealth Corp.,AHCO,8082,Services-Home Health Care Services,"name, listed"
+F0027,1478320,Adaptive Biotechnologies Corp,ADPT,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0028,1368514,"ADMA BIOLOGICS, INC.",ADMA,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0029,796343,ADOBE INC.,ADBE,7372,Services-Prepackaged Software,"name, listed"
+F0030,1464545,"ADP Holdings, LTD",,,,name
+F0031,1423447,ADP TotalSource Inc,,,,name
+F0032,730464,Covista Inc.,CVSA,8200,Services-Educational Services,"name, listed"
+F0033,1604028,"ADVANCED DRAINAGE SYSTEMS, INC.",WMS,3086,Plastics Foam Products,"name, listed"
+F0034,,,,,,none
+F0035,2488,ADVANCED MICRO DEVICES INC,AMD,3674,Semiconductors & Related Devices,"name, listed"
+F0036,1673985,AdvanSix Inc.,ASIX,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers","name, listed"
+F0037,868857,AECOM,ACM,8711,Services-Engineering Services,"name, listed"
+F0038,1644880,"AECOM Technical Services, Inc.",,,,name
+F0039,1368622,AeroVironment Inc,AVAV,3721,Aircraft,"name, listed"
+F0040,874761,AES CORP,AES,4991,Cogeneration Services & Small Power Producers,"name, listed"
+F0041,1004434,"AFFILIATED MANAGERS GROUP, INC.",AMG,6282,Investment Advice,"name, listed"
+F0042,1831097,"agilon health, inc.",AGL,8090,"Services-Misc Health & Allied Services, NEC","name, listed"
+F0043,1439222,"AGIOS PHARMACEUTICALS, INC.",AGIO,2834,Pharmaceutical Preparations,"name, listed"
+F0044,1423689,AGNC Investment Corp.,AGNC,6798,Real Estate Investment Trusts,"name, listed"
+F0045,2969,"Air Products & Chemicals, Inc.",APD,2810,Industrial Inorganic Chemicals,"name, listed"
+F0046,1559720,"Airbnb, Inc.",ABNB,7340,Services-To Dwellings & Other Buildings,"name, listed"
+F0047,,,,,,none
+F0048,1086222,AKAMAI TECHNOLOGIES INC,AKAM,7389,"Services-Business Services, NEC","name, listed"
+F0049,1662524,"AKCEA THERAPEUTICS, INC.",,2834,Pharmaceutical Preparations,name
+F0050,1517022,"Akebia Therapeutics, Inc.",AKBA,2834,Pharmaceutical Preparations,"name, listed"
+F0051,819793,ALBANY INTERNATIONAL CORP /DE/,AIN,2221,"Broadwoven Fabric Mills, Man Made Fiber & Silk","first word, listed"
+F0052,915913,ALBEMARLE CORP,ALB,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers","name, listed"
+F0053,1646972,"Albertsons Companies, Inc.",ACI,5411,Retail-Grocery Stores,"name, listed"
+F0054,1362468,Allegiant Travel CO,ALGT,4512,"Air Transportation, Scheduled","name, listed"
+F0055,1578845,Allergan plc,,2834,Pharmaceutical Preparations,name
+F0056,66756,ALLETE INC,,4931,Electric & Other Services Combined,name
+F0057,2103434,AllianceBernstein (Singapore) Ltd.,,,,name
+F0058,1086600,ALLIANCE RESOURCE PARTNERS LP,ARLP,1221,Bituminous Coal & Lignite Surface Mining,"prefix, listed"
+F0059,352541,ALLIANT ENERGY CORP,LNT,4931,Electric & Other Services Combined,"name, listed"
+F0060,1178670,"ALNYLAM PHARMACEUTICALS, INC.",ALNY,2834,Pharmaceutical Preparations,"name, listed"
+F0061,1470592,"AltheaDx, Inc.",,8071,Services-Medical Laboratories,name
+F0062,1702780,"Optimum Communications, Inc.",OPTU,4841,Cable & Other Pay Television Services,"name, listed"
+F0063,764180,"ALTRIA GROUP, INC.",MO,2111,Cigarettes,"first word, listed"
+F0064,1018724,AMAZON COM INC,AMZN,5961,Retail-Catalog & Mail-Order Houses,"first word, listed"
+F0065,896262,AMEDISYS INC,,8082,Services-Home Health Care Services,name
+F0066,,,,,,none
+F0067,2011286,"Amentum Holdings, Inc.",AMTM,7389,"Services-Business Services, NEC","name, listed"
+F0068,1002910,AMEREN CORP,AEE,4931,Electric & Other Services Combined,"name, listed"
+F0069,1488139,"Ameresco, Inc.",AMRC,1700,Construction - Special Trade Contractors,"name, listed"
+F0070,6201,American Airlines Group Inc.,AAL,4512,"Air Transportation, Scheduled","name, listed"
+F0071,4904,AMERICAN ELECTRIC POWER CO INC,AEP,4911,Electric Services,"name, listed"
+F0072,4962,AMERICAN EXPRESS CO,AXP,6199,Finance Services,"name, listed"
+F0073,1092796,"SMITH & WESSON BRANDS, INC.",SWBI,3480,"Ordnance & Accessories, (No Vehicles/Guided Missiles)","name, listed"
+F0074,1201792,AMERICAN PUBLIC EDUCATION INC,APEI,8200,Services-Educational Services,"name, listed"
+F0075,1590715,American Resources Corp,AREC,1220,Silver Ores,"name, listed"
+F0076,880807,AMERICAN SUPERCONDUCTOR CORP /DE/,AMSC,3621,Motors & Generators,"name, listed"
+F0077,1053507,AMERICAN TOWER CORP /MA/,AMT,6798,Real Estate Investment Trusts,"name, listed"
+F0078,1410636,"American Water Works Company, Inc.",AWK,4941,Water Supply,"prefix, listed"
+F0079,1807166,Amesite Inc.,AMST,7372,Services-Prepackaged Software,"name, listed"
+F0080,1178879,"AMICUS THERAPEUTICS, INC.",,2834,Pharmaceutical Preparations,name
+F0081,1142750,AMN HEALTHCARE SERVICES INC,AMN,7363,Services-Help Supply Services,"prefix, listed"
+F0082,1723128,"Amneal Pharmaceuticals, Inc.",AMRX,2834,Pharmaceutical Preparations,"name, listed"
+F0083,1297184,"Amphastar Pharmaceuticals, Inc.",AMPH,2834,Pharmaceutical Preparations,"name, listed"
+F0084,,,,,,none
+F0085,1533924,Amplify Energy Corp.,AMPY,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0086,1658551,"Amylyx Pharmaceuticals, Inc.",AMLX,2834,Pharmaceutical Preparations,"name, listed"
+F0087,50104,ANDEAVOR LLC,,2911,Petroleum Refining,name
+F0088,1023024,ANI PHARMACEUTICALS INC,ANIP,2834,Pharmaceutical Preparations,"name, listed"
+F0089,1013462,ANSYS INC,,7372,Services-Prepackaged Software,name
+F0090,1304492,Anterix Inc.,ATEX,4813,Telephone Communications (No Radiotelephone),"name, listed"
+F0091,,,,,,none
+F0092,1398987,Anywhere Real Estate Inc.,,6531,Real Estate Agents & Managers (For Others),name
+F0093,6769,APACHE CORP,,1311,Crude Petroleum & Natural Gas,name
+F0094,922864,APARTMENT INVESTMENT & MANAGEMENT CO,AIV,6798,Real Estate Investment Trusts,"first word, listed"
+F0095,,,,,,none
+F0096,,,,,,none
+F0097,,,,,,none
+F0098,1441683,APPIAN CORP,APPN,7372,Services-Prepackaged Software,"name, listed"
+F0099,320193,Apple Inc.,AAPL,3571,Electronic Computers,"name, listed"
+F0100,1144879,Applied Digital Corp.,APLD,7374,Services-Computer Processing & Data Preparation,"name, listed"
+F0101,109563,APPLIED INDUSTRIAL TECHNOLOGIES INC,AIT,5080,"Wholesale-Machinery, Equipment & Supplies","name, listed"
+F0102,6951,APPLIED MATERIALS INC /DE,AMAT,3674,Semiconductors & Related Devices,"name, listed"
+F0103,896622,"APTARGROUP, INC.",ATR,3089,"Plastics Products, NEC","name, listed"
+F0104,1621832,"Aqua Metals, Inc.",AQMS,3341,Secondary Smelting & Refining of  Nonferrous Metals,"name, listed"
+F0105,1603978,AQUABOUNTY TECHNOLOGIES INC,AQB,0900,"Fishing, Hunting and Trapping","name, listed"
+F0106,1398733,"Aquestive Therapeutics, Inc.",AQST,2834,Pharmaceutical Preparations,"name, listed"
+F0107,1584509,Aramark,ARMK,5812,Retail-Eating  Places,"name, listed"
+F0108,1584509,Aramark,ARMK,5812,Retail-Eating  Places,"first word, listed"
+F0109,894405,ARCBEST CORP /TX/,ARCB,4213,Trucking (No Local),"name, listed"
+F0110,1037676,"ARCH RESOURCES, INC.",,1221,Bituminous Coal & Lignite Surface Mining,name
+F0111,1824502,Archer Aviation Inc.,ACHR,3721,Aircraft,"name, listed"
+F0112,7084,Archer-Daniels-Midland Co,ADM,2070,Fats & Oils,"name, listed"
+F0113,1739445,"Arcosa, Inc.",,3440,Fabricated Structural Metal Products,name
+F0114,1437402,"ARDELYX, INC.",ARDX,2834,Pharmaceutical Preparations,"name, listed"
+F0115,1287750,ARES CAPITAL CORP,ARCC,,,"name, listed"
+F0116,1596532,"Arista Networks, Inc.",ANET,3576,Computer Communications Equipment,"name, listed"
+F0117,1428205,"Armour Residential REIT, Inc.",ARR,6798,Real Estate Investment Trusts,"name, listed"
+F0118,,,,,,none
+F0119,1820721,"Array Technologies, Inc.",ARRY,3674,Semiconductors & Related Devices,"name, listed"
+F0120,354190,Arthur J. Gallagher & Co.,AJG,6411,"Insurance Agents, Brokers & Service","name, listed"
+F0121,354190,Arthur J. Gallagher & Co.,AJG,6411,"Insurance Agents, Brokers & Service","first word, listed"
+F0122,1350102,"Ascent Solar Technologies, Inc.",ASTI,3674,Semiconductors & Related Devices,"name, listed"
+F0123,1674862,ASHLAND INC.,ASH,5160,Wholesale-Chemicals & Allied Products,"name, listed"
+F0124,1001907,ASTROTECH Corp,ASTC,3826,Laboratory Analytical Instruments,"name, listed"
+F0125,732717,AT&T INC.,T,4813,Telephone Communications (No Radiotelephone),"name, listed"
+F0126,1604464,"Atara Biotherapeutics, Inc.",ATRA,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0127,1593899,"Atea Pharmaceuticals, Inc.",AVIR,2834,Pharmaceutical Preparations,"name, listed"
+F0128,1018963,ATI INC,ATI,3317,Steel Pipe & Tubes,"name, listed"
+F0129,1650372,Atlassian Corp,TEAM,7372,Services-Prepackaged Software,"name, listed"
+F0130,731802,ATMOS ENERGY CORP,ATO,4924,Natural Gas Distribution,"name, listed"
+F0131,879585,"ATN International, Inc.",ATNI,4813,Telephone Communications (No Radiotelephone),"name, listed"
+F0132,,,,,,none
+F0133,1488039,"ATOSSA THERAPEUTICS, INC.",ATOS,2834,Pharmaceutical Preparations,"name, listed"
+F0134,1323885,"AtriCure, Inc.",ATRC,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0135,,,,,,none
+F0136,,,,,,none
+F0137,1432435,AUGMENIX INC,,,,name
+F0138,1034670,AUTOLIV INC,ALV,3714,Motor Vehicle Parts & Accessories,"first word, listed"
+F0139,1537293,"AV Therapeutics, Inc.",,2040,Grain Mill Products,name
+F0140,8818,Avery Dennison Corp,AVY,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes),"name, listed"
+F0141,1377789,"AVIAT NETWORKS, INC.",AVNW,3663,Radio & Tv Broadcasting & Communications Equipment,"name, listed"
+F0142,1122976,AVIENT CORP,AVNT,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers","name, listed"
+F0143,723612,"AVIS BUDGET GROUP, INC.",CAR,7510,Services-Auto Rental & Leasing (No Drivers),"name, listed"
+F0144,104918,AVISTA CORP,AVA,4931,Electric & Other Services Combined,"name, listed"
+F0145,1762303,"AVITA Medical, Inc.",RCEL,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0146,,,,,,none
+F0147,805928,"Axogen, Inc.",AXGN,3845,Electromedical & Electrotherapeutic Apparatus,"name, listed"
+F0148,1069183,"AXON ENTERPRISE, INC.",AXON,3480,"Ordnance & Accessories, (No Vehicles/Guided Missiles)","name, listed"
+F0149,1464790,"BRC Group Holdings, Inc.",RILY,6282,Investment Advice,"name, listed"
+F0150,9092,BADGER METER INC,BMI,3824,Totalizing Fluid Meters & Counting Devices,"name, listed"
+F0151,1701605,Baker Hughes Co,BKR,3533,Oil & Gas Field Machinery & Equipment,"name, listed"
+F0152,1820302,"Bakkt, Inc.",BKKT,6199,Finance Services,"name, listed"
+F0153,9389,BALL Corp,BALL,3411,Metal Cans,"name, listed"
+F0154,1747079,Bally's Corp,BALY,7011,Hotels & Motels,"name, listed"
+F0155,1634117,"Barnes & Noble Education, Inc.",BNED,5940,Retail-Miscellaneous Shopping Goods Stores,"name, listed"
+F0156,701985,"Bath & Body Works, Inc.",BBWI,5990,"Retail-Retail Stores, NEC","name, listed"
+F0157,10456,BAXTER INTERNATIONAL INC,BAX,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0158,10795,BECTON DICKINSON & CO,BDX,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0159,1398805,Beam Global,BEEM,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","name, listed"
+F0160,10795,BECTON DICKINSON & CO,BDX,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0161,1130713,"NEIGHBORHOOD INTELLIGENCE, INC.",NXH,5961,Retail-Catalog & Mail-Order Houses,"name, listed"
+F0162,913142,BELDEN INC.,BDC,3357,Drawing & Insulating of  Nonferrous Wire,"name, listed"
+F0163,,,,,,none
+F0164,,,,,,none
+F0165,863436,BENCHMARK ELECTRONICS INC,BHE,3672,Printed Circuit Boards,"name, listed"
+F0166,764478,BEST BUY CO INC,BBY,5731,"Retail-Radio, Tv & Consumer Electronics Stores","name, listed"
+F0167,1655210,"BEYOND MEAT, INC.",BYND,2000,Food and Kindred Products,"name, listed"
+F0168,716629,BI INC,,7380,Services-Miscellaneous Business Services,name
+F0169,842023,BIO-TECHNE Corp,TECH,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0170,882796,BIOCRYST PHARMACEUTICALS INC,BCRX,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0171,1103021,BIODELIVERY SCIENCES INTERNATIONAL INC,,2834,Pharmaceutical Preparations,name
+F0172,,,,,,none
+F0173,875045,BIOGEN INC.,BIIB,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0174,875045,BIOGEN INC.,BIIB,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0175,1048477,BIOMARIN PHARMACEUTICAL INC,BMRN,2834,Pharmaceutical Preparations,"name, listed"
+F0176,1130464,Bright Horizon Energy Corp,HZN,4911,Electric Services,"name, listed"
+F0177,1666134,"BLACKLINE, INC.",BL,7372,Services-Prepackaged Software,"name, listed"
+F0178,1779128,"Strata Critical Medical, Inc.",SRTA,4700,Transportation Services,"name, listed"
+F0179,1835768,"Blade Urban Air Mobility, Inc.",,6770,Blank Checks,name
+F0180,1429764,Blink Energy Co.,BLNK,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","name, listed"
+F0181,1512673,"Block, Inc.",XYZ,7372,Services-Prepackaged Software,"name, listed"
+F0182,1664703,Bloom Energy Corp,BE,3620,Electrical Industrial Apparatus,"name, listed"
+F0183,1546417,"Bloomin' Brands, Inc.",BLMN,5812,Retail-Eating  Places,"name, listed"
+F0184,889468,BLUE BIRD BODY CO,,3713,Truck & Bus Bodies,name
+F0185,1823945,BLUE OWL CAPITAL INC.,OWL,6282,Investment Advice,"name, listed"
+F0186,1293971,"bluebird bio, Inc.",,2836,"Biological Products, (No Diagnostic Substances)",name
+F0187,12927,BOEING CO,BA,3721,Aircraft,"name, listed"
+F0188,908255,BORGWARNER INC,BWA,3714,Motor Vehicle Parts & Accessories,"name, listed"
+F0189,949870,BOSTON BEER CO INC,SAM,2082,Malt Beverages,"name, listed"
+F0190,885725,BOSTON SCIENTIFIC CORP,BSX,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0191,,,,,,none
+F0192,906553,BOYD GAMING CORP,BYD,7011,Hotels & Motels,"name, listed"
+F0193,790816,BRANDYWINE REALTY TRUST,BDN,6798,Real Estate Investment Trusts,"name, listed"
+F0194,,,,,,none
+F0195,,,,,,none
+F0196,,,,,,none
+F0197,78890,BRINKS CO,BCO,4731,Arrangement of  Transportation of  Freight & Cargo,"name, listed"
+F0198,1525221,Bristow Group Inc.,VTOL,4522,"Air Transportation, Nonscheduled","name, listed"
+F0199,1730168,Broadcom Inc.,AVGO,3674,Semiconductors & Related Devices,"name, listed"
+F0200,1383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",BR,7389,"Services-Business Services, NEC","name, listed"
+F0201,1009626,BROCADE COMMUNICATIONS SYSTEMS INC,,3576,Computer Communications Equipment,name
+F0202,1332349,Brookdale Senior Living Inc.,BKD,8050,Services-Nursing & Personal Care Facilities,"name, listed"
+F0203,14693,BROWN FORMAN CORP,BF-B,2080,Beverages,"name, listed"
+F0204,14930,BRUNSWICK CORP,BC,3510,Engines & Turbines,"name, listed"
+F0205,1830043,Bumble Inc.,BMBL,7370,"Services-Computer Programming, Data Processing, Etc.","first word, listed"
+F0206,1804176,"Butterfly Network, Inc.",BFLY,3844,X-Ray Apparatus & Tubes & Related Irradiation Apparatus,"name, listed"
+F0207,1486957,"BWX Technologies, Inc.",BWXT,3510,Engines & Turbines,"name, listed"
+F0208,1043277,"C. H. ROBINSON WORLDWIDE, INC.",CHRW,4731,Arrangement of  Transportation of  Freight & Cargo,"name, listed"
+F0209,9892,BARD C R INC /NJ/,,3841,Surgical & Medical Instruments & Apparatus,name
+F0210,16040,CABOT CORP,CBT,2890,Miscellaneous Chemical Products,"name, listed"
+F0211,16058,CACI INTERNATIONAL INC /DE/,CACI,7373,Services-Computer Integrated Systems Design,"name, listed"
+F0212,813672,CADENCE DESIGN SYSTEMS INC,CDNS,7372,Services-Prepackaged Software,"name, listed"
+F0213,727273,CADIZ INC,CDZI,4941,Water Supply,"name, listed"
+F0214,1590895,"Caesars Entertainment, Inc.",CZR,7011,Hotels & Motels,"first word, listed"
+F0215,1609253,California Resources Corp,CRC,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0216,927628,CAPITAL ONE FINANCIAL CORP,COF,6021,National Commercial Banks,"name, listed"
+F0217,,,,,,none
+F0218,1346830,"Tvardi Therapeutics, Inc.",TVRD,2834,Pharmaceutical Preparations,"name, listed"
+F0219,1217234,"CareDx, Inc.",CDNA,8071,Services-Medical Laboratories,"name, listed"
+F0220,17843,CARPENTER TECHNOLOGY CORP,CRS,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)","name, listed"
+F0221,1783180,CARRIER GLOBAL Corp,CARR,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,"name, listed"
+F0222,1683606,Cars.com Inc.,CARS,7374,Services-Computer Processing & Data Preparation,"name, listed"
+F0223,1060822,CARTERS INC,CRI,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,"name, listed"
+F0224,1690820,CARVANA CO.,CVNA,5500,Retail-Auto Dealers & Gasoline Stations,"name, listed"
+F0225,1369568,"CATALYST PHARMACEUTICALS, INC.",,2834,Pharmaceutical Preparations,name
+F0226,18230,CATERPILLAR INC,CAT,3531,Construction Machinery & Equip,"name, listed"
+F0227,1306830,Celanese Corp,CE,2820,"Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)","name, listed"
+F0228,1140859,"Cencora, Inc.",COR,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries","name, listed"
+F0229,,,,,,none
+F0230,949157,CENTURY ALUMINUM CO,CENX,3334,Primary Production of  Aluminum,"name, listed"
+F0231,1020214,CERUS CORP,CERS,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0232,777491,CH2M HILL COMPANIES LTD,,8711,Services-Engineering Services,name
+F0233,1100682,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",CRL,8731,Services-Commercial Physical & Biological Research,"name, listed"
+F0234,892553,CHART INDUSTRIES INC,,3443,Fabricated Plate Work (Boiler Shops),name
+F0235,1364954,"CHEGG, INC",CHGG,8200,Services-Educational Services,"name, listed"
+F0236,1627223,Chemours Co,CC,2800,Chemicals & Allied Products,"name, listed"
+F0237,3570,"Cheniere Energy, Inc.",LNG,4924,Natural Gas Distribution,"name, listed"
+F0238,19745,CHESAPEAKE UTILITIES CORP,CPK,4923,Natural Gas Transmisison & Distribution,"name, listed"
+F0239,1058090,CHIPOTLE MEXICAN GRILL INC,CMG,5812,Retail-Eating  Places,"name, listed"
+F0240,1018146,SUNBURST HOSPITALITY CORP,,7011,Hotels & Motels,name
+F0241,1108109,COMMUNITY HEALTH SYSTEMS INC,CYH,8062,"Services-General Medical & Surgical Hospitals, NEC","name, listed"
+F0242,313927,CHURCH & DWIGHT CO INC /DE/,CHD,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics","name, listed"
+F0243,20212,Churchill Downs Inc,CHDN,7948,"Services-Racing, Including Track Operation","name, listed"
+F0244,936395,CIENA CORP,CIEN,3661,Telephone & Telegraph Apparatus,"name, listed"
+F0245,1168054,CIMAREX ENERGY CO,,1311,Crude Petroleum & Natural Gas,name
+F0246,723254,CINTAS CORP,CTAS,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments","name, listed"
+F0247,,,,,,none
+F0248,1368265,Clean Energy Fuels Corp.,CLNE,4932,Gas & Other Services Combined,"name, listed"
+F0249,925491,CLEAN HARBORS ENVIRONMENTAL SERVICES INC,,4953,Refuse Systems,name
+F0250,1441236,Clearwater Paper Corp,CLW,2631,Paperboard Mills,"name, listed"
+F0251,764065,CLEVELAND-CLIFFS INC.,CLF,1000,Metal Mining,"name, listed"
+F0252,21076,CLOROX CO /DE/,CLX,2842,"Specialty Cleaning, Polishing and Sanitation Preparations","name, listed"
+F0253,,,,,,none
+F0254,1477333,"Cloudflare, Inc.",NET,7372,Services-Prepackaged Software,"name, listed"
+F0255,1102934,"CMC Materials, Inc.",,3674,Semiconductors & Related Devices,name
+F0256,811156,CMS ENERGY CORP,CMS,4931,Electric & Other Services Combined,"name, listed"
+F0257,1070412,CNX Resources Corp,CNX,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0258,21344,COCA COLA CO,KO,2080,Beverages,"name, listed"
+F0259,215466,"Coeur Mining, Inc.",CDE,1040,Gold and Silver Ores,"name, listed"
+F0260,1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,CTSH,7371,Services-Computer Programming Services,"name, listed"
+F0261,21535,COHU INC,COHU,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,"name, listed"
+F0262,21665,COLGATE PALMOLIVE CO,CL,2844,"Perfumes, Cosmetics & Other Toilet Preparations","name, listed"
+F0263,1267565,"COLLEGIUM PHARMACEUTICAL, INC",COLL,2834,Pharmaceutical Preparations,"name, listed"
+F0264,1050797,COLUMBIA SPORTSWEAR CO,COLM,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,"name, listed"
+F0265,1166691,COMCAST CORP,CMCSA,4841,Cable & Other Pay Television Services,"name, listed"
+F0266,1166691,COMCAST CORP,CMCSA,4841,Cable & Other Pay Television Services,"first word, listed"
+F0267,,,,,,none
+F0268,22444,COMMERCIAL METALS Co,CMC,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)","name, listed"
+F0269,,,,,,none
+F0270,23197,COMTECH TELECOMMUNICATIONS CORP /DE/,CMTL,3663,Radio & Tv Broadcasting & Communications Equipment,"prefix, listed"
+F0271,,,,,,none
+F0272,23217,CONAGRA BRANDS INC.,CAG,2000,Food and Kindred Products,"name, listed"
+F0273,1358071,CONCHO RESOURCES INC,,1311,Crude Petroleum & Natural Gas,name
+F0274,1677703,CONDUENT Inc,CNDT,7389,"Services-Business Services, NEC","name, listed"
+F0275,,,,,,none
+F0276,1163165,CONOCOPHILLIPS,COP,2911,Petroleum Refining,"name, listed"
+F0277,1047862,CONSOLIDATED EDISON INC,ED,4931,Electric & Other Services Combined,"prefix, listed"
+F0278,16918,"CONSTELLATION BRANDS, INC.",STZ,2080,Beverages,"name, listed"
+F0279,43920,"GREIF, INC",GEF,3412,"Metal Shipping Barrels, Drums, Kegs & Pails","name, listed"
+F0280,1704715,"Alpha Metallurgical Resources, Inc.",AMR,1221,Bituminous Coal & Lignite Surface Mining,"name, listed"
+F0281,900075,COPART INC,CPRT,5500,Retail-Auto Dealers & Gasoline Stations,"name, listed"
+F0282,1856525,"Core & Main, Inc.",CNM,5099,"Wholesale-Durable Goods, NEC","name, listed"
+F0283,1070985,"CoreCivic, Inc.",CXW,6798,Real Estate Investment Trusts,"name, listed"
+F0284,1410098,CorMedix Inc.,CRMD,2834,Pharmaceutical Preparations,"name, listed"
+F0285,1137191,EI DU PONT DE NEMOURS & CO,,,,name
+F0286,909832,COSTCO WHOLESALE CORP /NEW,COST,5331,Retail-Variety Stores,"name, listed"
+F0287,1834584,"Coupang, Inc.",CPNG,5961,Retail-Catalog & Mail-Order Houses,"name, listed"
+F0288,1651562,"Coursera, Inc.",COUR,7372,Services-Prepackaged Software,"name, listed"
+F0289,730464,Covista Inc.,CVSA,8200,Services-Educational Services,"name, listed"
+F0290,1835022,"Coya Therapeutics, Inc.",COYA,2834,Pharmaceutical Preparations,"name, listed"
+F0291,885550,CREDIT ACCEPTANCE CORP,CACC,6141,Personal Credit Institutions,"name, listed"
+F0292,1051470,CROWN CASTLE INC.,CCI,6798,Real Estate Investment Trusts,"name, listed"
+F0293,784681,CSC HOLDINGS LLC,,4841,Cable & Other Pay Television Services,name
+F0294,1646383,CSRA Inc.,,7373,Services-Computer Integrated Systems Design,name
+F0295,277948,CSX CORP,CSX,4011,"Railroads, Line-Haul Operating","name, listed"
+F0296,1087294,CUMBERLAND PHARMACEUTICALS INC,CPIX,2834,Pharmaceutical Preparations,"name, listed"
+F0297,26172,CUMMINS INC,CMI,3510,Engines & Turbines,"name, listed"
+F0298,26324,CURTISS WRIGHT CORP,CW,3590,Misc Industrial & Commercial Machinery & Equipment,"name, listed"
+F0299,,,,,,none
+F0300,313616,DANAHER CORP /DE/,DHR,3823,"Industrial Instruments For Measurement, Display, and Control","name, listed"
+F0301,916540,DARLING INGREDIENTS INC.,DAR,2070,Fats & Oils,"name, listed"
+F0302,927066,DAVITA INC.,DVA,8090,"Services-Misc Health & Allied Services, NEC","name, listed"
+F0303,27367,DAXOR CORP,DXR,,,"name, listed"
+F0304,,,,,,none
+F0305,910521,DECKERS OUTDOOR CORP,DECK,3021,Rubber & Plastics Footwear,"name, listed"
+F0306,315189,DEERE & CO,DE,3523,Farm Machinery & Equipment,"name, listed"
+F0307,1571996,Dell Technologies Inc.,DELL,3571,Electronic Computers,"name, listed"
+F0308,1948292,DELTA CORP. HOLDINGS Ltd,,4100,Local & Suburban Transit & Interurban Hwy Passenger Trans,name
+F0309,27904,"DELTA AIR LINES, INC.",DAL,4512,"Air Transportation, Scheduled","name, listed"
+F0310,945764,DENBURY INC,,1311,Crude Petroleum & Natural Gas,name
+F0311,,,,,,none
+F0312,1090012,DEVON ENERGY CORP/DE,DVN,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0313,1093557,DEXCOM INC,DXCM,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0314,1298946,DiamondRock Hospitality Co,DRH,6798,Real Estate Investment Trusts,"name, listed"
+F0315,2119322,Digimarc Corp,DMRC,7373,Services-Computer Integrated Systems Design,"name, listed"
+F0316,1297996,"DIGITAL REALTY TRUST, INC.",DLR,6798,Real Estate Investment Trusts,"name, listed"
+F0317,49754,"Dine Brands Global, Inc.",DIN,5812,Retail-Eating  Places,"name, listed"
+F0318,49754,"Dine Brands Global, Inc.",DIN,5812,Retail-Eating  Places,"name, listed"
+F0319,1466143,"Discovery Communications, LLC",,4841,Cable & Other Pay Television Services,name
+F0320,8063,ASTRONICS CORP,ATRO,3728,"Aircraft Parts & Auxiliary Equipment, NEC","name, listed"
+F0321,1261333,"DOCUSIGN, INC.",DOCU,7372,Services-Prepackaged Software,"name, listed"
+F0322,29534,DOLLAR GENERAL CORP,DG,5331,Retail-Variety Stores,"name, listed"
+F0323,1671995,"Dollar Tree Management, Inc.",,,,name
+F0324,715957,"DOMINION ENERGY, INC",D,4911,Electric Services,"name, listed"
+F0325,715957,"DOMINION ENERGY, INC",D,4911,Electric Services,"name, listed"
+F0326,29644,DONALDSON Co INC,DCI,3564,Industrial & Commercial Fans & Blowers & Air Purifing Equip,"name, listed"
+F0327,1669811,"Donnelley Financial Solutions, Inc.",DFIN,7380,Services-Miscellaneous Business Services,"name, listed"
+F0328,1792789,"DoorDash, Inc.",DASH,7389,"Services-Business Services, NEC","name, listed"
+F0329,29915,DOW CHEMICAL CO /DE/,,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers",name
+F0330,1467623,"DROPBOX, INC.",DBX,7372,Services-Prepackaged Software,"name, listed"
+F0331,1842022,"DT Midstream, Inc.",DTM,4922,Natural Gas Transmission,"name, listed"
+F0332,936340,DTE ENERGY CO,DTE,4911,Electric Services,"name, listed"
+F0333,1326160,Duke Energy CORP,DUK,4931,Electric & Other Services Combined,"name, listed"
+F0334,1666700,"DuPont de Nemours, Inc.",DD,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers","prefix, listed"
+F0335,1666700,"DuPont de Nemours, Inc.",DD,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers","name, listed"
+F0336,1666700,"DuPont de Nemours, Inc.",DD,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers","first word, listed"
+F0337,1688568,DXC Technology Co,DXC,7374,Services-Computer Processing & Data Preparation,"name, listed"
+F0338,1773383,"Dynatrace, Inc.",DT,7372,Services-Prepackaged Software,"name, listed"
+F0339,1029142,DYNAVAX TECHNOLOGIES CORP,,2834,Pharmaceutical Preparations,name
+F0340,915389,EASTMAN CHEMICAL CO,EMN,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers","name, listed"
+F0341,31235,EASTMAN KODAK CO,KODK,3861,Photographic Equipment & Supplies,"name, listed"
+F0342,1065088,EBAY INC,EBAY,7389,"Services-Business Services, NEC","name, listed"
+F0343,1415404,EchoStar CORP,ECHO,4899,"Communications Services, NEC","name, listed"
+F0344,,,,,,none
+F0345,1472091,PDS Biotechnology Corp,PDSB,2834,Pharmaceutical Preparations,"name, listed"
+F0346,1096752,EDGEWELL PERSONAL CARE Co,EPC,2844,"Perfumes, Cosmetics & Other Toilet Preparations","name, listed"
+F0347,827052,EDISON INTERNATIONAL,EIX,4911,Electric Services,"name, listed"
+F0348,1650664,"Editas Medicine, Inc.",EDIT,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0349,1099800,Edwards Lifesciences Corp,EW,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies","name, listed"
+F0350,1333493,"eHealth, Inc.",EHTH,6411,"Insurance Agents, Brokers & Service","name, listed"
+F0351,1333493,"eHealth, Inc.",EHTH,6411,"Insurance Agents, Brokers & Service","first word, listed"
+F0352,1156039,"Elevance Health, Inc.",ELV,6324,Hospital & Medical Service Plans,"name, listed"
+F0353,59478,ELI LILLY & Co,LLY,2834,Pharmaceutical Preparations,"name, listed"
+F0354,1823529,"Enact Holdings, Inc.",ACT,6411,"Insurance Agents, Brokers & Service","name, listed"
+F0355,785161,Encompass Health Corp,EHC,8060,Services-Hospitals,"name, listed"
+F0356,1084961,ENCORE CAPITAL GROUP INC,ECPG,6153,Short-Term Business Credit Institutions,"name, listed"
+F0357,1632790,"ENERGIZER HOLDINGS, INC.",ENR,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","name, listed"
+F0358,924168,"ENERGY FOCUS, INC/DE",EFOI,3640,Electric Lighting & Wiring Equipment,"name, listed"
+F0359,,,,,,none
+F0360,1289308,EnerSys,ENS,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","name, listed"
+F0361,1289308,EnerSys,ENS,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","first word, listed"
+F0362,1289308,EnerSys,ENS,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","first word, listed"
+F0363,1289308,EnerSys,ENS,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","first word, listed"
+F0364,1803737,"Enhabit, Inc.",,8082,Services-Home Health Care Services,name
+F0365,,,,,,none
+F0366,1529864,"Enova International, Inc.",ENVA,6141,Personal Credit Institutions,"name, listed"
+F0367,1582396,"ENOVA ONLINE SERVICES, INC.",,,,name
+F0368,1420800,Enovis CORP,ENOV,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies","name, listed"
+F0369,1828318,Enovix Corp,ENVX,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","name, listed"
+F0370,1463101,"Enphase Energy, Inc.",ENPH,3674,Semiconductors & Related Devices,"name, listed"
+F0371,1164863,Enpro Inc.,NPO,3050,"Gaskets, Packg & Sealg Devices & Rubber & Plastics Hose","name, listed"
+F0372,1101302,ENTEGRIS INC,ENTG,3089,"Plastics Products, NEC","name, listed"
+F0373,65984,ENTERGY CORP /DE/,ETR,4911,Electric Services,"name, listed"
+F0374,,,,,,none
+F0375,,,,,,none
+F0376,,,,,,none
+F0377,2104052,Enviri Corp,NVRI,4953,Refuse Systems,"name, listed"
+F0378,1563568,"AZIO AI HOLDINGS, INC.",AZIO,3714,Motor Vehicle Parts & Accessories,"name, listed"
+F0379,821189,EOG RESOURCES INC,EOG,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0380,33213,EQT Corp,EQT,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0381,1101239,EQUINIX INC,EQIX,6798,Real Estate Investment Trusts,"name, listed"
+F0382,1747009,Midstream Co LLC,,4922,Natural Gas Transmission,name
+F0383,1001250,ESTEE LAUDER COMPANIES INC,EL,2844,"Perfumes, Cosmetics & Other Toilet Preparations","name, listed"
+F0384,1370637,ETSY INC,ETSY,7389,"Services-Business Services, NEC","name, listed"
+F0385,1029199,"EURONET WORLDWIDE, INC.",EEFT,6099,"Functions Related To Depository Banking, NEC","name, listed"
+F0386,1475115,"Eventbrite, Inc.",,7370,"Services-Computer Programming, Data Processing, Etc.",name
+F0387,1711269,"Evergy, Inc.",EVRG,4931,Electric & Other Services Combined,"name, listed"
+F0388,1570562,"Evolus, Inc.",EOLS,2834,Pharmaceutical Preparations,"name, listed"
+F0389,1570562,"Evolus, Inc.",EOLS,2834,Pharmaceutical Preparations,"first word, listed"
+F0390,1124140,EXACT SCIENCES CORP,,8071,Services-Medical Laboratories,name
+F0391,1274737,EXAGEN INC.,XGN,8071,Services-Medical Laboratories,"name, listed"
+F0392,939767,"EXELIXIS, INC.",EXEL,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0393,1109357,EXELON CORP,EXC,4931,Electric & Other Services Combined,"name, listed"
+F0394,1168165,CONSTELLATION ENERGY GENERATION LLC,,4911,Electric Services,name
+F0395,1324424,"Expedia Group, Inc.",EXPE,4700,Transportation Services,"name, listed"
+F0396,1078271,EXTREME NETWORKS INC,EXTR,3576,Computer Communications Equipment,"name, listed"
+F0397,2115436,ExxonMobil Holdings Corp,XOM,2911,Petroleum Refining,"name, listed"
+F0398,1314102,"EyePoint, Inc.",EYPT,3826,Laboratory Analytical Instruments,"name, listed"
+F0399,1048695,"F5, INC.",FFIV,3576,Computer Communications Equipment,"name, listed"
+F0400,814547,FAIR ISAAC CORP,FICO,7389,"Services-Business Services, NEC","name, listed"
+F0401,230211,FEDERAL EXPRESS CORP,,4513,Air Courier Services,name
+F0402,1056288,"FEDERATED HERMES, INC.",FHI,6282,Investment Advice,"name, listed"
+F0403,1048911,FEDEX CORP,FDX,4513,Air Courier Services,"name, listed"
+F0404,,,,,,none
+F0405,1010286,FiberTower CORP,,4812,Radiotelephone Communications,name
+F0406,1500004,"Fidelity Information Services, LLC",,,,name
+F0407,1136893,"Fidelity National Information Services, Inc.",FIS,7389,"Services-Business Services, NEC","name, listed"
+F0408,,,,,,none
+F0409,35527,FIFTH THIRD BANCORP,FITB,6022,State Commercial Banks,"name, listed"
+F0410,846903,FIFTH THIRD BANK /TN/,,6021,National Commercial Banks,name
+F0411,,,,,,none
+F0412,1846576,"FIGS, Inc.",FIGS,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,"name, listed"
+F0413,1089063,"DICK'S SPORTING GOODS, INC.",DKS,5940,Retail-Miscellaneous Shopping Goods Stores,"name, listed"
+F0414,,,,,,none
+F0415,1472787,First American Financial Corp,FAF,6361,Title Insurance,"name, listed"
+F0416,765207,"First Bancorp, Inc /ME/",FNLC,6021,National Commercial Banks,"name, listed"
+F0417,1274494,"FIRST SOLAR, INC.",FSLR,3674,Semiconductors & Related Devices,"name, listed"
+F0418,1031296,FIRSTENERGY CORP,FE,4911,Electric Services,"name, listed"
+F0419,1637541,XPONANCE LLC,,,,name
+F0420,1124198,FLUOR CORP,FLR,1600,Heavy Construction Other Than Bldg Const - Contractors,"name, listed"
+F0421,1580560,Flywire Corp,FLYW,7389,"Services-Business Services, NEC","name, listed"
+F0422,1029388,FM SERVICES CORP,,8741,Services-Management Services,name
+F0423,37785,FMC CORP,FMC,2800,Chemicals & Allied Products,"name, listed"
+F0424,37996,FORD MOTOR CO,F,3711,Motor Vehicles & Passenger Car Bodies,"name, listed"
+F0425,1262039,"Fortinet, Inc.",FTNT,3577,"Computer Peripheral Equipment, NEC","name, listed"
+F0426,,,,,,none
+F0427,1754301,Fox Corp,FOXA,4833,Television Broadcasting Stations,"name, listed"
+F0428,,,,,,none
+F0429,38725,FRANKLIN ELECTRIC CO INC,FELE,3621,Motors & Generators,"name, listed"
+F0430,38777,FRANKLIN TEMPLETON INC,BEN,6282,Investment Advice,"name, listed"
+F0431,39020,FREQUENCY ELECTRONICS INC,FEIM,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,"name, listed"
+F0432,887936,"FTI CONSULTING, INC",FCN,8742,Services-Management Consulting Services,"name, listed"
+F0433,1680581,"Fulcrum Therapeutics, Inc.",FULC,2834,Pharmaceutical Preparations,"name, listed"
+F0434,1674930,"Fulgent Genetics, Inc.",FLGT,8071,Services-Medical Laboratories,"name, listed"
+F0435,1735707,Garrett Motion Inc.,GTX,3714,Motor Vehicle Parts & Accessories,"first word, listed"
+F0436,749251,GARTNER INC,IT,8741,Services-Management Services,"name, listed"
+F0437,40211,GATX CORP,GATX,4700,Transportation Services,"name, listed"
+F0438,,,,,,none
+F0439,40545,GENERAL ELECTRIC CO,GE,3600,Electronic & Other Electrical Equipment (No Computer Equip),"name, listed"
+F0440,,,,,,none
+F0441,40533,GENERAL DYNAMICS CORP,GD,3730,Ship & Boat Building & Repairing,"name, listed"
+F0442,40704,GENERAL MILLS INC,GIS,2040,Grain Mill Products,"name, listed"
+F0443,1467858,General Motors Co,GM,3711,Motor Vehicles & Passenger Car Bodies,"name, listed"
+F0444,923796,GEO GROUP INC,GEO,1520,General Bldg Contractors - Residential Bldgs,"name, listed"
+F0445,1392380,"Gevo, Inc.",GEVO,2860,Industrial Organic Chemicals,"name, listed"
+F0446,,,,,,none
+F0447,882095,"GILEAD SCIENCES, INC.",GILD,2836,"Biological Products, (No Diagnostic Substances)","prefix, listed"
+F0448,882095,"GILEAD SCIENCES, INC.",GILD,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0449,1653482,Gitlab Inc.,GTLB,7372,Services-Prepackaged Software,"name, listed"
+F0450,1192448,GLAUKOS Corp,GKOS,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0451,1387943,Global Companies LLC,,,,name
+F0452,1123360,GLOBAL PAYMENTS INC,GPN,7389,"Services-Business Services, NEC","name, listed"
+F0453,1434728,"Global Water Resources, Inc.",GWRS,4941,Water Supply,"name, listed"
+F0454,1366868,"Globalstar, Inc.",GSAT,4899,"Communications Services, NEC","name, listed"
+F0455,66570,MSA Safety Inc,MSA,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies","name, listed"
+F0456,1237831,GLOBUS MEDICAL INC,GMED,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0457,1609711,GoDaddy Inc.,GDDY,7373,Services-Computer Integrated Systems Design,"name, listed"
+F0458,1537054,Gogo Inc.,GOGO,4899,"Communications Services, NEC","name, listed"
+F0459,42582,GOODYEAR TIRE & RUBBER CO /OH/,GT,3011,Tires & Inner Tubes,"name, listed"
+F0460,1500435,"GoPro, Inc.",GPRO,3861,Photographic Equipment & Supplies,"name, listed"
+F0461,1699031,"GRAIL, Inc.",GRAL,8071,Services-Medical Laboratories,"name, listed"
+F0462,1005011,"GRAPHIC PACKAGING INTERNATIONAL, LLC",,2631,Paperboard Mills,name
+F0463,1372020,Great Lakes Dredge & Dock CORP,,1600,Heavy Construction Other Than Bldg Const - Contractors,name
+F0464,1386278,GREEN DOT CORP,GDOT,6199,Finance Services,"name, listed"
+F0465,1309402,Green Plains Inc.,GPRE,2860,Industrial Organic Chemicals,"name, listed"
+F0466,923120,GREENBRIER COMPANIES INC,GBX,3743,Railroad Equipment,"name, listed"
+F0467,43920,"GREIF, INC",GEF,3412,"Metal Shipping Barrels, Drums, Kegs & Pails","name, listed"
+F0468,,,,,,none
+F0469,1576280,"Guardant Health, Inc.",GH,8071,Services-Medical Laboratories,"name, listed"
+F0470,1031623,GULF ISLAND FABRICATION INC,,3440,Fabricated Structural Metal Products,name
+F0471,874499,GULFPORT ENERGY CORP,GPOR,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0472,1561894,"HA Sustainable Infrastructure Capital, Inc.",HASI,6799,"Investors, NEC","name, listed"
+F0473,1159036,"HALOZYME THERAPEUTICS, INC.",HALO,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0474,1709164,Hamilton Beach Brands Holding Co,HBB,3634,Electric Housewares & Fans,"name, listed"
+F0475,1359841,Hanesbrands Inc.,,5600,Retail-Apparel & Accessory Stores,name
+F0476,,,,,,none
+F0477,,,,,,none
+F0478,793952,"HARLEY-DAVIDSON, INC.",HOG,3751,"Motorcycles, Bicycles & Parts","name, listed"
+F0479,46080,"HASBRO, INC.",HAS,3944,"Games, Toys & Children's Vehicles (No Dolls & Bicycles)","name, listed"
+F0480,860730,"HCA Healthcare, Inc.",HCA,8062,"Services-General Medical & Surgical Hospitals, NEC","name, listed"
+F0481,846489,HCA HOSPITAL CORPORATION OF AMERICA,,8062,"Services-General Medical & Surgical Hospitals, NEC",name
+F0482,1392833,"HCA Management Services, L.P.",,,,name
+F0483,1636422,"Health Catalyst, Inc.",HCAT,7370,"Services-Computer Programming, Data Processing, Etc.","name, listed"
+F0484,1428336,"HEALTHEQUITY, INC.",HQY,7389,"Services-Business Services, NEC","name, listed"
+F0485,719413,HECLA MINING CO/DE/,HL,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),"name, listed"
+F0486,1984905,"HEICO PARTS GROUP, INC.",,,,name
+F0487,866829,"HORNBECK OFFSHORE SERVICES, INC.",HOS,1389,"Oil & Gas Field Services, NEC","name, listed"
+F0488,1000228,HENRY SCHEIN INC,HSIC,5047,"Wholesale-Medical, Dental & Hospital Equipment & Supplies","name, listed"
+F0489,818033,"HERON THERAPEUTICS, INC. /DE/",HRTX,2834,Pharmaceutical Preparations,"name, listed"
+F0490,47111,HERSHEY CO,HSY,2060,Sugar & Confectionery Products,"name, listed"
+F0491,4447,HESS CORP,,2911,Petroleum Refining,name
+F0492,1645590,Hewlett Packard Enterprise Co,HPE,3570,Computer & office Equipment,"name, listed"
+F0493,717605,HEXCEL CORP /DE/,HXL,2821,"Plastic Materials, Synth Resins & Nonvulcan Elastomers","name, listed"
+F0494,1915657,HF Sinclair Corp,DINO,4610,Pipe Lines (No Natural Gas),"name, listed"
+F0495,,,,,,none
+F0496,1417398,"Hillenbrand, Inc.",,3990,Miscellaneous Manufacturing Industries,name
+F0497,1036288,HILLMAN CO,,,,name
+F0498,1674168,Hilton Grand Vacations Inc.,HGV,7000,"Hotels, Rooming Houses, Camps & Other Lodging Places","name, listed"
+F0499,1773751,"Hims & Hers Health, Inc.",HIMS,8011,Services-Offices & Clinics of  Doctors of  Medicine,"prefix, listed"
+F0500,48287,HNI CORP,HNI,2522,Office Furniture (No Wood),"name, listed"
+F0501,859737,HOLOGIC INC,,3844,X-Ray Apparatus & Tubes & Related Irradiation Apparatus,name
+F0502,354950,"HOME DEPOT, INC.",HD,5211,Retail-Lumber & Other Building Materials Dealers,"name, listed"
+F0503,773840,HONEYWELL INTERNATIONAL INC,HON,3724,Aircraft Engines & Engine Parts,"name, listed"
+F0504,48465,HORMEL FOODS CORP /DE/,HRL,2011,Meat Packing Plants,"name, listed"
+F0505,48848,HOWMET CORP /NEW/,,3350,Rolling Drawing & Extruding of  Nonferrous Metals,name
+F0506,4281,Howmet Aerospace Inc.,HWM,3350,Rolling Drawing & Extruding of  Nonferrous Metals,"prefix, listed"
+F0507,47217,HP INC,HPQ,3570,Computer & office Equipment,"name, listed"
+F0508,12659,H&R BLOCK INC,HRB,7200,Services-Personal Services,"name, listed"
+F0509,925528,HUDSON TECHNOLOGIES INC /NY,HDSN,5080,"Wholesale-Machinery, Equipment & Supplies","name, listed"
+F0510,1501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",HII,3730,Ship & Boat Building & Repairing,"name, listed"
+F0511,1307954,Huntsman CORP,HUN,2800,Chemicals & Allied Products,"name, listed"
+F0512,1289848,Huron Consulting Group Inc.,HURN,8742,Services-Management Consulting Services,"prefix, listed"
+F0513,1828896,"Hydroid, Inc.",,,,name
+F0514,1173514,"HYSTER-YALE, INC.",HY,3537,"Industrial Trucks, Tractors, Trailors & Stackers","name, listed"
+F0515,1716583,Hyzon Motors Inc.,,3620,Electrical Industrial Apparatus,name
+F0516,1800227,People Inc,PPLI,7370,"Services-Computer Programming, Data Processing, Etc.","name, listed"
+F0517,1420720,"iBio, Inc.",IBIO,2834,Pharmaceutical Preparations,"name, listed"
+F0518,749660,ICAD INC,,3841,Surgical & Medical Instruments & Apparatus,name
+F0519,754568,ICF CORP,,4813,Telephone Communications (No Radiotelephone),name
+F0520,1057877,IDACORP INC,IDA,4911,Electric Services,"name, listed"
+F0521,874716,IDEXX LABORATORIES INC /DE,IDXX,2835,In Vitro & In Vivo Diagnostic Substances,"prefix, listed"
+F0522,1005731,IDT CORP,IDT,4813,Telephone Communications (No Radiotelephone),"name, listed"
+F0523,1779647,IFF,,,,name
+F0524,1496323,"IGM Biosciences, Inc.",,2834,Pharmaceutical Preparations,name
+F0525,1508806,SA Ignite Inc.,,,,name
+F0526,1400891,"iHeartMedia, Inc.",IHRT,4832,Radio Broadcasting Stations,"name, listed"
+F0527,49826,ILLINOIS TOOL WORKS INC,ITW,3560,General Industrial Machinery & Equipment,"name, listed"
+F0528,1110803,"ILLUMINA, INC.",ILMN,3826,Laboratory Analytical Instruments,"name, listed"
+F0529,1672619,"Enliven Therapeutics, Inc.",ELVN,2834,Pharmaceutical Preparations,"name, listed"
+F0530,1326110,"ImmunityBio, Inc.",IBRX,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0531,1472012,Immunome Inc.,IMNM,2834,Pharmaceutical Preparations,"name, listed"
+F0532,879169,INCYTE CORP,INCY,8731,Services-Commercial Physical & Biological Research,"name, listed"
+F0533,,,,,,none
+F0534,1841925,"indie Semiconductor, Inc.",INDI,3674,Semiconductors & Related Devices,"name, listed"
+F0535,1699150,Ingersoll Rand Inc.,IR,3560,General Industrial Machinery & Equipment,"name, listed"
+F0536,1653477,Ingevity Corp,NGVT,2800,Chemicals & Allied Products,"name, listed"
+F0537,720154,"Inotiv, Inc.",,8731,Services-Commercial Physical & Biological Research,name
+F0538,1055726,"INOVIO PHARMACEUTICALS, INC.",INO,2834,Pharmaceutical Preparations,"name, listed"
+F0539,1022652,INSEEGO CORP.,INSG,3669,"Communications Equipment, NEC","name, listed"
+F0540,1104506,INSMED Inc,INSM,2834,Pharmaceutical Preparations,"name, listed"
+F0541,1000753,"INSPERITY, INC.",NSP,7363,Services-Help Supply Services,"name, listed"
+F0542,1000753,"INSPERITY, INC.",NSP,7363,Services-Help Supply Services,"first word, listed"
+F0543,1145197,INSULET CORP,PODD,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0544,1114961,"Insurance Services Office, Inc.",,,,name
+F0545,1652130,"Intellia Therapeutics, Inc.",NTLA,2835,In Vitro & In Vivo Diagnostic Substances,"name, listed"
+F0546,1040896,"Intellicheck, Inc.",IDN,7372,Services-Prepackaged Software,"name, listed"
+F0547,1571949,"Intercontinental Exchange, Inc.",ICE,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services","name, listed"
+F0548,1405495,"InterDigital, Inc.",IDCC,6794,Patent Owners & Lessors,"name, listed"
+F0549,,,,,,none
+F0550,315709,INTERNATIONAL BANCSHARES CORP,IBOC,6022,State Commercial Banks,"name, listed"
+F0551,838632,INTERNATIONAL BANK OF COMMERCE /TA,,,,name
+F0552,51253,INTERNATIONAL FLAVORS & FRAGRANCES INC,IFF,2860,Industrial Organic Chemicals,"name, listed"
+F0553,51434,INTERNATIONAL PAPER CO /NEW/,IP,2621,Paper Mills,"name, listed"
+F0554,,,,,,none
+F0555,,,,,,none
+F0556,896878,INTUIT INC.,INTU,7372,Services-Prepackaged Software,"name, listed"
+F0557,1035267,INTUITIVE SURGICAL INC,ISRG,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies","name, listed"
+F0558,1687229,Invitation Homes Inc.,INVH,6510,Real Estate Operators (No Developers) & Lessors,"name, listed"
+F0559,1832038,"Invivyd, Inc.",IVVD,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0560,923877,ION MEDIA NETWORKS INC.,,4832,Radio Broadcasting Stations,name
+F0561,1824920,"IonQ, Inc.",IONQ,7373,Services-Computer Integrated Systems Design,"name, listed"
+F0562,1425205,"IOVANCE BIOTHERAPEUTICS, INC.",IOVA,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0563,1111928,IPG PHOTONICS CORP,IPGP,3674,Semiconductors & Related Devices,"name, listed"
+F0564,1388658,"iRhythm Holdings, Inc.",IRTC,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0565,1418819,Iridium Communications Inc.,IRDM,4899,"Communications Services, NEC","name, listed"
+F0566,1418819,Iridium Communications Inc.,IRDM,4899,"Communications Services, NEC","first word, listed"
+F0567,1159167,IROBOT CORP,,3630,Household Appliances,name
+F0568,1020569,IRON MOUNTAIN INC,IRM,6798,Real Estate Investment Trusts,"name, listed"
+F0569,863015,ISLE OF CAPRI CASINOS INC,,7011,Hotels & Motels,name
+F0570,,,,,,none
+F0571,91419,J M SMUCKER Co,SJM,2033,"Canned, Fruits, Veg, Preserves, Jams & Jellies","name, listed"
+F0572,898293,JABIL INC,JBL,3672,Printed Circuit Boards,"name, listed"
+F0573,52988,JACOBS SOLUTIONS INC.,J,1600,Heavy Construction Other Than Bldg Const - Contractors,"name, listed"
+F0574,52988,JACOBS SOLUTIONS INC.,J,1600,Heavy Construction Other Than Bldg Const - Contractors,"name, listed"
+F0575,,,,,,none
+F0576,,,,,,none
+F0577,1501362,"J.B. Hunt Transport, Inc.",,4210,Trucking & Courier Services (No Air),name
+F0578,,,,,,none
+F0579,1265287,JEFFERIES LLC,,,,name
+F0580,1158463,JETBLUE AIRWAYS CORP,JBLU,4512,"Air Transportation, Scheduled","name, listed"
+F0581,1433660,JBT MAREL Corp,JBTM,3550,Special Industry Machinery (No Metalworking Machinery),"name, listed"
+F0582,,,,,,none
+F0583,107140,"JOHN WILEY & SONS, INC.",WLY,2731,Books: Publishing or  Publishing & Printing,"name, listed"
+F0584,200406,JOHNSON & JOHNSON,JNJ,2834,Pharmaceutical Preparations,"name, listed"
+F0585,788329,JOHNSON OUTDOORS INC,JOUT,3949,"Sporting & Athletic Goods, NEC","name, listed"
+F0586,1043604,JUNIPER NETWORKS INC,,3576,Computer Communications Equipment,name
+F0587,1472662,"Kabbage, Inc.",,,,name
+F0588,1762239,"Kaival Brands Innovations Group, Inc.",KAVL,5960,Retail-Nonstore Retailers,"name, listed"
+F0589,1503802,Karyopharm Therapeutics Inc.,KPTIQ,2834,Pharmaceutical Preparations,"name, listed"
+F0590,1357615,"KBR, INC.",KBR,1600,Heavy Construction Other Than Bldg Const - Contractors,"name, listed"
+F0591,1264432,KCI USA INC,,,,name
+F0592,55067,KELLANOVA,,2040,Grain Mill Products,name
+F0593,55135,KELLY SERVICES INC,KELYA,7363,Services-Help Supply Services,"name, listed"
+F0594,1418135,Keurig Dr Pepper Inc.,KDP,2080,Beverages,"name, listed"
+F0595,,,,,,none
+F0596,1089877,KEYBANK NATIONAL ASSOCIATION/OH,,6021,National Commercial Banks,name
+F0597,91576,KEYCORP /NEW/,KEY,6021,National Commercial Banks,"name, listed"
+F0598,1601046,"Keysight Technologies, Inc.",KEYS,3823,"Industrial Instruments For Measurement, Display, and Control","name, listed"
+F0599,55785,KIMBERLY CLARK CORP,KMB,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes),"name, listed"
+F0600,,,,,,none
+F0601,56047,KIRBY CORP,KEX,4400,Water Transportation,"name, listed"
+F0602,319201,KLA CORP,KLAC,3827,Optical Instruments & Lenses,"name, listed"
+F0603,,,,,,none
+F0604,1399770,Kohlberg Kravis Roberts & Co. L.P.,,,,name
+F0605,1760965,"Kontoor Brands, Inc.",KTB,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments","name, listed"
+F0606,771266,KOPIN CORP,KOPN,3674,Semiconductors & Related Devices,"name, listed"
+F0607,1509991,Kosmos Energy Ltd.,KOS,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0608,1637459,Kraft Heinz Co,KHC,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties","name, listed"
+F0609,56873,KROGER CO,KR,5411,Retail-Grocery Stores,"name, listed"
+F0610,57131,LA-Z-BOY INC,LZB,2510,Household Furniture,"name, listed"
+F0611,707549,LAM RESEARCH CORP,LRCX,3559,"Special Industry Machinery, NEC","name, listed"
+F0612,1843724,"LanzaTech Global, Inc.",LNZA,2860,Industrial Organic Chemicals,"prefix, listed"
+F0613,1300514,LAS VEGAS SANDS CORP,LVS,7011,Hotels & Motels,"name, listed"
+F0614,912766,"LAUREATE EDUCATION, INC.",LAUR,8200,Services-Educational Services,"name, listed"
+F0615,1664700,"LeapYear Technologies, Inc.",,,,name
+F0616,58492,LEGGETT & PLATT INC,,2510,Household Furniture,name
+F0617,1434621,"LendingTree, Inc.",TREE,6163,Loan Brokers,"name, listed"
+F0618,1069202,LENNOX INTERNATIONAL INC,LII,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,"name, listed"
+F0619,94845,LEVI STRAUSS & CO,LEVI,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,"name, listed"
+F0620,1062822,"LEXICON PHARMACEUTICALS, INC.",LXRX,2834,Pharmaceutical Preparations,"name, listed"
+F0621,1560385,Liberty Media Corp,FWONA,4833,Television Broadcasting Stations,"name, listed"
+F0622,814586,"Lifeway Foods, Inc.",LWAY,2020,Dairy Products,"name, listed"
+F0623,1084554,LIGHTBRIDGE Corp,LTBR,2810,Industrial Inorganic Chemicals,"name, listed"
+F0624,,,,,,none
+F0625,1342423,Limoneira CO,LMNR,0100,Agricultural Production-Crops,"first word, listed"
+F0626,1286613,LINCOLN EDUCATIONAL SERVICES CORP,LINC,8200,Services-Educational Services,"name, listed"
+F0627,836157,LINDSAY CORP,LNN,3523,Farm Machinery & Equipment,"name, listed"
+F0628,836157,LINDSAY CORP,LNN,3523,Farm Machinery & Equipment,"name, listed"
+F0629,1271024,LINKEDIN CORP,,7370,"Services-Computer Programming, Data Processing, Etc.",name
+F0630,1235468,LIQUIDITY SERVICES INC,LQDT,7389,"Services-Business Services, NEC","name, listed"
+F0631,1335258,"Live Nation Entertainment, Inc.",LYV,7900,Services-Amusement & Recreation Services,"name, listed"
+F0632,1065696,LKQ CORP,LKQ,5010,Wholesale-Motor Vehicles & Motor Vehicle Parts & Supplies,"name, listed"
+F0633,936468,LOCKHEED MARTIN CORP,LMT,3760,Guided Missiles & Space Vehicles & Parts,"name, listed"
+F0634,60086,LOEWS CORP,L,6331,"Fire, Marine & Casualty Insurance","first word, listed"
+F0635,60519,LOUISIANA-PACIFIC CORP,LPX,2400,Lumber & Wood Products (No Furniture),"name, listed"
+F0636,1701758,Lovesac Co,LOVE,5712,Retail-Furniture Stores,"name, listed"
+F0637,60667,LOWES COMPANIES INC,LOW,5211,Retail-Lumber & Other Building Materials Dealers,"name, listed"
+F0638,60714,"LSB INDUSTRIES, INC.",LXU,2810,Industrial Inorganic Chemicals,"name, listed"
+F0639,,,,,,none
+F0640,,,,,,none
+F0641,1759509,"Lyft, Inc.",LYFT,7389,"Services-Business Services, NEC","name, listed"
+F0642,36270,M&T BANK CORP,MTB,6022,State Commercial Banks,"name, listed"
+F0643,,,,,,none
+F0644,794367,"Macy's, Inc.",M,5311,Retail-Department Stores,"name, listed"
+F0645,1396440,Main Street Capital CORP,MAIN,,,"name, listed"
+F0646,61986,MANITOWOC CO INC,MTW,3531,Construction Machinery & Equip,"name, listed"
+F0647,899460,MANNKIND CORP,MNKD,2834,Pharmaceutical Preparations,"name, listed"
+F0648,1510295,Marathon Petroleum Corp,MPC,2911,Petroleum Refining,"name, listed"
+F0649,,,,,,none
+F0650,62234,MARCUS CORP,MCS,7830,Services-Motion Picture Theaters,"name, listed"
+F0651,1057060,MARINEMAX INC,HZO,5531,Retail-Auto & Home Supply Stores,"name, listed"
+F0652,1278021,MARKETAXESS HOLDINGS INC,MKTX,6211,"Security Brokers, Dealers & Flotation Companies","name, listed"
+F0653,1522540,"Marqeta, Inc.",MQ,7372,Services-Prepackaged Software,"name, listed"
+F0654,1048286,MARRIOTT INTERNATIONAL INC /MD/,MAR,7011,Hotels & Motels,"name, listed"
+F0655,62709,"MARSH & MCLENNAN COMPANIES, INC.",MRSH,6411,"Insurance Agents, Brokers & Service","name, listed"
+F0656,62709,"MARSH & MCLENNAN COMPANIES, INC.",MRSH,6411,"Insurance Agents, Brokers & Service","first word, listed"
+F0657,,,,,,none
+F0658,1835632,"Marvell Technology, Inc.",MRVL,3674,Semiconductors & Related Devices,"name, listed"
+F0659,62996,MASCO CORP /DE/,MAS,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures","name, listed"
+F0660,937556,MASIMO CORP,,3845,Electromedical & Electrotherapeutic Apparatus,name
+F0661,1104657,MATERION Corp,MTRN,3460,Metal Forgings & Stampings,"name, listed"
+F0662,1104657,MATERION Corp,MTRN,3460,Metal Forgings & Stampings,"first word, listed"
+F0663,3453,"Matson, Inc.",MATX,4400,Water Transportation,"first word, listed"
+F0664,63276,MATTEL INC /DE/,MAT,3942,Dolls & Stuffed Toys,"name, listed"
+F0665,1288469,"MAXLINEAR, INC",MXL,3674,Semiconductors & Related Devices,"name, listed"
+F0666,63754,MCCORMICK & CO INC,MKC,2090,Miscellaneous Food Preparations & Kindred Products,"name, listed"
+F0667,63908,MCDONALDS CORP,MCD,5812,Retail-Eating  Places,"name, listed"
+F0668,1736804,"MCI, LC",,,,name
+F0669,927653,MCKESSON CORP,MCK,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries","name, listed"
+F0670,927653,MCKESSON CORP,MCK,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries","first word, listed"
+F0671,927653,MCKESSON CORP,MCK,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries","first word, listed"
+F0672,893949,"Pediatrix Medical Group, Inc.",MD,8060,Services-Hospitals,"name, listed"
+F0673,1390777,Bank of New York Mellon Corp,BNY,6022,State Commercial Banks,"name, listed"
+F0674,1049521,MERCURY SYSTEMS INC,MRCY,3670,Electronic Components & Accessories,"name, listed"
+F0675,856982,MERIT MEDICAL SYSTEMS INC,MMSI,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0676,810332,REPUBLIC AIRWAYS HOLDINGS INC.,RJET,4512,"Air Transportation, Scheduled","name, listed"
+F0677,1326801,"Meta Platforms, Inc.",META,7370,"Services-Computer Programming, Data Processing, Etc.","name, listed"
+F0678,,,,,,none
+F0679,1037646,METTLER TOLEDO INTERNATIONAL INC/,MTD,3826,Laboratory Analytical Instruments,"name, listed"
+F0680,789570,MGM Resorts International,MGM,7011,Hotels & Motels,"name, listed"
+F0681,835011,"SEMPREON, INC",CASK,5180,"Wholesale-Beer, Wine & Distilled Alcoholic Beverages","name, listed"
+F0682,723125,MICRON TECHNOLOGY INC,MU,3674,Semiconductors & Related Devices,"name, listed"
+F0683,,,,,,none
+F0684,789019,MICROSOFT CORP,MSFT,7372,Services-Prepackaged Software,"name, listed"
+F0685,,,,,,none
+F0686,1376339,"MIMEDX GROUP, INC.",MDXG,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0687,,,,,,none
+F0688,1049502,MKS INC,MKSI,3823,"Industrial Instruments For Measurement, Display, and Control","name, listed"
+F0689,1682852,"Moderna, Inc.",MRNA,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0690,1962626,"ModernaTX, Inc.",,,,name
+F0691,67347,"MODEXUS SOLUTIONS, INC.",MOD,3585,Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip,"name, listed"
+F0692,,,,,,none
+F0693,851968,MOHAWK INDUSTRIES INC,MHK,2273,Carpets & Rugs,"name, listed"
+F0694,24545,MOLSON COORS BEVERAGE CO,TAP,2082,Malt Beverages,"name, listed"
+F0695,24545,MOLSON COORS BEVERAGE CO,TAP,2082,Malt Beverages,"name, listed"
+F0696,1103982,"Mondelez International, Inc.",MDLZ,2000,Food and Kindred Products,"first word, listed"
+F0697,1103982,"Mondelez International, Inc.",MDLZ,2000,Food and Kindred Products,"name, listed"
+F0698,1643615,"Onterris, Inc.",ONT,8742,Services-Management Consulting Services,"name, listed"
+F0699,1059556,MOODYS CORP /DE/,MCO,7320,"Services-Consumer Credit Reporting, Collection Agencies","name, listed"
+F0700,67887,MOOG INC.,MOG-A,3590,Misc Industrial & Commercial Machinery & Equipment,"name, listed"
+F0701,68136,MORGAN STANLEY & CO. LLC,,,,name
+F0702,895421,MORGAN STANLEY,MS,6211,"Security Brokers, Dealers & Flotation Companies","name, listed"
+F0703,1289419,"Morningstar, Inc.",MORN,6282,Investment Advice,"first word, listed"
+F0704,1285785,MOSAIC CO,MOS,2870,Agricultural Chemicals,"name, listed"
+F0705,68505,"Motorola Solutions, Inc.",MSI,3663,Radio & Tv Broadcasting & Communications Equipment,"name, listed"
+F0706,1801368,MP Materials Corp. / DE,MP,1000,Metal Mining,"prefix, listed"
+F0707,,,,,,none
+F0708,66570,MSA Safety Inc,MSA,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies","name, listed"
+F0709,1408198,MSCI Inc.,MSCI,7389,"Services-Business Services, NEC","name, listed"
+F0710,,,,,,none
+F0711,1350593,"Mueller Water Products, Inc.",MWA,3490,Miscellaneous Fabricated Metal Products,"name, listed"
+F0712,717423,MURPHY OIL CORP,MUR,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0713,1573516,Murphy USA Inc.,MUSA,5500,Retail-Auto Dealers & Gasoline Stations,"name, listed"
+F0714,899923,MYRIAD GENETICS INC,MYGN,2835,In Vitro & In Vivo Diagnostic Substances,"first word, listed"
+F0715,899923,MYRIAD GENETICS INC,MYGN,2835,In Vitro & In Vivo Diagnostic Substances,"name, listed"
+F0716,789933,NACCO INDUSTRIES INC,NC,1221,Bituminous Coal & Lignite Surface Mining,"name, listed"
+F0717,1120193,"NASDAQ, INC.",NDAQ,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services","name, listed"
+F0718,1120193,"NASDAQ, INC.",NDAQ,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services","name, listed"
+F0719,1604821,"Natera, Inc.",NTRA,8071,Services-Medical Laboratories,"name, listed"
+F0720,70145,NATIONAL FUEL GAS CO,NFG,4924,Natural Gas Distribution,"name, listed"
+F0721,1021860,NOV Inc.,NOV,3533,Oil & Gas Field Machinery & Equipment,"name, listed"
+F0722,1171486,NATURAL RESOURCE PARTNERS LP,NRP,1221,Bituminous Coal & Lignite Surface Mining,"prefix, listed"
+F0723,275053,NATURES SUNSHINE PRODUCTS INC,NATR,2834,Pharmaceutical Preparations,"name, listed"
+F0724,906709,NEKTAR THERAPEUTICS,NKTR,2834,Pharmaceutical Preparations,"name, listed"
+F0725,1258602,NELNET INC,NNI,6141,Personal Credit Institutions,"name, listed"
+F0726,711377,NEOGEN CORP,NEOG,2835,In Vitro & In Vivo Diagnostic Substances,"name, listed"
+F0727,1625278,"NERDWALLET, INC.",NRDS,7374,Services-Computer Processing & Data Preparation,"name, listed"
+F0728,1002047,"NetApp, Inc.",NTAP,3572,Computer Storage Devices,"name, listed"
+F0729,1065280,NETFLIX INC,NFLX,7841,Services-Video Tape Rental,"name, listed"
+F0730,914475,NEUROCRINE BIOSCIENCES INC,NBIX,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0731,,,,,,none
+F0732,,,,,,none
+F0733,1749723,New Fortress Energy Inc.,NFE,4924,Natural Gas Distribution,"name, listed"
+F0734,356309,NEW JERSEY RESOURCES CORP,NJR,4924,Natural Gas Distribution,"name, listed"
+F0735,814453,NEWELL BRANDS INC.,NWL,3089,"Plastics Products, NEC","name, listed"
+F0736,814453,NEWELL BRANDS INC.,NWL,3089,"Plastics Products, NEC","name, listed"
+F0737,1164727,NEWMONT Corp /DE/,NEM,1040,Gold and Silver Ores,"name, listed"
+F0738,1164727,NEWMONT Corp /DE/,NEM,1040,Gold and Silver Ores,"name, listed"
+F0739,1564708,NEWS CORP,NWSA,2711,Newspapers: Publishing or  Publishing & Printing,"name, listed"
+F0740,1587987,"NewtekOne, Inc.",NEWT,6021,National Commercial Banks,"name, listed"
+F0741,1612720,NextDecade Corp,NEXT,4923,Natural Gas Transmisison & Distribution,"name, listed"
+F0742,753308,NEXTERA ENERGY INC,NEE,4911,Electric Services,"name, listed"
+F0743,1504461,NGL Energy Partners LP,NGL,4922,Natural Gas Transmission,"name, listed"
+F0744,320187,"NIKE, Inc.",NKE,3021,Rubber & Plastics Footwear,"name, listed"
+F0745,1124796,"NLIGHT, INC.",LASR,3674,Semiconductors & Related Devices,"name, listed"
+F0746,1547903,"NMI Holdings, Inc.",NMIH,6351,Surety Insurance,"name, listed"
+F0747,72331,NORDSON CORP,NDSN,3569,"General Industrial Machinery & Equipment, NEC","name, listed"
+F0748,702165,NORFOLK SOUTHERN CORP,NSC,4011,"Railroads, Line-Haul Operating","name, listed"
+F0749,875582,NORTHERN TECHNOLOGIES INTERNATIONAL CORP,NTIC,3470,"Coating, Engraving & Allied Services","name, listed"
+F0750,1133421,NORTHROP GRUMMAN CORP /DE/,NOC,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys","name, listed"
+F0751,,,,,,none
+F0752,1001385,"NWPX Infrastructure, Inc.",NWPX,3317,Steel Pipe & Tubes,"name, listed"
+F0753,1013871,"NRG ENERGY, INC.",NRG,4911,Electric Services,"name, listed"
+F0754,1021561,"NU SKIN ENTERPRISES, INC.",NUS,5122,"Wholesale-Drugs, Proprietaries & Druggists' Sundries","prefix, listed"
+F0755,73309,NUCOR CORP,NUE,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)","name, listed"
+F0756,1618732,"Nutanix, Inc.",NTNX,7372,Services-Prepackaged Software,"name, listed"
+F0757,,,,,,none
+F0758,1045810,NVIDIA CORP,NVDA,3674,Semiconductors & Related Devices,"name, listed"
+F0759,906163,NVR INC,NVR,1531,Operative Builders,"name, listed"
+F0760,,,,,,none
+F0761,1687038,"Oasis Group Holdings, Inc.",,,,name
+F0762,,,,,,none
+F0763,797468,OCCIDENTAL PETROLEUM CORP /DE/,OXY,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0764,73756,OCEANEERING INTERNATIONAL INC,OII,1389,"Oil & Gas Field Services, NEC","name, listed"
+F0765,1372299,"Ocugen, Inc.",OCGN,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0766,798528,ODYSSEY MARINE EXPLORATION INC,OMEX,4400,Water Transportation,"name, listed"
+F0767,1030469,OFG BANCORP,OFG,6022,State Commercial Banks,"name, listed"
+F0768,1021635,OGE ENERGY CORP.,OGE,4911,Electric Services,"name, listed"
+F0769,1660134,"Okta, Inc.",OKTA,7372,Services-Prepackaged Software,"name, listed"
+F0770,878927,"OLD DOMINION FREIGHT LINE, INC.",ODFL,4213,Trucking (No Local),"name, listed"
+F0771,74303,OLIN Corp,OLN,2800,Chemicals & Allied Products,"name, listed"
+F0772,,,,,,none
+F0773,,,,,,none
+F0774,1317945,"Omega Flex, Inc.",OFLX,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures","name, listed"
+F0775,1285819,OMEROS CORP,OMER,2834,Pharmaceutical Preparations,"name, listed"
+F0776,1285819,OMEROS CORP,OMER,2834,Pharmaceutical Preparations,"first word, listed"
+F0777,1587732,"ONE Gas, Inc.",OGS,4924,Natural Gas Distribution,"name, listed"
+F0778,,,,,,none
+F0779,1039684,ONEOK INC /NEW/,OKE,4923,Natural Gas Transmisison & Distribution,"name, listed"
+F0780,704532,ONTO INNOVATION INC.,ONTO,3829,"Measuring & Controlling Devices, NEC","name, listed"
+F0781,1609437,OpenDoor Labs Inc.,,,,name
+F0782,1702780,"Optimum Communications, Inc.",OPTU,4841,Cable & Other Pay Television Services,"name, listed"
+F0783,1494650,"OptiNose, Inc.",,2834,Pharmaceutical Preparations,name
+F0784,1116463,ORASURE TECHNOLOGIES INC,OSUR,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0785,866121,"Northrop Grumman Innovation Systems, Inc.",,3760,Guided Missiles & Space Vehicles & Parts,name
+F0786,1821825,Organon & Co.,OGN,2834,Pharmaceutical Preparations,"prefix, listed"
+F0787,1821825,Organon & Co.,OGN,2834,Pharmaceutical Preparations,"name, listed"
+F0788,1402829,Orion Group Holdings Inc,ORN,1600,Heavy Construction Other Than Bldg Const - Contractors,"name, listed"
+F0789,1296445,"ORMAT TECHNOLOGIES, INC.",ORA,4911,Electric Services,"first word, listed"
+F0790,1828443,Ortho Clinical Diagnostics Holdings plc,,2835,In Vitro & In Vivo Diagnostic Substances,name
+F0791,1436914,"ORTHOSENSOR, INC",,,,name
+F0792,775158,OSHKOSH CORP,OSK,3711,Motor Vehicles & Passenger Car Bodies,"name, listed"
+F0793,,,,,,none
+F0794,1816581,"Ouster, Inc.",OUST,3569,"General Industrial Machinery & Equipment, NEC","name, listed"
+F0795,1579877,OUTFRONT Media Inc.,OUT,6798,Real Estate Investment Trusts,"name, listed"
+F0796,1484612,"Outset Medical, Inc.",OM,3845,Electromedical & Electrotherapeutic Apparatus,"name, listed"
+F0797,1636651,Ovid Therapeutics Inc.,OVID,2834,Pharmaceutical Preparations,"name, listed"
+F0798,1370946,Owens Corning,OC,3290,"Abrasive, Asbestos & Misc Nonmetallic Mineral Prods","name, listed"
+F0799,1862535,Owl Rock Capital Partners LP,,,,name
+F0800,75362,PACCAR INC,PCAR,3711,Motor Vehicles & Passenger Car Bodies,"name, listed"
+F0801,1299130,"PACIFIC BIOSCIENCES OF CALIFORNIA, INC.",PACB,3826,Laboratory Analytical Instruments,"name, listed"
+F0802,,,,,,none
+F0803,75488,PACIFIC GAS & ELECTRIC Co,PCG-PE,4931,Electric & Other Services Combined,"name, listed"
+F0804,75677,PACKAGING CORP OF AMERICA,PKG,2650,Paperboard Containers & Boxes,"name, listed"
+F0805,1321655,Palantir Technologies Inc.,PLTR,7372,Services-Prepackaged Software,"name, listed"
+F0806,1327567,Palo Alto Networks Inc,PANW,3577,"Computer Peripheral Equipment, NEC","name, listed"
+F0807,1617406,Park Hotels & Resorts Inc.,PK,7011,Hotels & Motels,"name, listed"
+F0808,275880,PARSONS CORP,PSN,7373,Services-Computer Integrated Systems Design,"name, listed"
+F0809,1536372,Parsons & Whittemore Enterprises Corp.,,,,name
+F0810,275880,PARSONS CORP,PSN,7373,Services-Computer Integrated Systems Design,"first word, listed"
+F0811,,,,,,none
+F0812,723531,PAYCHEX INC,PAYX,8700,"Services-Engineering, Accounting, Research, Management","name, listed"
+F0813,1845815,Payoneer Global Inc.,PAYO,7389,"Services-Business Services, NEC","prefix, listed"
+F0814,1566011,PBF Holding Co LLC,,2911,Petroleum Refining,name
+F0815,1304492,Anterix Inc.,ATEX,4813,Telephone Communications (No Radiotelephone),"name, listed"
+F0816,1064728,PEABODY ENERGY CORP,BTU,1221,Bituminous Coal & Lignite Surface Mining,"name, listed"
+F0817,1282013,PEABODY INVESTMENTS CORP.,,,,name
+F0818,1517401,Peak Resorts Inc,,7011,Hotels & Motels,name
+F0819,893949,"Pediatrix Medical Group, Inc.",MD,8060,Services-Hospitals,"name, listed"
+F0820,1639825,"PELOTON INTERACTIVE, INC.",PTON,3949,"Sporting & Athletic Goods, NEC","name, listed"
+F0821,921738,"PENN Entertainment, Inc.",PENN,7011,Hotels & Motels,"name, listed"
+F0822,1046568,PERDOCEO EDUCATION Corp,PRDO,8200,Services-Educational Services,"name, listed"
+F0823,1618673,Performance Food Group Co,PFGC,5141,"Wholesale-Groceries, General Line","name, listed"
+F0824,,,,,,none
+F0825,891532,PERMA FIX ENVIRONMENTAL SERVICES INC,PESI,4955,Hazardous Waste Management,"name, listed"
+F0826,1658566,Permian Resources Corp,PR,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0827,1527753,"Personalis, Inc.",PSNL,8071,Services-Medical Laboratories,"name, listed"
+F0828,1783183,"Phathom Pharmaceuticals, Inc.",PHAT,2834,Pharmaceutical Preparations,"name, listed"
+F0829,1069899,PHIBRO ANIMAL HEALTH CORP,PAHC,2834,Pharmaceutical Preparations,"name, listed"
+F0830,1534701,Phillips 66,PSX,2911,Petroleum Refining,"name, listed"
+F0831,912844,"INVENT Ventures, Inc.",,3576,Computer Communications Equipment,name
+F0832,810136,PHOTRONICS INC,PLAB,3674,Semiconductors & Related Devices,"name, listed"
+F0833,1412408,"Phreesia, Inc.",PHR,7389,"Services-Business Services, NEC","name, listed"
+F0834,,,,,,none
+F0835,1728205,Piedmont Lithium Inc.,,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),name
+F0836,764622,PINNACLE WEST CAPITAL CORP,PNW,4911,Electric Services,"name, listed"
+F0837,1506293,"PINTEREST, INC.",PINS,7370,"Services-Computer Programming, Data Processing, Etc.","name, listed"
+F0838,78814,PITNEY BOWES INC /DE/,PBI,3579,"Office Machines, NEC","name, listed"
+F0839,1490402,Plains All American GP LLC,,,,name
+F0840,1070423,PLAINS ALL AMERICAN PIPELINE LP,PAA,4610,Pipe Lines (No Natural Gas),"prefix, listed"
+F0841,,,,,,none
+F0842,1637207,"Planet Fitness, Inc.",PLNT,7997,Services-Membership Sports & Recreation Clubs,"name, listed"
+F0843,1836833,Planet Labs PBC,PL,3663,Radio & Tv Broadcasting & Communications Equipment,"name, listed"
+F0844,914025,PLANTRONICS INC /CA/,,3661,Telephone & Telegraph Apparatus,name
+F0845,79114,PLAYBOY ENTERPRISES INTERNATIONAL INC,,2721,Periodicals: Publishing or  Publishing & Printing,name
+F0846,1093691,PLUG POWER INC,PLUG,3620,Electrical Industrial Apparatus,"name, listed"
+F0847,931015,Polaris Inc.,PII,3790,Miscellaneous Transportation Equipment,"name, listed"
+F0848,784977,PORTLAND GENERAL ELECTRIC CO /OR/,POR,4911,Electric Services,"name, listed"
+F0849,1530950,"Post Holdings, Inc.",POST,2040,Grain Mill Products,"name, listed"
+F0850,79879,PPG INDUSTRIES INC,PPG,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods","name, listed"
+F0851,1185348,PRA GROUP INC,PRAA,6153,Short-Term Business Credit Institutions,"name, listed"
+F0852,1577916,"Premier, Inc.",,8741,Services-Management Services,name
+F0853,1041803,PRICESMART INC,PSMT,5331,Retail-Variety Stores,"name, listed"
+F0854,1361538,Primoris Services Corp,PRIM,1623,"Water, Sewer, Pipeline, Comm & Power Line Construction","name, listed"
+F0855,1759655,"Privia Health Group, Inc.",PRVA,8000,Services-Health Services,"first word, listed"
+F0856,,,,,,none
+F0857,1588978,PROCEPT BioRobotics Corp,PRCT,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0858,80424,PROCTER & GAMBLE Co,PG,2840,"Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics","name, listed"
+F0859,,,,,,none
+F0860,,,,,,none
+F0861,1045609,"Prologis, Inc.",PLD,6798,Real Estate Investment Trusts,"name, listed"
+F0862,1045610,"Prologis, L.P.",,6500,Real Estate,name
+F0863,1287032,PROSPECT CAPITAL CORP,PSEC,,,"name, listed"
+F0864,1377121,"Protagonist Therapeutics, Inc",PTGX,2834,Pharmaceutical Preparations,"name, listed"
+F0865,735252,PSEG SERVICES CORP                                      /TA,,,,name
+F0866,857005,PTC INC.,PTC,7372,Services-Prepackaged Software,"name, listed"
+F0867,1070081,"PTC THERAPEUTICS, INC.",PTCT,2834,Pharmaceutical Preparations,"name, listed"
+F0868,788784,PUBLIC SERVICE ENTERPRISE GROUP INC,PEG,4931,Electric & Other Services Combined,"name, listed"
+F0869,81023,PUBLIC SERVICE CO OF NEW MEXICO,PNMXO,4931,Electric & Other Services Combined,"name, listed"
+F0870,1474432,"Everpure, Inc.",P,3572,Computer Storage Devices,"name, listed"
+F0871,1643953,"Purple Innovation, Inc.",PRPL,2510,Household Furniture,"name, listed"
+F0872,78239,PVH CORP. /DE/,PVH,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments","name, listed"
+F0873,1108827,"QEP RESOURCES, INC.",,1311,Crude Petroleum & Natural Gas,name
+F0874,1604778,"Qorvo, Inc.",,3674,Semiconductors & Related Devices,name
+F0875,1481792,"Quad/Graphics, Inc.",QUAD,2750,Commercial Printing,"name, listed"
+F0876,804328,QUALCOMM INC/DE,QCOM,3663,Radio & Tv Broadcasting & Communications Equipment,"name, listed"
+F0877,1423221,Quanex Building Products CORP,NX,3350,Rolling Drawing & Extruding of  Nonferrous Metals,"name, listed"
+F0878,1050915,"QUANTA SERVICES, INC.",PWR,1731,Electrical Work,"name, listed"
+F0879,1758009,Quantum Computing Inc.,QUBT,7372,Services-Prepackaged Software,"name, listed"
+F0880,,,,,,none
+F0881,1022079,QUEST DIAGNOSTICS INC,DGX,8071,Services-Medical Laboratories,"name, listed"
+F0882,1254699,"QVC Group, Inc.",QVCG,5961,Retail-Catalog & Mail-Order Houses,"name, listed"
+F0883,912603,"RADIUS RECYCLING, INC.",,5090,Wholesale-Misc Durable Goods,name
+F0884,790526,"RadNet, Inc.",RDNT,8071,Services-Medical Laboratories,"name, listed"
+F0885,1514991,AMC Global Media Inc.,AMCX,4841,Cable & Other Pay Television Services,"name, listed"
+F0886,917273,RAMBUS INC,RMBS,3674,Semiconductors & Related Devices,"name, listed"
+F0887,315852,RANGE RESOURCES CORP,RRC,1311,Crude Petroleum & Natural Gas,"name, listed"
+F0888,1380106,"RAPID MICRO BIOSYSTEMS, INC.",RPID,3826,Laboratory Analytical Instruments,"name, listed"
+F0889,1560327,"Rapid7, Inc.",RPD,7372,Services-Prepackaged Software,"name, listed"
+F0890,1597672,RAYONIER ADVANCED MATERIALS INC.,RYAM,2611,Pulp Mills,"name, listed"
+F0891,716634,READING INTERNATIONAL INC,RDI,7830,Services-Motion Picture Theaters,"name, listed"
+F0892,,,,,,none
+F0893,1653653,"Red Rock Resorts, Inc.",RRR,7011,Hotels & Motels,"name, listed"
+F0894,2016266,"Regal Beloit America, Inc.",,,,name
+F0895,872589,"REGENERON PHARMACEUTICALS, INC.",REGN,2834,Pharmaceutical Preparations,"name, listed"
+F0896,1590877,REGENXBIO Inc.,RGNX,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0897,1401565,Regions Bank,,,,name
+F0898,1281761,REGIONS FINANCIAL CORP,RF,6021,National Commercial Banks,"name, listed"
+F0899,1915467,REH Co,,,,name
+F0900,1697851,"Rekor Systems, Inc.",REKR,3669,"Communications Equipment, NEC","name, listed"
+F0901,,,,,,none
+F0902,1553643,"RELMADA THERAPEUTICS, INC.",RLMD,2834,Pharmaceutical Preparations,"name, listed"
+F0903,1534076,"Remitly, Inc.",,,,name
+F0904,704440,"KORU Medical Systems, Inc.",KRMD,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0905,1060391,"REPUBLIC SERVICES, INC.",RSG,4953,Refuse Systems,"name, listed"
+F0906,1740332,"RESIDEO TECHNOLOGIES, INC.",REZI,5072,Wholesale-Hardware,"name, listed"
+F0907,943819,RESMED INC,RMD,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0908,1438533,"Travere Therapeutics, Inc.",TVTX,2834,Pharmaceutical Preparations,"name, listed"
+F0909,1687221,"REV Group, Inc.",,3711,Motor Vehicles & Passenger Car Bodies,name
+F0910,,,,,,none
+F0911,31791,"REVVITY, INC.",RVTY,3826,Laboratory Analytical Instruments,"name, listed"
+F0912,1034842,RIGEL PHARMACEUTICALS INC,RIGL,2834,Pharmaceutical Preparations,"name, listed"
+F0913,1167419,"Riot Platforms, Inc.",RIOT,6199,Finance Services,"name, listed"
+F0914,1874178,"Rivian Automotive, Inc. / DE",RIVN,3711,Motor Vehicles & Passenger Car Bodies,"prefix, listed"
+F0915,1537332,"Rivian Automotive, Inc.",,,,name
+F0916,,,,,,none
+F0917,1783879,"Robinhood Markets, Inc.",HOOD,6211,"Security Brokers, Dealers & Flotation Companies","name, listed"
+F0918,1315098,Roblox Corp,RBLX,7372,Services-Prepackaged Software,"name, listed"
+F0919,1281895,"ROCKET PHARMACEUTICALS, INC.",RCKT,2834,Pharmaceutical Preparations,"name, listed"
+F0920,1024478,"ROCKWELL AUTOMATION, INC",ROK,3829,"Measuring & Controlling Devices, NEC","name, listed"
+F0921,1428439,"ROKU, INC",,4841,Cable & Other Pay Television Services,name
+F0922,85535,ROYAL GOLD INC,RGLD,6795,Mineral Royalty Traders,"name, listed"
+F0923,110621,RPM INTERNATIONAL INC/DE/,RPM,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods","name, listed"
+F0924,1793659,"Rush Street Interactive, Inc.",RSI,7990,Services-Miscellaneous Amusement & Recreation,"prefix, listed"
+F0925,85961,RYDER SYSTEM INC,R,7510,Services-Auto Rental & Leasing (No Drivers),"name, listed"
+F0926,1040829,"Ryman Hospitality Properties, Inc.",RHP,6798,Real Estate Investment Trusts,"name, listed"
+F0927,1597033,Sabre Corp,SABR,7370,"Services-Computer Programming, Data Processing, Etc.","name, listed"
+F0928,1597033,Sabre Corp,SABR,7370,"Services-Computer Programming, Data Processing, Etc.","first word, listed"
+F0929,1642896,Samsara Inc.,IOT,7373,Services-Computer Integrated Systems Design,"name, listed"
+F0930,1001233,"SANGAMO THERAPEUTICS, INC",SGMOQ,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F0931,897723,SANMINA CORP,SANM,3672,Printed Circuit Boards,"name, listed"
+F0932,873303,"Sarepta Therapeutics, Inc.",SRPT,2834,Pharmaceutical Preparations,"name, listed"
+F0933,754737,SCANA CORP,,4931,Electric & Other Services Combined,name
+F0934,1692063,"Schneider National, Inc.",SNDR,4213,Trucking (No Local),"name, listed"
+F0935,866729,SCHOLASTIC CORP,SCHL,2731,Books: Publishing or  Publishing & Printing,"name, listed"
+F0936,1571123,Science Applications International Corp,SAIC,7373,Services-Computer Integrated Systems Design,"name, listed"
+F0937,825542,SCOTTS MIRACLE-GRO CO,SMG,2870,Agricultural Chemicals,"name, listed"
+F0938,,,,,,none
+F0939,,,,,,none
+F0940,,,,,,none
+F0941,,,,,,none
+F0942,,,,,,none
+F0943,1032208,SEMPRA,SRE,4932,Gas & Other Services Combined,"name, listed"
+F0944,1032208,SEMPRA,SRE,4932,Gas & Other Services Combined,"name, listed"
+F0945,1592522,Sensity Systems Inc.,,,,name
+F0946,1494891,"Sensus Healthcare, Inc.",SRTS,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0947,1583708,"SentinelOne, Inc.",S,7372,Services-Prepackaged Software,"name, listed"
+F0948,1373715,"ServiceNow, Inc.",NOW,7372,Services-Prepackaged Software,"name, listed"
+F0949,1819142,SES AI Corp,SES,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","name, listed"
+F0950,1737995,"SkyAI, Inc.",SKYA,6199,Finance Services,"name, listed"
+F0951,89800,SHERWIN WILLIAMS CO,SHW,5200,"Retail-Building Materials, Hardware, Garden Supply","name, listed"
+F0952,1549346,"Shutterstock, Inc.",SSTK,7374,Services-Computer Processing & Data Preparation,"name, listed"
+F0953,743238,"SHYFT GROUP, INC.",,3531,Construction Machinery & Equip,name
+F0954,1459839,"SI-BONE, Inc.",SIBN,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0955,1010086,SIGA TECHNOLOGIES INC,SIGA,2834,Pharmaceutical Preparations,"name, listed"
+F0956,1531177,"Sight Sciences, Inc.",SGHT,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0957,,,,,,none
+F0958,1702744,Simply Good Foods Co,SMPL,2000,Food and Kindred Products,"name, listed"
+F0959,,,,,,none
+F0960,4127,"SKYWORKS SOLUTIONS, INC.",SWKS,3674,Semiconductors & Related Devices,"name, listed"
+F0961,,,,,,none
+F0962,1092796,"SMITH & WESSON BRANDS, INC.",SWBI,3480,"Ordnance & Accessories, (No Vehicles/Guided Missiles)","name, listed"
+F0963,1564408,Snap Inc,SNAP,7370,"Services-Computer Programming, Data Processing, Etc.","name, listed"
+F0964,1532099,"Social Finance, Inc.",,,,name
+F0965,1419612,"SOLAREDGE TECHNOLOGIES, INC.",SEDG,3674,Semiconductors & Related Devices,"name, listed"
+F0966,1844862,"Solid Power, Inc.",SLDP,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","name, listed"
+F0967,1964738,Solventum Corp,SOLV,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0968,1314727,Sonos Inc,SONO,3651,Household Audio & Video Equipment,"name, listed"
+F0969,1351636,"SOUNDTHINKING, INC.",,7372,Services-Prepackaged Software,name
+F0970,92122,SOUTHERN CO,SO,4911,Electric Services,"name, listed"
+F0971,92380,SOUTHWEST AIRLINES CO,LUV,4512,"Air Transportation, Scheduled","name, listed"
+F0972,743238,"SHYFT GROUP, INC.",,3531,Construction Machinery & Equip,name
+F0973,1701108,"Spero Therapeutics, Inc.",SPRO,2834,Pharmaceutical Preparations,"name, listed"
+F0974,1569345,"Sprinklr, Inc.",CXM,7372,Services-Prepackaged Software,"name, listed"
+F0975,745308,ST JOE Co,JOE,6552,Land Subdividers & Developers (No Cemeteries),"name, listed"
+F0976,203077,"ST JUDE MEDICAL, LLC",,3845,Electromedical & Electrotherapeutic Apparatus,name
+F0977,93556,"STANLEY BLACK & DECKER, INC.",SWK,3420,"Cutlery, Handtools & General Hardware","name, listed"
+F0978,829224,STARBUCKS CORP,SBUX,5810,Retail-Eating & Drinking Places,"name, listed"
+F0979,829224,STARBUCKS CORP,SBUX,5810,Retail-Eating & Drinking Places,"first word, listed"
+F0980,316206,"STARWOOD HOTELS & RESORTS WORLDWIDE, LLC",,7011,Hotels & Motels,name
+F0981,1050825,STEELCASE INC,,2522,Office Furniture (No Wood),name
+F0982,1758766,"STEM, INC.",STEM,7373,Services-Computer Integrated Systems Design,"name, listed"
+F0983,,,,,,none
+F0984,1623526,"Stoke Therapeutics, Inc.",STOK,2834,Pharmaceutical Preparations,"name, listed"
+F0985,1013934,"Strategic Education, Inc.",STRA,8200,Services-Educational Services,"name, listed"
+F0986,1157408,"Stride, Inc.",LRN,8200,Services-Educational Services,"name, listed"
+F0987,310764,STRYKER CORP,SYK,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F0988,,,,,,none
+F0989,1599298,Summit Therapeutics Inc.,SMMT,2834,Pharmaceutical Preparations,"name, listed"
+F0990,1514705,"SunCoke Energy, Inc.",SXC,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)","name, listed"
+F0991,1772695,Sunnova Energy International Inc.,,4931,Electric & Other Services Combined,name
+F0992,1469367,Sunrun Inc.,RUN,1700,Construction - Special Trade Contractors,"name, listed"
+F0993,1356576,"SUPERNUS PHARMACEUTICALS, INC.",,2834,Pharmaceutical Preparations,name
+F0994,1856485,Sylvamo Corp,SLVM,2621,Paper Mills,"first word, listed"
+F0995,1601712,Synchrony Financial,SYF,6199,Finance Services,"name, listed"
+F0996,1395937,Syndax Pharmaceuticals Inc,SNDX,2834,Pharmaceutical Preparations,"name, listed"
+F0997,883241,SYNOPSYS INC,SNPS,7372,Services-Prepackaged Software,"name, listed"
+F0998,96021,SYSCO CORP,SYY,5140,Wholesale-Groceries & Related Products,"name, listed"
+F0999,1724965,TALOS ENERGY INC.,TALO,1311,Crude Petroleum & Natural Gas,"name, listed"
+F1000,1116132,"TAPESTRY, INC.",TPR,3100,Leather & Leather Products,"name, listed"
+F1001,27419,TARGET CORP,TGT,5331,Retail-Variety Stores,"name, listed"
+F1002,1712189,Target Hospitality Corp.,TH,7000,"Hotels, Rooming Houses, Camps & Other Lodging Places","name, listed"
+F1003,,,,,,none
+F1004,1806310,"Taysha Gene Therapies, Inc.",TSHA,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F1005,96869,TEJON RANCH CO,TRC,6500,Real Estate,"name, listed"
+F1006,1477449,"Teladoc Health, Inc.",TDOC,8011,Services-Offices & Clinics of  Doctors of  Medicine,"name, listed"
+F1007,1094285,TELEDYNE TECHNOLOGIES INC,TDY,3812,"Search, Detection, Navigation, Guidance, Aeronautical Sys","name, listed"
+F1008,,,,,,none
+F1009,70318,TENET HEALTHCARE CORP,THC,8062,"Services-General Medical & Surgical Hospitals, NEC","first word, listed"
+F1010,70318,TENET HEALTHCARE CORP,THC,8062,"Services-General Medical & Surgical Hospitals, NEC","name, listed"
+F1011,816761,TERADATA CORP /DE/,TDC,7372,Services-Prepackaged Software,"name, listed"
+F1012,816761,TERADATA CORP /DE/,TDC,7372,Services-Prepackaged Software,"first word, listed"
+F1013,97210,"TERADYNE, INC",TER,3825,Instruments For Meas & Testing of  Electricity & Elec Signals,"name, listed"
+F1014,1318605,"Tesla, Inc.",TSLA,3711,Motor Vehicles & Passenger Car Bodies,"name, listed"
+F1015,1318605,"Tesla, Inc.",TSLA,3711,Motor Vehicles & Passenger Car Bodies,"name, listed"
+F1016,831641,TETRA TECH INC,TTEK,8711,Services-Engineering Services,"name, listed"
+F1017,844965,TETRA TECHNOLOGIES INC,TTI,1311,Crude Petroleum & Natural Gas,"name, listed"
+F1018,97476,TEXAS INSTRUMENTS INC,TXN,3674,Semiconductors & Related Devices,"name, listed"
+F1019,217346,TEXTRON INC,TXT,3720,Aircraft & Parts,"name, listed"
+F1020,25743,"TherapeuticsMD, Inc.",TXMD,2834,Pharmaceutical Preparations,"name, listed"
+F1021,1731348,"Tilray Brands, Inc.",TLRY,2833,Medicinal Chemicals & Botanical Products,"name, listed"
+F1022,98362,TIMKEN CO,TKR,3562,Ball & Roller Bearings,"name, listed"
+F1023,1598428,Metallus Inc.,MTUS,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)","name, listed"
+F1024,910267,TITAN PHARMACEUTICALS INC,,2836,"Biological Products, (No Diagnostic Substances)",name
+F1025,1633931,"QXO Insulation, LLC",,1700,Construction - Special Trade Contractors,name
+F1026,721683,TOTAL SYSTEM SERVICES INC,,7389,"Services-Business Services, NEC",name
+F1027,,,,,,none
+F1028,1455684,"TPI COMPOSITES, INC",,3510,Engines & Turbines,name
+F1029,916365,TRACTOR SUPPLY CO /DE/,TSCO,5200,"Retail-Building Materials, Hardware, Garden Supply","name, listed"
+F1030,1552033,TransUnion,TRU,7320,"Services-Consumer Credit Reporting, Collection Agencies","name, listed"
+F1031,1260221,TransDigm Group INC,TDG,3728,"Aircraft Parts & Auxiliary Equipment, NEC","name, listed"
+F1032,1756262,"TransMedics Group, Inc.",TMDX,3845,Electromedical & Electrotherapeutic Apparatus,"name, listed"
+F1033,1438533,"Travere Therapeutics, Inc.",TVTX,2834,Pharmaceutical Preparations,"name, listed"
+F1034,1320695,"TreeHouse Foods, Inc.",,2030,"Canned, Frozen & Preservd Fruit, Veg & Food Specialties",name
+F1035,864749,TRIMBLE INC.,TRMB,3829,"Measuring & Controlling Devices, NEC","name, listed"
+F1036,864749,TRIMBLE INC.,TRMB,3829,"Measuring & Controlling Devices, NEC","name, listed"
+F1037,937098,"TRINET GROUP, INC.",TNET,7389,"Services-Business Services, NEC","name, listed"
+F1038,937098,"TRINET GROUP, INC.",TNET,7389,"Services-Business Services, NEC","first word, listed"
+F1039,99780,TRINITY INDUSTRIES INC,TRN,3743,Railroad Equipment,"name, listed"
+F1040,1526520,"TripAdvisor, Inc.",TRIP,7370,"Services-Computer Programming, Data Processing, Etc.","name, listed"
+F1041,1021162,TRIUMPH GROUP INC,,3720,Aircraft & Parts,name
+F1042,768899,"TrueBlue, Inc.",TBI,7363,Services-Help Supply Services,"name, listed"
+F1043,1116942,TTM TECHNOLOGIES INC,TTMI,3672,Printed Circuit Boards,"name, listed"
+F1044,1290677,"Turning Point Brands, Inc.",TPB,2100,Tobacco Products,"name, listed"
+F1045,77543,TUTOR PERINI CORP,TPC,1540,General Bldg Contractors - Nonresidential Bldgs,"name, listed"
+F1046,,,,,,none
+F1047,1447669,TWILIO INC,TWLO,7372,Services-Prepackaged Software,"name, listed"
+F1048,,,,,,none
+F1049,1581280,Twist Bioscience Corp,TWST,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F1050,1467171,"Tyson Shared Services, Inc.",,,,name
+F1051,1543151,"Uber Technologies, Inc",UBER,7389,"Services-Business Services, NEC","name, listed"
+F1052,1513618,"UHS of Delaware, Inc.",,,,name
+F1053,1515673,Ultragenyx Pharmaceutical Inc.,RARE,2834,Pharmaceutical Preparations,"name, listed"
+F1054,875657,ULTRALIFE CORP,ULBI,3690,"Miscellaneous Electrical Machinery, Equipment & Supplies","name, listed"
+F1055,752642,"UMH PROPERTIES, INC.",UMH,6798,Real Estate Investment Trusts,"name, listed"
+F1056,1336917,"Under Armour, Inc.",UAA,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,"name, listed"
+F1057,100885,UNION PACIFIC CORP,UNP,4011,"Railroads, Line-Haul Operating","name, listed"
+F1058,746838,UNISYS CORP,UIS,7373,Services-Computer Integrated Systems Design,"name, listed"
+F1059,1020859,UNITED NATURAL FOODS INC,UNFI,5141,"Wholesale-Groceries, General Line","name, listed"
+F1060,1090727,UNITED PARCEL SERVICE INC,UPS,4210,Trucking & Courier Services (No Air),"name, listed"
+F1061,1067701,"UNITED RENTALS, INC.",URI,7359,"Services-Equipment Rental & Leasing, NEC","name, listed"
+F1062,1163302,UNITED STATES STEEL CORP,,3312,"Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",name
+F1063,2020795,Uniti Group Inc.,UNIT,4813,Telephone Communications (No Radiotelephone),"name, listed"
+F1064,755001,UNITIL CORP,UTL,4931,Electric & Other Services Combined,"name, listed"
+F1065,1810806,Unity Software Inc.,U,7372,Services-Prepackaged Software,"name, listed"
+F1066,,,,,,none
+F1067,102037,UNIVERSAL CORP /VA/,UVV,5150,Wholesale-Farm Product Raw Materials,"name, listed"
+F1068,101984,UNIVERSAL ELECTRONICS INC,UEIC,3651,Household Audio & Video Equipment,"name, listed"
+F1069,912767,UFP INDUSTRIES INC,UFPI,2421,"Sawmills & Planting Mills, General","name, listed"
+F1070,352915,UNIVERSAL HEALTH SERVICES INC,UHS,8062,"Services-General Medical & Surgical Hospitals, NEC","prefix, listed"
+F1071,1261654,UNIVERSAL TECHNICAL INSTITUTE INC,UTI,8200,Services-Educational Services,"name, listed"
+F1072,1090727,UNITED PARCEL SERVICE INC,UPS,4210,Trucking & Courier Services (No Air),"name, listed"
+F1073,1627475,"UPWORK, INC",UPWK,7374,Services-Computer Processing & Data Preparation,"name, listed"
+F1074,1041657,"URBAN ONE, INC.",UONE,4832,Radio Broadcasting Stations,"name, listed"
+F1075,896264,USANA HEALTH SCIENCES INC,USNA,2833,Medicinal Chemicals & Botanical Products,"name, listed"
+F1076,1035002,VALERO ENERGY CORP/TX,VLO,2911,Petroleum Refining,"prefix, listed"
+F1077,1035002,VALERO ENERGY CORP/TX,VLO,2911,Petroleum Refining,"name, listed"
+F1078,102729,VALMONT INDUSTRIES INC,VMI,3440,Fabricated Structural Metal Products,"name, listed"
+F1079,1347178,Vanda Pharmaceuticals Inc.,VNDA,2834,Pharmaceutical Preparations,"name, listed"
+F1080,1681622,Varex Imaging Corp,VREX,3679,"Electronic Components, NEC","name, listed"
+F1081,103145,VEECO INSTRUMENTS INC,VECO,3559,"Special Industry Machinery, NEC","name, listed"
+F1082,1393052,VEEVA SYSTEMS INC,VEEV,7372,Services-Prepackaged Software,"name, listed"
+F1083,740260,"Ventas, Inc.",VTR,6798,Real Estate Investment Trusts,"name, listed"
+F1084,1384101,"VERACYTE, INC.",VCYT,8071,Services-Medical Laboratories,"name, listed"
+F1085,1014473,VERISIGN INC/CA,VRSN,7371,Services-Computer Programming Services,"name, listed"
+F1086,1512059,Verizon Holdings Inc.,,,,name
+F1087,732712,VERIZON COMMUNICATIONS INC,VZ,4813,Telephone Communications (No Radiotelephone),"name, listed"
+F1088,732712,VERIZON COMMUNICATIONS INC,VZ,4813,Telephone Communications (No Radiotelephone),"first word, listed"
+F1089,1761216,Vertex Pharmaceuticals (Europe) Ltd,,,,name
+F1090,863894,VERU INC.,VERU,2834,Pharmaceutical Preparations,"name, listed"
+F1091,103379,V F CORP,VFC,2320,"Men's & Boys' Furnishgs, Work Clothg, & Allied Garments","name, listed"
+F1092,797721,VIASAT INC,VSAT,4899,"Communications Services, NEC","name, listed"
+F1093,1792044,Viatris Inc,VTRS,2834,Pharmaceutical Preparations,"name, listed"
+F1094,1856437,Victoria's Secret & Co.,VSXY,5621,Retail-Women's Clothing Stores,"name, listed"
+F1095,,,,,,none
+F1096,1706431,"Vir Biotechnology, Inc.",VIR,2836,"Biological Products, (No Diagnostic Substances)","name, listed"
+F1097,1706946,"Virgin Galactic Holdings, Inc",SPCE,4700,Transportation Services,"name, listed"
+F1098,1085243,"VirTra, Inc",VTSI,3990,Miscellaneous Manufacturing Industries,"name, listed"
+F1099,1692819,Vistra Corp.,VST,4911,Electric Services,"name, listed"
+F1100,1856031,Vivid Seats Inc.,SEAT,7990,Services-Miscellaneous Amusement & Recreation,"name, listed"
+F1101,1124610,VMWARE LLC,,7372,Services-Prepackaged Software,name
+F1102,1129260,"VOCERA COMMUNICATIONS, INC.",,3669,"Communications Equipment, NEC",name
+F1103,102752,VSE CORP,VSEC,8711,Services-Engineering Services,"name, listed"
+F1104,1396009,Vulcan Materials CO,VMC,1400,Mining & Quarrying of  Nonmetallic Minerals (No Fuels),"name, listed"
+F1105,1463972,Vuzix Corp,VUZI,3663,Radio & Tv Broadcasting & Communications Equipment,"name, listed"
+F1106,277135,"W.W. GRAINGER, INC.",GWW,5000,Wholesale-Durable Goods,"name, listed"
+F1107,879526,WABASH NATIONAL Corp,WNC,3715,Truck Trailers,"name, listed"
+F1108,943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,WAB,3743,Railroad Equipment,"name, listed"
+F1109,104169,Walmart Inc.,WMT,5331,Retail-Variety Stores,"name, listed"
+F1110,1744489,Walt Disney Co,DIS,7990,Services-Miscellaneous Amusement & Recreation,"name, listed"
+F1111,1504776,Warby Parker Inc.,WRBY,3851,Ophthalmic Goods,"name, listed"
+F1112,1691303,"WARRIOR MET COAL, INC.",HCC,1220,Silver Ores,"name, listed"
+F1113,823768,WASTE MANAGEMENT INC,WM,4953,Refuse Systems,"name, listed"
+F1114,1616707,Wayfair Inc.,W,5961,Retail-Catalog & Mail-Order Houses,"name, listed"
+F1115,783325,"WEC ENERGY GROUP, INC.",WEC,4931,Electric & Other Services Combined,"name, listed"
+F1116,,,,,,none
+F1117,105418,WEIS MARKETS INC,WMK,5411,Retail-Grocery Stores,"name, listed"
+F1118,72971,WELLS FARGO & COMPANY/MN,WFC,6021,National Commercial Banks,"name, listed"
+F1119,766704,WELLTOWER INC.,WELL,6798,Real Estate Investment Trusts,"name, listed"
+F1120,30697,Wendy's Co,WEN,5810,Retail-Eating & Drinking Places,"name, listed"
+F1121,793074,WERNER ENTERPRISES INC,WERN,4213,Trucking (No Local),"name, listed"
+F1122,929008,WESCO INTERNATIONAL INC,WCC,5063,"Wholesale-Electrical Apparatus & Equipment, Wiring Supplies ","name, listed"
+F1123,105770,WEST PHARMACEUTICAL SERVICES INC,WST,3841,Surgical & Medical Instruments & Apparatus,"name, listed"
+F1124,54507,"EVERGY KANSAS CENTRAL, INC.",,4931,Electric & Other Services Combined,name
+F1125,106040,WESTERN DIGITAL CORP,WDC,3572,Computer Storage Devices,"name, listed"
+F1126,1365135,Western Union CO,WU,7389,"Services-Business Services, NEC","name, listed"
+F1127,943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,WAB,3743,Railroad Equipment,"name, listed"
+F1128,1604665,Westlake Chemical Partners LP,WLKP,2860,Industrial Organic Chemicals,"name, listed"
+F1129,106535,WEYERHAEUSER CO,WY,6798,Real Estate Investment Trusts,"name, listed"
+F1130,106640,WHIRLPOOL CORP /DE/,WHR,3630,Household Appliances,"name, listed"
+F1131,795363,CARTER WILLIAM CO,,2300,Apparel & Other Finishd Prods of  Fabrics & Similar Matl,name
+F1132,107263,"WILLIAMS COMPANIES, INC.",WMB,4922,Natural Gas Transmission,"name, listed"
+F1133,1018164,WILLIS LEASE FINANCE CORP,WLFC,5080,"Wholesale-Machinery, Equipment & Supplies","name, listed"
+F1134,74303,OLIN Corp,OLN,2800,Chemicals & Allied Products,"name, listed"
+F1135,1751523,"WM Holding Company, LLC",,,,name
+F1136,895419,"WOLFSPEED, INC.",WOLF,3674,Semiconductors & Related Devices,"name, listed"
+F1137,110471,WOLVERINE WORLD WIDE INC /DE/,WWW,3140,"Footwear, (No Rubber)","name, listed"
+F1138,1327811,"Workday, Inc.",WDAY,7374,Services-Computer Processing & Data Preparation,"name, listed"
+F1139,1445305,WORKIVA INC,WK,7372,Services-Prepackaged Software,"name, listed"
+F1140,108516,"WORTHINGTON ENTERPRISES, INC.",WOR,3310,"Steel Works, Blast Furnaces & Rolling & Finishing Mills","name, listed"
+F1141,1518832,"WPX ENERGY, INC.",,1311,Crude Petroleum & Natural Gas,name
+F1142,1722684,"WYNDHAM HOTELS & RESORTS, INC.",WH,7011,Hotels & Motels,"name, listed"
+F1143,1174922,WYNN RESORTS LTD,WYNN,7011,Hotels & Motels,"name, listed"
+F1144,,,,,,none
+F1145,1083220,"XCel Brands, Inc.",XELB,6794,Patent Owners & Lessors,"name, listed"
+F1146,72903,XCEL ENERGY INC,XEL,4931,Electric & Other Services Combined,"name, listed"
+F1147,1166003,"XPO, Inc.",XPO,4700,Transportation Services,"name, listed"
+F1148,1524472,Xylem Inc.,XYL,3561,Pumps & Pumping Equipment,"name, listed"
+F1149,1345016,YELP INC,YELP,7200,Services-Personal Services,"name, listed"
+F1150,1041061,YUM BRANDS INC,YUM,5812,Retail-Eating  Places,"name, listed"
+F1151,1673358,"Yum China Holdings, Inc.",YUMC,5812,Retail-Eating  Places,"name, listed"
+F1152,,,,,,none
+F1153,877212,ZEBRA TECHNOLOGIES CORP,ZBRA,3560,General Industrial Machinery & Equipment,"name, listed"
+F1154,1617640,"ZILLOW GROUP, INC.",ZG,7389,"Services-Business Services, NEC","name, listed"
+F1155,1555280,Zoetis Inc.,ZTS,2834,Pharmaceutical Preparations,"name, listed"
+F1156,1713683,"Zscaler, Inc.",ZS,7371,Services-Computer Programming Services,"name, listed"

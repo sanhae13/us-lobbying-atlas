@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8
+ruff>=0.6
+# only for rebuilding data/ from the original project (scripts 01-07)
+gensim>=4.3
+openpyxl
+umap-learn>=0.6   # step 08 only (map coordinates)

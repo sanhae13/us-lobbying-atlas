@@ -1,0 +1,1719 @@
+bioguide_id,name,last_name,party,state,chamber,congress
+P000613,"Rep. Panetta, Jimmy [D-CA-20]",Panetta,D,CA,house,115
+V000129,"Rep. Valadao, David G. [R-CA-21]",Valadao,R,CA,house,115
+D000612,"Rep. Denham, Jeff [R-CA-10]",Denham,R,CA,house,115
+C001094,"Rep. Cook, Paul [R-CA-8]",Cook,R,CA,house,115
+M001190,"Rep. Mullin, Markwayne [R-OK-2]",Mullin,R,OK,house,115
+A000372,"Rep. Allen, Rick W. [R-GA-12]",Allen,R,GA,house,115
+B001250,"Rep. Bishop, Rob [R-UT-1]",Bishop,R,UT,house,115
+C001053,"Rep. Cole, Tom [R-OK-4]",Cole,R,OK,house,115
+F000448,"Rep. Franks, Trent [R-AZ-8]",Franks,R,AZ,house,115
+G000565,"Rep. Gosar, Paul A. [R-AZ-4]",Gosar,R,AZ,house,115
+L000584,"Rep. Love, Mia B. [R-UT-4]",Love,R,UT,house,115
+L000491,"Rep. Lucas, Frank D. [R-OK-3]",Lucas,R,OK,house,115
+P000601,"Rep. Palazzo, Steven M. [R-MS-4]",Palazzo,R,MS,house,115
+R000604,"Rep. Russell, Steve [R-OK-5]",Russell,R,OK,house,115
+W000821,"Rep. Westerman, Bruce [R-AR-4]",Westerman,R,AR,house,115
+M001177,"Rep. McClintock, Tom [R-CA-4]",Mcclintock,R,CA,house,115
+C001076,"Rep. Chaffetz, Jason [R-UT-3]",Chaffetz,R,UT,house,115
+Y000065,"Rep. Yoho, Ted S. [R-FL-3]",Yoho,R,FL,house,115
+S001195,"Rep. Smith, Jason [R-MO-8]",Smith,R,MO,house,115
+L000583,"Rep. Loudermilk, Barry [R-GA-11]",Loudermilk,R,GA,house,115
+S000244,"Rep. Sensenbrenner, F. James, Jr. [R-WI-5]",Sensenbrenner,R,WI,house,115
+H001045,"Rep. Harper, Gregg [R-MS-3]",Harper,R,MS,house,115
+G000580,"Rep. Garrett, Thomas A., Jr. [R-VA-5]",Garrett,R,VA,house,115
+B001289,"Rep. Byrne, Bradley [R-AL-1]",Byrne,R,AL,house,115
+K000388,"Rep. Kelly, Trent [R-MS-1]",Kelly,R,MS,house,115
+G000576,"Rep. Grothman, Glenn [R-WI-6]",Grothman,R,WI,house,115
+Y000033,"Rep. Young, Don [R-AK-At Large]",Young,R,AK,house,115
+C001112,"Rep. Carbajal, Salud O. [D-CA-24]",Carbajal,D,CA,house,115
+E000293,"Rep. Esty, Elizabeth H. [D-CT-5]",Esty,D,CT,house,115
+B001292,"Rep. Beyer, Donald S., Jr. [D-VA-8]",Beyer,D,VA,house,115
+D000623,"Rep. DeSaulnier, Mark [D-CA-11]",Desaulnier,D,CA,house,115
+B001304,"Rep. Brown, Anthony G. [D-MD-4]",Brown,D,MD,house,115
+K000385,"Rep. Kelly, Robin L. [D-IL-2]",Kelly,D,IL,house,115
+T000460,"Rep. Thompson, Mike [D-CA-5]",Thompson,D,CA,house,115
+W000822,"Rep. Watson Coleman, Bonnie [D-NJ-12]",Watson Coleman,D,NJ,house,115
+R000606,"Rep. Raskin, Jamie [D-MD-8]",Raskin,D,MD,house,115
+G000551,"Rep. Grijalva, Raúl M. [D-AZ-3]",Grijalva,D,AZ,house,115
+B000574,"Rep. Blumenauer, Earl [D-OR-3]",Blumenauer,D,OR,house,115
+E000296,"Rep. Evans, Dwight [D-PA-2]",Evans,D,PA,house,115
+D000598,"Rep. Davis, Susan A. [D-CA-53]",Davis,D,CA,house,115
+S001201,"Rep. Suozzi, Thomas R. [D-NY-3]",Suozzi,D,NY,house,115
+K000389,"Rep. Khanna, Ro [D-CA-17]",Khanna,D,CA,house,115
+C001084,"Rep. Cicilline, David N. [D-RI-1]",Cicilline,D,RI,house,115
+S000185,"Rep. Scott, Robert C. ""Bobby"" [D-VA-3]",Scott,D,VA,house,115
+P000593,"Rep. Perlmutter, Ed [D-CO-7]",Perlmutter,D,CO,house,115
+G000585,"Rep. Gomez, Jimmy [D-CA-34]",Gomez,D,CA,house,115
+D000627,"Rep. Demings, Val Butler [D-FL-10]",Demings,D,FL,house,115
+S001175,"Rep. Speier, Jackie [D-CA-14]",Speier,D,CA,house,115
+S001193,"Rep. Swalwell, Eric [D-CA-15]",Swalwell,D,CA,house,115
+G000574,"Rep. Gallego, Ruben [D-AZ-7]",Gallego,D,AZ,house,115
+N000127,"Rep. Nolan, Richard M. [D-MN-8]",Nolan,D,MN,house,115
+P000523,"Rep. Price, David E. [D-NC-4]",Price,D,NC,house,115
+H001068,"Rep. Huffman, Jared [D-CA-2]",Huffman,D,CA,house,115
+L000397,"Rep. Lofgren, Zoe [D-CA-19]",Lofgren,D,CA,house,115
+J000032,"Rep. Jackson Lee, Sheila [D-TX-18]",Jackson Lee,D,TX,house,115
+N000179,"Rep. Napolitano, Grace F. [D-CA-32]",Napolitano,D,CA,house,115
+L000480,"Rep. Lowey, Nita M. [D-NY-17]",Lowey,D,NY,house,115
+D000216,"Rep. DeLauro, Rosa L. [D-CT-3]",Delauro,D,CT,house,115
+J000126,"Rep. Johnson, Eddie Bernice [D-TX-30]",Johnson,D,TX,house,115
+R000602,"Rep. Rice, Kathleen M. [D-NY-4]",Rice,D,NY,house,115
+B001303,"Rep. Blunt Rochester, Lisa [D-DE-At Large]",Blunt Rochester,D,DE,house,115
+W000797,"Rep. Wasserman Schultz, Debbie [D-FL-23]",Wasserman Schultz,D,FL,house,115
+H000324,"Rep. Hastings, Alcee L. [D-FL-20]",Hastings,D,FL,house,115
+E000179,"Rep. Engel, Eliot L. [D-NY-16]",Engel,D,NY,house,115
+N000002,"Rep. Nadler, Jerrold [D-NY-10]",Nadler,D,NY,house,115
+L000579,"Rep. Lowenthal, Alan S. [D-CA-47]",Lowenthal,D,CA,house,115
+T000474,"Rep. Torres, Norma J. [D-CA-35]",Torres,D,CA,house,115
+M001163,"Rep. Matsui, Doris O. [D-CA-6]",Matsui,D,CA,house,115
+B001300,"Rep. Barragan, Nanette Diaz [D-CA-44]",Barragan,D,CA,house,115
+C001059,"Rep. Costa, Jim [D-CA-16]",Costa,D,CA,house,115
+C001080,"Rep. Chu, Judy [D-CA-27]",Chu,D,CA,house,115
+S001150,"Rep. Schiff, Adam B. [D-CA-28]",Schiff,D,CA,house,115
+V000130,"Rep. Vargas, Juan [D-CA-51]",Vargas,D,CA,house,115
+A000371,"Rep. Aguilar, Pete [D-CA-31]",Aguilar,D,CA,house,115
+G000559,"Rep. Garamendi, John [D-CA-3]",Garamendi,D,CA,house,115
+B001285,"Rep. Brownley, Julia [D-CA-26]",Brownley,D,CA,house,115
+C001068,"Rep. Cohen, Steve [D-TN-9]",Cohen,D,TN,house,115
+S001145,"Rep. Schakowsky, Janice D. [D-IL-9]",Schakowsky,D,IL,house,115
+W000808,"Rep. Wilson, Frederica S. [D-FL-24]",Wilson,D,FL,house,115
+L000580,"Rep. Lujan Grisham, Michelle [D-NM-1]",Lujan Grisham,D,NM,house,115
+C001037,"Rep. Capuano, Michael E. [D-MA-7]",Capuano,D,MA,house,115
+M000087,"Rep. Maloney, Carolyn B. [D-NY-12]",Maloney,D,NY,house,115
+J000288,"Rep. Johnson, Henry C. ""Hank,"" Jr. [D-GA-4]",Johnson,D,GA,house,115
+E000297,"Rep. Espaillat, Adriano [D-NY-13]",Espaillat,D,NY,house,115
+B001227,"Rep. Brady, Robert A. [D-PA-1]",Brady,D,PA,house,115
+H001038,"Rep. Higgins, Brian [D-NY-26]",Higgins,D,NY,house,115
+S001165,"Rep. Sires, Albio [D-NJ-8]",Sires,D,NJ,house,115
+F000466,"Rep. Fitzpatrick, Brian K. [R-PA-8]",Fitzpatrick,R,PA,house,115
+F000454,"Rep. Foster, Bill [D-IL-11]",Foster,D,IL,house,115
+C000984,"Rep. Cummings, Elijah E. [D-MD-7]",Cummings,D,MD,house,115
+C001111,"Rep. Crist, Charlie [D-FL-13]",Crist,D,FL,house,115
+P000608,"Rep. Peters, Scott H. [D-CA-52]",Peters,D,CA,house,115
+M001143,"Rep. McCollum, Betty [D-MN-4]",Mccollum,D,MN,house,115
+B001270,"Rep. Bass, Karen [D-CA-37]",Bass,D,CA,house,115
+Q000023,"Rep. Quigley, Mike [D-IL-5]",Quigley,D,IL,house,115
+C001078,"Rep. Connolly, Gerald E. [D-VA-11]",Connolly,D,VA,house,115
+P000597,"Rep. Pingree, Chellie [D-ME-1]",Pingree,D,ME,house,115
+D000191,"Rep. DeFazio, Peter A. [D-OR-4]",Defazio,D,OR,house,115
+B001287,"Rep. Bera, Ami [D-CA-7]",Bera,D,CA,house,115
+P000034,"Rep. Pallone, Frank, Jr. [D-NJ-6]",Pallone,D,NJ,house,115
+C001069,"Rep. Courtney, Joe [D-CT-2]",Courtney,D,CT,house,115
+D000610,"Rep. Deutch, Theodore E. [D-FL-22]",Deutch,D,FL,house,115
+T000472,"Rep. Takano, Mark [D-CA-41]",Takano,D,CA,house,115
+S001190,"Rep. Schneider, Bradley Scott [D-IL-10]",Schneider,D,IL,house,115
+C001101,"Rep. Clark, Katherine M. [D-MA-5]",Clark,D,MA,house,115
+J000298,"Rep. Jayapal, Pramila [D-WA-7]",Jayapal,D,WA,house,115
+R000577,"Rep. Ryan, Tim [D-OH-13]",Ryan,D,OH,house,115
+M000312,"Rep. McGovern, James P. [D-MA-2]",Mcgovern,D,MA,house,115
+T000465,"Rep. Tsongas, Niki [D-MA-3]",Tsongas,D,MA,house,115
+K000390,"Rep. Kihuen, Ruben J. [D-NV-4]",Kihuen,D,NV,house,115
+R000435,"Rep. Ros-Lehtinen, Ileana [R-FL-27]",Ros-Lehtinen,R,FL,house,115
+D000620,"Rep. Delaney, John K. [D-MD-6]",Delaney,D,MD,house,115
+K000375,"Rep. Keating, William R. [D-MA-9]",Keating,D,MA,house,115
+S001200,"Rep. Soto, Darren [D-FL-9]",Soto,D,FL,house,115
+M001196,"Rep. Moulton, Seth [D-MA-6]",Moulton,D,MA,house,115
+L000582,"Rep. Lieu, Ted [D-CA-33]",Lieu,D,CA,house,115
+B001278,"Rep. Bonamici, Suzanne [D-OR-1]",Bonamici,D,OR,house,115
+O000171,"Rep. O'Halleran, Tom [D-AZ-1]",O'halleran,D,AZ,house,115
+M001199,"Rep. Mast, Brian J. [R-FL-18]",Mast,R,FL,house,115
+B001298,"Rep. Bacon, Don [R-NE-2]",Bacon,R,NE,house,115
+L000567,"Rep. Lance, Leonard [R-NJ-7]",Lance,R,NJ,house,115
+K000379,"Rep. Kennedy, Joseph P., III [D-MA-4]",Kennedy,D,MA,house,115
+T000469,"Rep. Tonko, Paul [D-NY-20]",Tonko,D,NY,house,115
+U000031,"Rep. Upton, Fred [R-MI-6]",Upton,R,MI,house,115
+C001066,"Rep. Castor, Kathy [D-FL-14]",Castor,D,FL,house,115
+R000580,"Rep. Roskam, Peter J. [R-IL-6]",Roskam,R,IL,house,115
+C001097,"Rep. Cárdenas, Tony [D-CA-29]",Cárdenas,D,CA,house,115
+R000486,"Rep. Roybal-Allard, Lucille [D-CA-40]",Roybal-Allard,D,CA,house,115
+M001200,"Rep. McEachin, A. Donald [D-VA-4]",Mceachin,D,VA,house,115
+B001296,"Rep. Boyle, Brendan F. [D-PA-13]",Boyle,D,PA,house,115
+V000081,"Rep. Velazquez, Nydia M. [D-NY-7]",Velazquez,D,NY,house,115
+K000380,"Rep. Kildee, Daniel T. [D-MI-5]",Kildee,D,MI,house,115
+M001202,"Rep. Murphy, Stephanie N. [D-FL-7]",Murphy,D,FL,house,115
+L000562,"Rep. Lynch, Stephen F. [D-MA-8]",Lynch,D,MA,house,115
+S000510,"Rep. Smith, Adam [D-WA-9]",Smith,D,WA,house,115
+C000754,"Rep. Cooper, Jim [D-TN-5]",Cooper,D,TN,house,115
+J000290,"Rep. Jenkins, Lynn [R-KS-2]",Jenkins,R,KS,house,115
+H001050,"Rep. Hanabusa, Colleen [D-HI-1]",Hanabusa,D,HI,house,115
+S001168,"Rep. Sarbanes, John P. [D-MD-3]",Sarbanes,D,MD,house,115
+D000197,"Rep. DeGette, Diana [D-CO-1]",Degette,D,CO,house,115
+P000598,"Rep. Polis, Jared [D-CO-2]",Polis,D,CO,house,115
+J000294,"Rep. Jeffries, Hakeem S. [D-NY-8]",Jeffries,D,NY,house,115
+C001038,"Rep. Crowley, Joseph [D-NY-14]",Crowley,D,NY,house,115
+C001067,"Rep. Clarke, Yvette D. [D-NY-9]",Clarke,D,NY,house,115
+W000800,"Rep. Welch, Peter [D-VT-At Large]",Welch,D,VT,house,115
+O000170,"Rep. O'Rourke, Beto [D-TX-16]",O'rourke,D,TX,house,115
+L000559,"Rep. Langevin, James R. [D-RI-2]",Langevin,D,RI,house,115
+L000563,"Rep. Lipinski, Daniel [D-IL-3]",Lipinski,D,IL,house,115
+N000188,"Rep. Norcross, Donald [D-NJ-1]",Norcross,D,NJ,house,115
+R000515,"Rep. Rush, Bobby L. [D-IL-1]",Rush,D,IL,house,115
+L000586,"Rep. Lawson, Al, Jr. [D-FL-5]",Lawson,D,FL,house,115
+D000624,"Rep. Dingell, Debbie [D-MI-12]",Dingell,D,MI,house,115
+L000581,"Rep. Lawrence, Brenda L. [D-MI-14]",Lawrence,D,MI,house,115
+S000248,"Rep. Serrano, Jose E. [D-NY-15]",Serrano,D,NY,house,115
+M001137,"Rep. Meeks, Gregory W. [D-NY-5]",Meeks,D,NY,house,115
+B001251,"Rep. Butterfield, G. K. [D-NC-1]",Butterfield,D,NC,house,115
+S001170,"Rep. Shea-Porter, Carol [D-NH-1]",Shea-Porter,D,NH,house,115
+T000468,"Rep. Titus, Dina [D-NV-1]",Titus,D,NV,house,115
+C001061,"Rep. Cleaver, Emanuel [D-MO-5]",Cleaver,D,MO,house,115
+C001049,"Rep. Clay, Wm. Lacy [D-MO-1]",Clay,D,MO,house,115
+K000381,"Rep. Kilmer, Derek [D-WA-6]",Kilmer,D,WA,house,115
+G000535,"Rep. Gutierrez, Luis V. [D-IL-4]",Gutierrez,D,IL,house,115
+S000344,"Rep. Sherman, Brad [D-CA-30]",Sherman,D,CA,house,115
+M001166,"Rep. McNerney, Jerry [D-CA-9]",Mcnerney,D,CA,house,115
+M001160,"Rep. Moore, Gwen [D-WI-4]",Moore,D,WI,house,115
+C001107,"Rep. Curbelo, Carlos [R-FL-26]",Curbelo,R,FL,house,115
+H001047,"Rep. Himes, James A. [D-CT-4]",Himes,D,CT,house,115
+C001110,"Rep. Correa, J. Luis [D-CA-46]",Correa,D,CA,house,115
+M001206,"Rep. Morelle, Joseph D. [D-NY-25]",Morelle,D,NY,house,115
+K000188,"Rep. Kind, Ron [D-WI-3]",Kind,D,WI,house,115
+M001181,"Rep. Meehan, Patrick [R-PA-7]",Meehan,R,PA,house,115
+S001191,"Rep. Sinema, Kyrsten [D-AZ-9]",Sinema,D,AZ,house,115
+C001092,"Rep. Collins, Chris [R-NY-27]",Collins,R,NY,house,115
+B001269,"Rep. Barletta, Lou [R-PA-11]",Barletta,R,PA,house,115
+Y000066,"Rep. Young, David [R-IA-3]",Young,R,IA,house,115
+L000551,"Rep. Lee, Barbara [D-CA-13]",Lee,D,CA,house,115
+H001064,"Rep. Heck, Denny [D-WA-10]",Heck,D,WA,house,115
+K000009,"Rep. Kaptur, Marcy [D-OH-9]",Kaptur,D,OH,house,115
+P000599,"Rep. Posey, Bill [R-FL-8]",Posey,R,FL,house,115
+E000215,"Rep. Eshoo, Anna G. [D-CA-18]",Eshoo,D,CA,house,115
+L000560,"Rep. Larsen, Rick [D-WA-2]",Larsen,D,WA,house,115
+P000611,"Rep. Poliquin, Bruce [R-ME-2]",Poliquin,R,ME,house,115
+H001071,"Rep. Hice, Jody B. [R-GA-10]",Hice,R,GA,house,115
+H001053,"Rep. Hartzler, Vicky [R-MO-4]",Hartzler,R,MO,house,115
+G000553,"Rep. Green, Al [D-TX-9]",Green,D,TX,house,115
+E000288,"Rep. Ellison, Keith [D-MN-5]",Ellison,D,MN,house,115
+R000588,"Rep. Richmond, Cedric L. [D-LA-2]",Richmond,D,LA,house,115
+P000604,"Rep. Payne, Donald M., Jr. [D-NJ-10]",Payne,D,NJ,house,115
+G000581,"Rep. Gonzalez, Vicente [D-TX-15]",Gonzalez,D,TX,house,115
+P000607,"Rep. Pocan, Mark [D-WI-2]",Pocan,D,WI,house,115
+F000461,"Rep. Flores, Bill [R-TX-17]",Flores,R,TX,house,115
+G000552,"Rep. Gohmert, Louie [R-TX-1]",Gohmert,R,TX,house,115
+S000051,"Rep. Sanford, Mark [R-SC-1]",Sanford,R,SC,house,115
+D000628,"Rep. Dunn, Neal P. [R-FL-2]",Dunn,R,FL,house,115
+A000370,"Rep. Adams, Alma S. [D-NC-12]",Adams,D,NC,house,115
+D000619,"Rep. Davis, Rodney [R-IL-13]",Davis,R,IL,house,115
+L000585,"Rep. LaHood, Darin [R-IL-18]",Lahood,R,IL,house,115
+K000378,"Rep. Kinzinger, Adam [R-IL-16]",Kinzinger,R,IL,house,115
+B001295,"Rep. Bost, Mike [R-IL-12]",Bost,R,IL,house,115
+W000812,"Rep. Wagner, Ann [R-MO-2]",Wagner,R,MO,house,115
+S000364,"Rep. Shimkus, John [R-IL-15]",Shimkus,R,IL,house,115
+L000576,"Rep. Long, Billy [R-MO-7]",Long,R,MO,house,115
+L000570,"Rep. Lujan, Ben Ray [D-NM-3]",Lujan,D,NM,house,115
+T000238,"Rep. Thornberry, Mac [R-TX-13]",Thornberry,R,TX,house,115
+L000569,"Rep. Luetkemeyer, Blaine [R-MO-3]",Luetkemeyer,R,MO,house,115
+M001193,"Rep. MacArthur, Thomas [R-NJ-3]",Macarthur,R,NJ,house,115
+S001199,"Rep. Smucker, Lloyd [R-PA-16]",Smucker,R,PA,house,115
+R000603,"Rep. Rouzer, David [R-NC-7]",Rouzer,R,NC,house,115
+K000386,"Rep. Katko, John [R-NY-24]",Katko,R,NY,house,115
+G000577,"Rep. Graves, Garret [R-LA-6]",Graves,R,LA,house,115
+F000460,"Rep. Farenthold, Blake [R-TX-27]",Farenthold,R,TX,house,115
+R000608,"Rep. Rosen, Jacky [D-NV-3]",Rosen,D,NV,house,115
+D000096,"Rep. Davis, Danny K. [D-IL-7]",Davis,D,IL,house,115
+M001188,"Rep. Meng, Grace [D-NY-6]",Meng,D,NY,house,115
+T000193,"Rep. Thompson, Bennie G. [D-MS-2]",Thompson,D,MS,house,115
+B001274,"Rep. Brooks, Mo [R-AL-5]",Brooks,R,AL,house,115
+B001281,"Rep. Beatty, Joyce [D-OH-3]",Beatty,D,OH,house,115
+B001286,"Rep. Bustos, Cheri [D-IL-17]",Bustos,D,IL,house,115
+K000362,"Rep. King, Steve [R-IA-4]",King,R,IA,house,115
+D000615,"Rep. Duncan, Jeff [R-SC-3]",Duncan,R,SC,house,115
+J000255,"Rep. Jones, Walter B., Jr. [R-NC-3]",Jones,R,NC,house,115
+S000583,"Rep. Smith, Lamar [R-TX-21]",Smith,R,TX,house,115
+B001291,"Rep. Babin, Brian [R-TX-36]",Babin,R,TX,house,115
+R000409,"Rep. Rohrabacher, Dana [R-CA-48]",Rohrabacher,R,CA,house,115
+P000609,"Rep. Palmer, Gary J. [R-AL-6]",Palmer,R,AL,house,115
+B001294,"Rep. Blum, Rod [R-IA-1]",Blum,R,IA,house,115
+L000578,"Rep. LaMalfa, Doug [R-CA-1]",Lamalfa,R,CA,house,115
+F000449,"Rep. Fortenberry, Jeff [R-NE-1]",Fortenberry,R,NE,house,115
+N000184,"Rep. Noem, Kristi L. [R-SD-At Large]",Noem,R,SD,house,115
+S001172,"Rep. Smith, Adrian [R-NE-3]",Smith,R,NE,house,115
+B001297,"Rep. Buck, Ken [R-CO-4]",Buck,R,CO,house,115
+R000592,"Rep. Rokita, Todd [R-IN-4]",Rokita,R,IN,house,115
+S001176,"Rep. Scalise, Steve [R-LA-1]",Scalise,R,LA,house,115
+L000565,"Rep. Loebsack, David [D-IA-2]",Loebsack,D,IA,house,115
+D000617,"Rep. DelBene, Suzan K. [D-WA-1]",Delbene,D,WA,house,115
+M001185,"Rep. Maloney, Sean Patrick [D-NY-18]",Maloney,D,NY,house,115
+W000799,"Rep. Walz, Timothy J. [D-MN-1]",Walz,D,MN,house,115
+V000131,"Rep. Veasey, Marc A. [D-TX-33]",Veasey,D,TX,house,115
+B000490,"Rep. Bishop, Sanford D., Jr. [D-GA-2]",Bishop,D,GA,house,115
+S000480,"Rep. Slaughter, Louise McIntosh [D-NY-25]",Slaughter,D,NY,house,115
+S001185,"Rep. Sewell, Terri A. [D-AL-7]",Sewell,D,AL,house,115
+P000096,"Rep. Pascrell, Bill, Jr. [D-NJ-9]",Pascrell,D,NJ,house,115
+L000263,"Rep. Levin, Sander M. [D-MI-9]",Levin,D,MI,house,115
+C001090,"Rep. Cartwright, Matt [D-PA-17]",Cartwright,D,PA,house,115
+W000804,"Rep. Wittman, Robert J. [R-VA-1]",Wittman,R,VA,house,115
+L000557,"Rep. Larson, John B. [D-CT-1]",Larson,D,CT,house,115
+K000210,"Rep. King, Peter T. [R-NY-2]",King,R,NY,house,115
+R000578,"Rep. Reichert, David G. [R-WA-8]",Reichert,R,WA,house,115
+R000576,"Rep. Ruppersberger, C. A. Dutch [D-MD-2]",Ruppersberger,D,MD,house,115
+R000609,"Rep. Rutherford, John H. [R-FL-4]",Rutherford,R,FL,house,115
+P000592,"Rep. Poe, Ted [R-TX-2]",Poe,R,TX,house,115
+R000586,"Rep. Renacci, James B. [R-OH-16]",Renacci,R,OH,house,115
+M001189,"Rep. Messer, Luke [R-IN-6]",Messer,R,IN,house,115
+C001105,"Rep. Comstock, Barbara [R-VA-10]",Comstock,R,VA,house,115
+G000568,"Rep. Griffith, H. Morgan [R-VA-9]",Griffith,R,VA,house,115
+S001180,"Rep. Schrader, Kurt [D-OR-5]",Schrader,D,OR,house,115
+V000132,"Rep. Vela, Filemon [D-TX-34]",Vela,D,TX,house,115
+B001299,"Rep. Banks, Jim [R-IN-3]",Banks,R,IN,house,115
+C001077,"Rep. Coffman, Mike [R-CO-6]",Coffman,R,CO,house,115
+F000459,"Rep. Fleischmann, Charles J. ""Chuck"" [R-TN-3]",Fleischmann,R,TN,house,115
+V000108,"Rep. Visclosky, Peter J. [D-IN-1]",Visclosky,D,IN,house,115
+W000798,"Rep. Walberg, Tim [R-MI-7]",Walberg,R,MI,house,115
+A000374,"Rep. Abraham, Ralph Lee [R-LA-5]",Abraham,R,LA,house,115
+R000487,"Rep. Royce, Edward R. [R-CA-39]",Royce,R,CA,house,115
+L000564,"Rep. Lamborn, Doug [R-CO-5]",Lamborn,R,CO,house,115
+H001058,"Rep. Huizenga, Bill [R-MI-2]",Huizenga,R,MI,house,115
+Y000063,"Rep. Yoder, Kevin [R-KS-3]",Yoder,R,KS,house,115
+J000295,"Rep. Joyce, David P. [R-OH-14]",Joyce,R,OH,house,115
+B001248,"Rep. Burgess, Michael C. [R-TX-26]",Burgess,R,TX,house,115
+E000294,"Rep. Emmer, Tom [R-MN-6]",Emmer,R,MN,house,115
+T000475,"Rep. Trott, David A. [R-MI-11]",Trott,R,MI,house,115
+J000174,"Rep. Johnson, Sam [R-TX-3]",Johnson,R,TX,house,115
+G000558,"Rep. Guthrie, Brett [R-KY-2]",Guthrie,R,KY,house,115
+C000059,"Rep. Calvert, Ken [R-CA-42]",Calvert,R,CA,house,115
+T000462,"Rep. Tiberi, Patrick J. [R-OH-12]",Tiberi,R,OH,house,115
+D000482,"Rep. Doyle, Michael F. [D-PA-14]",Doyle,D,PA,house,115
+W000795,"Rep. Wilson, Joe [R-SC-2]",Wilson,R,SC,house,115
+B001257,"Rep. Bilirakis, Gus M. [R-FL-12]",Bilirakis,R,FL,house,115
+B001243,"Rep. Blackburn, Marsha [R-TN-7]",Blackburn,R,TN,house,115
+B001282,"Rep. Barr, Andy [R-KY-6]",Barr,R,KY,house,115
+C001063,"Rep. Cuellar, Henry [D-TX-28]",Cuellar,D,TX,house,115
+R000582,"Rep. Roe, David P. [R-TN-1]",Roe,R,TN,house,115
+P000606,"Rep. Pittenger, Robert [R-NC-9]",Pittenger,R,NC,house,115
+M001194,"Rep. Moolenaar, John R. [R-MI-4]",Moolenaar,R,MI,house,115
+S001189,"Rep. Scott, Austin [R-GA-8]",Scott,R,GA,house,115
+S001192,"Rep. Stewart, Chris [R-UT-2]",Stewart,R,UT,house,115
+C001103,"Rep. Carter, Earl L. ""Buddy"" [R-GA-1]",Carter,R,GA,house,115
+F000465,"Rep. Ferguson, A. Drew, IV [R-GA-3]",Ferguson,R,GA,house,115
+S001187,"Rep. Stivers, Steve [R-OH-15]",Stivers,R,OH,house,115
+O000168,"Rep. Olson, Pete [R-TX-22]",Olson,R,TX,house,115
+M001180,"Rep. McKinley, David B. [R-WV-1]",Mckinley,R,WV,house,115
+I000056,"Rep. Issa, Darrell E. [R-CA-49]",Issa,R,CA,house,115
+T000478,"Rep. Tenney, Claudia [R-NY-22]",Tenney,R,NY,house,115
+R000593,"Rep. Ross, Dennis A. [R-FL-15]",Ross,R,FL,house,115
+W000815,"Rep. Wenstrup, Brad R. [R-OH-2]",Wenstrup,R,OH,house,115
+S000250,"Rep. Sessions, Pete [R-TX-32]",Sessions,R,TX,house,115
+D000616,"Rep. DesJarlais, Scott [R-TN-4]",Desjarlais,R,TN,house,115
+T000477,"Rep. Taylor, Scott [R-VA-2]",Taylor,R,VA,house,115
+W000819,"Rep. Walker, Mark [R-NC-6]",Walker,R,NC,house,115
+C001096,"Rep. Cramer, Kevin [R-ND-At Large]",Cramer,R,ND,house,115
+H001052,"Rep. Harris, Andy [R-MD-1]",Harris,R,MD,house,115
+L000566,"Rep. Latta, Robert E. [R-OH-5]",Latta,R,OH,house,115
+C001072,"Rep. Carson, Andre [D-IN-7]",Carson,D,IN,house,115
+C001091,"Rep. Castro, Joaquin [D-TX-20]",Castro,D,TX,house,115
+C000537,"Rep. Clyburn, James E. [D-SC-6]",Clyburn,D,SC,house,115
+C000714,"Rep. Conyers, John, Jr. [D-MI-13]",Conyers,D,MI,house,115
+D000399,"Rep. Doggett, Lloyd [D-TX-35]",Doggett,D,TX,house,115
+F000462,"Rep. Frankel, Lois [D-FL-21]",Frankel,D,FL,house,115
+F000455,"Rep. Fudge, Marcia L. [D-OH-11]",Fudge,D,OH,house,115
+G000571,"Rep. Gabbard, Tulsi [D-HI-2]",Gabbard,D,HI,house,115
+H000874,"Rep. Hoyer, Steny H. [D-MD-5]",Hoyer,D,MD,house,115
+K000391,"Rep. Krishnamoorthi, Raja [D-IL-8]",Krishnamoorthi,D,IL,house,115
+K000382,"Rep. Kuster, Ann M. [D-NH-2]",Kuster,D,NH,house,115
+L000287,"Rep. Lewis, John [D-GA-5]",Lewis,D,GA,house,115
+R000599,"Rep. Ruiz, Raul [D-CA-36]",Ruiz,D,CA,house,115
+S001156,"Rep. Sánchez, Linda T. [D-CA-38]",Sánchez,D,CA,house,115
+Y000062,"Rep. Yarmuth, John A. [D-KY-3]",Yarmuth,D,KY,house,115
+R000601,"Rep. Ratcliffe, John [R-TX-4]",Ratcliffe,R,TX,house,115
+G000289,"Rep. Goodlatte, Bob [R-VA-6]",Goodlatte,R,VA,house,115
+C001093,"Rep. Collins, Doug [R-GA-9]",Collins,R,GA,house,115
+H001036,"Rep. Hensarling, Jeb [R-TX-5]",Hensarling,R,TX,house,115
+M001179,"Rep. Marino, Tom [R-PA-10]",Marino,R,PA,house,115
+C001048,"Rep. Culberson, John Abney [R-TX-7]",Culberson,R,TX,house,115
+B001273,"Rep. Black, Diane [R-TN-6]",Black,R,TN,house,115
+L000573,"Rep. Labrador, Raul R. [R-ID-1]",Labrador,R,ID,house,115
+M001159,"Rep. McMorris Rodgers, Cathy [R-WA-5]",Mcmorris Rodgers,R,WA,house,115
+C000266,"Rep. Chabot, Steve [R-OH-1]",Chabot,R,OH,house,115
+T000470,"Rep. Tipton, Scott  R. [R-CO-3]",Tipton,R,CO,house,115
+B001283,"Rep. Bridenstine, Jim [R-OK-1]",Bridenstine,R,OK,house,115
+H001072,"Rep. Hill, J. French [R-AR-2]",Hill,R,AR,house,115
+H001067,"Rep. Hudson, Richard [R-NC-8]",Hudson,R,NC,house,115
+H001065,"Rep. Holding, George [R-NC-13]",Holding,R,NC,house,115
+R000598,"Rep. Rothfus, Keith J. [R-PA-12]",Rothfus,R,PA,house,115
+M001187,"Rep. Meadows, Mark [R-NC-11]",Meadows,R,NC,house,115
+D000621,"Rep. DeSantis, Ron [R-FL-6]",Desantis,R,FL,house,115
+W000810,"Rep. Woodall, Rob [R-GA-7]",Woodall,R,GA,house,115
+G000566,"Rep. Gowdy, Trey [R-SC-4]",Gowdy,R,SC,house,115
+G000579,"Rep. Gallagher, Mike [R-WI-8]",Gallagher,R,WI,house,115
+B001290,"Rep. Brat, Dave [R-VA-7]",Brat,R,VA,house,115
+C001115,"Rep. Cloud, Michael [R-TX-27]",Cloud,R,TX,house,115
+S001183,"Rep. Schweikert, David [R-AZ-6]",Schweikert,R,AZ,house,115
+M001156,"Rep. McHenry, Patrick T. [R-NC-10]",Mchenry,R,NC,house,115
+W000187,"Rep. Waters, Maxine [D-CA-43]",Waters,D,CA,house,115
+C001106,"Rep. Costello, Ryan A. [R-PA-6]",Costello,R,PA,house,115
+W000814,"Rep. Weber, Randy K., Sr. [R-TX-14]",Weber,R,TX,house,115
+P000605,"Rep. Perry, Scott [R-PA-4]",Perry,R,PA,house,115
+G000560,"Rep. Graves, Tom [R-GA-14]",Graves,R,GA,house,115
+C001087,"Rep. Crawford, Eric A. ""Rick"" [R-AR-1]",Crawford,R,AR,house,115
+R000575,"Rep. Rogers, Mike D. [R-AL-3]",Rogers,R,AL,house,115
+H001056,"Rep. Herrera Beutler, Jaime [R-WA-3]",Herrera Beutler,R,WA,house,115
+D000533,"Rep. Duncan, John J., Jr. [R-TN-2]",Duncan,R,TN,house,115
+G000583,"Rep. Gottheimer, Josh [D-NJ-5]",Gottheimer,D,NJ,house,115
+G000410,"Rep. Green, Gene [D-TX-29]",Green,D,TX,house,115
+S001148,"Rep. Simpson, Michael K. [R-ID-2]",Simpson,R,ID,house,115
+G000584,"Rep. Gianforte, Greg [R-MT-At Large]",Gianforte,R,MT,house,115
+T000467,"Rep. Thompson, Glenn [R-PA-5]",Thompson,R,PA,house,115
+F000464,"Rep. Faso, John J. [R-NY-19]",Faso,R,NY,house,115
+S001196,"Rep. Stefanik, Elise M. [R-NY-21]",Stefanik,R,NY,house,115
+D000625,"Rep. Donovan, Daniel M., Jr. [R-NY-11]",Donovan,R,NY,house,115
+L000554,"Rep. LoBiondo, Frank A. [R-NJ-2]",Lobiondo,R,NJ,house,115
+N000015,"Rep. Neal, Richard E. [D-MA-1]",Neal,D,MA,house,115
+B001275,"Rep. Bucshon, Larry [R-IN-8]",Bucshon,R,IN,house,115
+S001157,"Rep. Scott, David [D-GA-13]",Scott,D,GA,house,115
+J000292,"Rep. Johnson, Bill [R-OH-6]",Johnson,R,OH,house,115
+B001284,"Rep. Brooks, Susan W. [R-IN-5]",Brooks,R,IN,house,115
+G000563,"Rep. Gibbs, Bob [R-OH-7]",Gibbs,R,OH,house,115
+K000376,"Rep. Kelly, Mike [R-PA-3]",Kelly,R,PA,house,115
+A000369,"Rep. Amodei, Mark E. [R-NV-2]",Amodei,R,NV,house,115
+M001198,"Rep. Marshall, Roger [R-KS-1]",Marshall,R,KS,house,115
+P000588,"Rep. Pearce, Stevan [R-NM-2]",Pearce,R,NM,house,115
+W000809,"Rep. Womack, Steve [R-AR-3]",Womack,R,AR,house,115
+L000587,"Rep. Lewis, Jason [R-MN-2]",Lewis,R,MN,house,115
+B001293,"Rep. Bishop, Mike [R-MI-8]",Bishop,R,MI,house,115
+P000594,"Rep. Paulsen, Erik [R-MN-3]",Paulsen,R,MN,house,115
+M001195,"Rep. Mooney, Alexander X. [R-WV-2]",Mooney,R,WV,house,115
+W000813,"Rep. Walorski, Jackie [R-IN-2]",Walorski,R,IN,house,115
+A000375,"Rep. Arrington, Jodey C. [R-TX-19]",Arrington,R,TX,house,115
+A000055,"Rep. Aderholt, Robert B. [R-AL-4]",Aderholt,R,AL,house,115
+M001184,"Rep. Massie, Thomas [R-KY-4]",Massie,R,KY,house,115
+Z000017,"Rep. Zeldin, Lee M. [R-NY-1]",Zeldin,R,NY,house,115
+H001059,"Rep. Hultgren, Randy [R-IL-14]",Hultgren,R,IL,house,115
+G000546,"Rep. Graves, Sam [R-MO-6]",Graves,R,MO,house,115
+C001062,"Rep. Conaway, K. Michael [R-TX-11]",Conaway,R,TX,house,115
+T000463,"Rep. Turner, Michael R. [R-OH-10]",Turner,R,OH,house,115
+D000600,"Rep. Diaz-Balart, Mario [R-FL-25]",Diaz-Balart,R,FL,house,115
+W000816,"Rep. Williams, Roger [R-TX-25]",Williams,R,TX,house,115
+H001056,"Rep. Herrera Beutler, Jaime [R-WA-3]",Beutler,R,WA,house,115
+C001051,"Rep. Carter, John R. [R-TX-31]",Carter,R,TX,house,115
+K000387,"Rep. Knight, Stephen [R-CA-25]",Knight,R,CA,house,115
+J000299,"Rep. Johnson, Mike [R-LA-4]",Johnson,R,LA,house,115
+J000289,"Rep. Jordan, Jim [R-OH-4]",Jordan,R,OH,house,115
+F000372,"Rep. Frelinghuysen, Rodney P. [R-NJ-11]",Frelinghuysen,R,NJ,house,115
+G000578,"Rep. Gaetz, Matt [R-FL-1]",Gaetz,R,FL,house,115
+G000377,"Rep. Granger, Kay [R-TX-12]",Granger,R,TX,house,115
+W000820,"Rep. Walters, Mimi [R-CA-45]",Walters,R,CA,house,115
+R000583,"Rep. Rooney, Thomas J. [R-FL-17]",Rooney,R,FL,house,115
+W000806,"Rep. Webster, Daniel [R-FL-11]",Webster,R,FL,house,115
+P000258,"Rep. Peterson, Collin C. [D-MN-7]",Peterson,D,MN,house,115
+H001077,"Rep. Higgins, Clay [R-LA-3]",Higgins,R,LA,house,115
+R000591,"Rep. Roby, Martha [R-AL-2]",Roby,R,AL,house,115
+B001305,"Rep. Budd, Ted [R-NC-13]",Budd,R,NC,house,115
+J000297,"Rep. Jenkins, Evan H. [R-WV-3]",Jenkins,R,WV,house,115
+N000189,"Rep. Newhouse, Dan [R-WA-4]",Newhouse,R,WA,house,115
+H001078,"Rep. Handel, Karen C. [R-GA-6]",Handel,R,GA,house,115
+B001302,"Rep. Biggs, Andy [R-AZ-5]",Biggs,R,AZ,house,115
+D000614,"Rep. Duffy, Sean P. [R-WI-7]",Duffy,R,WI,house,115
+M001197,"Rep. McSally, Martha [R-AZ-2]",Mcsally,R,AZ,house,115
+W000791,"Rep. Walden, Greg [R-OR-2]",Walden,R,OR,house,115
+H001048,"Rep. Hunter, Duncan D. [R-CA-50]",Hunter,R,CA,house,115
+S000522,"Rep. Smith, Christopher H. [R-NJ-4]",Smith,R,NJ,house,115
+M001157,"Rep. McCaul, Michael T. [R-TX-10]",Mccaul,R,TX,house,115
+B001260,"Rep. Buchanan, Vern [R-FL-16]",Buchanan,R,FL,house,115
+H001073,"Rep. Hurd, Will [R-TX-23]",Hurd,R,TX,house,115
+B001301,"Rep. Bergman, Jack [R-MI-1]",Bergman,R,MI,house,115
+H001065,"Rep. Holding, George [R-NC-2]",Holding,R,NC,house,115
+E000298,"Rep. Estes, Ron [R-KS-4]",Estes,R,KS,house,115
+R000585,"Rep. Reed, Tom [R-NY-23]",Reed,R,NY,house,115
+M001151,"Rep. Murphy, Tim [R-PA-18]",Murphy,R,PA,house,115
+S001154,"Rep. Shuster, Bill [R-PA-9]",Shuster,R,PA,house,115
+M001201,"Rep. Mitchell, Paul [R-MI-10]",Mitchell,R,MI,house,115
+H001074,"Rep. Hollingsworth, Trey [R-IN-9]",Hollingsworth,R,IN,house,115
+B000755,"Rep. Brady, Kevin [R-TX-8]",Brady,R,TX,house,115
+R000395,"Rep. Rogers, Harold [R-KY-5]",Rogers,R,KY,house,115
+M001158,"Rep. Marchant, Kenny [R-TX-24]",Marchant,R,TX,house,115
+B000213,"Rep. Barton, Joe [R-TX-6]",Barton,R,TX,house,115
+L000588,"Rep. Lamb, Conor [D-PA-18]",Lamb,D,PA,house,115
+A000367,"Rep. Amash, Justin [R-MI-3]",Amash,R,MI,house,115
+N000181,"Rep. Nunes, Devin [R-CA-22]",Nunes,R,CA,house,115
+Z000018,"Rep. Zinke, Ryan K. [R-MT-At Large]",Zinke,R,MT,house,115
+D000604,"Rep. Dent, Charles W. [R-PA-15]",Dent,R,PA,house,115
+R000597,"Rep. Rice, Tom [R-SC-7]",Rice,R,SC,house,115
+C000127,"Sen. Cantwell, Maria [D-WA]",Cantwell,D,WA,house,115
+C001108,"Rep. Comer, James [R-KY-1]",Comer,R,KY,house,115
+C001114,"Rep. Curtis, John R. [R-UT-3]",Curtis,R,UT,house,115
+N000190,"Rep. Norman, Ralph [R-SC-5]",Norman,R,SC,house,115
+K000392,"Rep. Kustoff, David [R-TN-8]",Kustoff,R,TN,house,115
+R000607,"Rep. Rooney, Francis [R-FL-19]",Rooney,R,FL,house,115
+L000589,"Rep. Lesko, Debbie [R-AZ-8]",Lesko,R,AZ,house,115
+C001109,"Rep. Cheney, Liz [R-WY-At Large]",Cheney,R,WY,house,115
+D000626,"Rep. Davidson, Warren [R-OH-8]",Davidson,R,OH,house,115
+F000450,"Rep. Foxx, Virginia [R-NC-5]",Foxx,R,NC,house,115
+P000197,"Rep. Pelosi, Nancy [D-CA-12]",Pelosi,D,CA,house,115
+M001165,"Rep. McCarthy, Kevin [R-CA-23]",Mccarthy,R,CA,house,115
+W000826,"Rep. Wild, Susan [D-PA-15]",Wild,D,PA,house,115
+F000462,"Rep. Frankel, Lois [D-FL-22]",Frankel,D,FL,house,115
+S001205,"Rep. Scanlon, Mary Gay [D-PA-7]",Scanlon,D,PA,house,115
+C000174,"Sen. Carper, Thomas R. [D-DE]",Carper,D,DE,house,115
+B001306,"Rep. Balderson, Troy [R-OH-12]",Balderson,R,OH,house,115
+W000806,"Rep. Webster, Daniel [R-FL-10]",Webster,R,FL,house,115
+T000461,"Sen. Toomey, Patrick [R-PA]",Toomey,R,PA,house,115
+P000449,"Sen. Portman, Rob [R-OH]",Portman,R,OH,house,115
+M000934,"Sen. Moran, Jerry [R-KS]",Moran,R,KS,house,115
+W000805,"Sen. Warner, Mark R. [D-VA]",Warner,D,VA,house,115
+J000303,"Rep. Jones, Brenda [D-MI-13]",Jones,D,MI,house,115
+H001082,"Rep. Hern, Kevin [R-OK-1]",Hern,R,OK,house,115
+D000610,"Rep. Deutch, Theodore E. [D-FL-21]",Deutch,D,FL,house,115
+R000570,"Rep. Ryan, Paul D. [R-WI-1]",Ryan,R,WI,house,115
+C001090,"Rep. Cartwright, Matt [D-PA-8]",Cartwright,D,PA,house,115
+B001230,"Sen. Baldwin, Tammy [D-WI]",Baldwin,D,WI,house,115
+M000639,"Sen. Menendez, Robert [D-NJ]",Menendez,D,NJ,house,115
+V000128,"Sen. Van Hollen, Chris [D-MD]",Van Hollen,D,MD,house,115
+B001277,"Sen. Blumenthal, Richard [D-CT]",Blumenthal,D,CT,house,115
+R000122,"Sen. Reed, Jack [D-RI]",Reed,D,RI,house,115
+F000062,"Sen. Feinstein, Dianne [D-CA]",Feinstein,D,CA,house,115
+M000133,"Sen. Markey, Edward J. [D-MA]",Markey,D,MA,house,115
+M001111,"Sen. Murray, Patty [D-WA]",Murray,D,WA,house,115
+D000563,"Sen. Durbin, Richard J. [D-IL]",Durbin,D,IL,house,115
+W000817,"Sen. Warren, Elizabeth [D-MA]",Warren,D,MA,house,115
+F000457,"Sen. Franken, Al [D-MN]",Franken,D,MN,house,115
+B000287,"Rep. Becerra, Xavier [D-CA-34]",Becerra,D,CA,house,115
+M000303,"Sen. McCain, John [R-AZ]",Mccain,R,AZ,house,115
+I000024,"Sen. Inhofe, James M. [R-OK]",Inhofe,R,OK,house,115
+C001095,"Sen. Cotton, Tom [R-AR]",Cotton,R,AR,house,115
+E000295,"Sen. Ernst, Joni [R-IA]",Ernst,R,IA,house,115
+D000618,"Sen. Daines, Steve [R-MT]",Daines,R,MT,house,115
+J000032,"Rep. Jackson Lee, Sheila [D-TX-18]",Jackson Lee,D,TX,house,116
+B001302,"Rep. Biggs, Andy [R-AZ-5]",Biggs,R,AZ,house,116
+G000565,"Rep. Gosar, Paul A. [R-AZ-4]",Gosar,R,AZ,house,116
+C001111,"Rep. Crist, Charlie [D-FL-13]",Crist,D,FL,house,116
+W000816,"Rep. Williams, Roger [R-TX-25]",Williams,R,TX,house,116
+L000586,"Rep. Lawson, Al, Jr. [D-FL-5]",Lawson,D,FL,house,116
+W000795,"Rep. Wilson, Joe [R-SC-2]",Wilson,R,SC,house,116
+R000602,"Rep. Rice, Kathleen M. [D-NY-4]",Rice,D,NY,house,116
+G000586,"Rep. Garcia, Jesus G. ""Chuy"" [D-IL-4]",Garcia,D,IL,house,116
+C001103,"Rep. Carter, Earl L. ""Buddy"" [R-GA-1]",Carter,R,GA,house,116
+S001157,"Rep. Scott, David [D-GA-13]",Scott,D,GA,house,116
+C001122,"Rep. Cunningham, Joe [D-SC-1]",Cunningham,D,SC,house,116
+W000810,"Rep. Woodall, Rob [R-GA-7]",Woodall,R,GA,house,116
+G000581,"Rep. Gonzalez, Vicente [D-TX-15]",Gonzalez,D,TX,house,116
+J000288,"Rep. Johnson, Henry C. ""Hank,"" Jr. [D-GA-4]",Johnson,D,GA,house,116
+K000188,"Rep. Kind, Ron [D-WI-3]",Kind,D,WI,house,116
+H000324,"Rep. Hastings, Alcee L. [D-FL-20]",Hastings,D,FL,house,116
+C001068,"Rep. Cohen, Steve [D-TN-9]",Cohen,D,TN,house,116
+C001119,"Rep. Craig, Angie [D-MN-2]",Craig,D,MN,house,116
+F000466,"Rep. Fitzpatrick, Brian K. [R-PA-1]",Fitzpatrick,R,PA,house,116
+D000631,"Rep. Dean, Madeleine [D-PA-4]",Dean,D,PA,house,116
+P000523,"Rep. Price, David E. [D-NC-4]",Price,D,NC,house,116
+M001204,"Rep. Meuser, Daniel [R-PA-9]",Meuser,R,PA,house,116
+C001090,"Rep. Cartwright, Matt [D-PA-8]",Cartwright,D,PA,house,116
+H001068,"Rep. Huffman, Jared [D-CA-2]",Huffman,D,CA,house,116
+S001180,"Rep. Schrader, Kurt [D-OR-5]",Schrader,D,OR,house,116
+L000588,"Rep. Lamb, Conor [D-PA-17]",Lamb,D,PA,house,116
+R000610,"Rep. Reschenthaler, Guy [R-PA-14]",Reschenthaler,R,PA,house,116
+M001208,"Rep. McBath, Lucy [D-GA-6]",Mcbath,D,GA,house,116
+C001117,"Rep. Casten, Sean [D-IL-6]",Casten,D,IL,house,116
+P000616,"Rep. Phillips, Dean [D-MN-3]",Phillips,D,MN,house,116
+A000378,"Rep. Axne, Cynthia [D-IA-3]",Axne,D,IA,house,116
+K000380,"Rep. Kildee, Daniel T. [D-MI-5]",Kildee,D,MI,house,116
+D000624,"Rep. Dingell, Debbie [D-MI-12]",Dingell,D,MI,house,116
+S001208,"Rep. Slotkin, Elissa [D-MI-8]",Slotkin,D,MI,house,116
+L000592,"Rep. Levin, Andy [D-MI-9]",Levin,D,MI,house,116
+T000481,"Rep. Tlaib, Rashida [D-MI-13]",Tlaib,D,MI,house,116
+K000389,"Rep. Khanna, Ro [D-CA-17]",Khanna,D,CA,house,116
+D000630,"Rep. Delgado, Antonio [D-NY-19]",Delgado,D,NY,house,116
+T000484,"Rep. Torres Small, Xochitl [D-NM-2]",Torres Small,D,NM,house,116
+P000614,"Rep. Pappas, Chris [D-NH-1]",Pappas,D,NH,house,116
+B001296,"Rep. Boyle, Brendan F. [D-PA-2]",Boyle,D,PA,house,116
+M001185,"Rep. Maloney, Sean Patrick [D-NY-18]",Maloney,D,NY,house,116
+K000382,"Rep. Kuster, Ann M. [D-NH-2]",Kuster,D,NH,house,116
+L000581,"Rep. Lawrence, Brenda L. [D-MI-14]",Lawrence,D,MI,house,116
+S001215,"Rep. Stevens, Haley M. [D-MI-11]",Stevens,D,MI,house,116
+T000482,"Rep. Trahan, Lori [D-MA-3]",Trahan,D,MA,house,116
+K000394,"Rep. Kim, Andy [D-NJ-3]",Kim,D,NJ,house,116
+L000570,"Rep. Lujan, Ben Ray [D-NM-3]",Lujan,D,NM,house,116
+T000483,"Rep. Trone, David J. [D-MD-6]",Trone,D,MD,house,116
+V000133,"Rep. Van Drew, Jefferson [D-NJ-2]",Van Drew,D,NJ,house,116
+C001124,"Rep. Cox, TJ [D-CA-21]",Cox,D,CA,house,116
+S001175,"Rep. Speier, Jackie [D-CA-14]",Speier,D,CA,house,116
+S000522,"Rep. Smith, Christopher H. [R-NJ-4]",Smith,R,NJ,house,116
+L000563,"Rep. Lipinski, Daniel [D-IL-3]",Lipinski,D,IL,house,116
+H001052,"Rep. Harris, Andy [R-MD-1]",Harris,R,MD,house,116
+B001297,"Rep. Buck, Ken [R-CO-4]",Buck,R,CO,house,116
+F000461,"Rep. Flores, Bill [R-TX-17]",Flores,R,TX,house,116
+G000563,"Rep. Gibbs, Bob [R-OH-7]",Gibbs,R,OH,house,116
+G000558,"Rep. Guthrie, Brett [R-KY-2]",Guthrie,R,KY,house,116
+L000564,"Rep. Lamborn, Doug [R-CO-5]",Lamborn,R,CO,house,116
+M001158,"Rep. Marchant, Kenny [R-TX-24]",Marchant,R,TX,house,116
+M001187,"Rep. Meadows, Mark [R-NC-11]",Meadows,R,NC,house,116
+O000168,"Rep. Olson, Pete [R-TX-22]",Olson,R,TX,house,116
+P000599,"Rep. Posey, Bill [R-FL-8]",Posey,R,FL,house,116
+S001195,"Rep. Smith, Jason [R-MO-8]",Smith,R,MO,house,116
+S001192,"Rep. Stewart, Chris [R-UT-2]",Stewart,R,UT,house,116
+C000266,"Rep. Chabot, Steve [R-OH-1]",Chabot,R,OH,house,116
+W000815,"Rep. Wenstrup, Brad R. [R-OH-2]",Wenstrup,R,OH,house,116
+H001048,"Rep. Hunter, Duncan D. [R-CA-50]",Hunter,R,CA,house,116
+R000603,"Rep. Rouzer, David [R-NC-7]",Rouzer,R,NC,house,116
+C001062,"Rep. Conaway, K. Michael [R-TX-11]",Conaway,R,TX,house,116
+A000372,"Rep. Allen, Rick W. [R-GA-12]",Allen,R,GA,house,116
+S001176,"Rep. Scalise, Steve [R-LA-1]",Scalise,R,LA,house,116
+H001082,"Rep. Hern, Kevin [R-OK-1]",Hern,R,OK,house,116
+L000569,"Rep. Luetkemeyer, Blaine [R-MO-3]",Luetkemeyer,R,MO,house,116
+D000615,"Rep. Duncan, Jeff [R-SC-3]",Duncan,R,SC,house,116
+H001053,"Rep. Hartzler, Vicky [R-MO-4]",Hartzler,R,MO,house,116
+H001058,"Rep. Huizenga, Bill [R-MI-2]",Huizenga,R,MI,house,116
+A000374,"Rep. Abraham, Ralph Lee [R-LA-5]",Abraham,R,LA,house,116
+K000378,"Rep. Kinzinger, Adam [R-IL-16]",Kinzinger,R,IL,house,116
+G000552,"Rep. Gohmert, Louie [R-TX-1]",Gohmert,R,TX,house,116
+S001214,"Rep. Steube, W. Gregory [R-FL-17]",Steube,R,FL,house,116
+C001093,"Rep. Collins, Doug [R-GA-9]",Collins,R,GA,house,116
+A000367,"Rep. Amash, Justin [R-MI-3]",Amash,R,MI,house,116
+G000546,"Rep. Graves, Sam [R-MO-6]",Graves,R,MO,house,116
+N000189,"Rep. Newhouse, Dan [R-WA-4]",Newhouse,R,WA,house,116
+R000609,"Rep. Rutherford, John H. [R-FL-4]",Rutherford,R,FL,house,116
+S001189,"Rep. Scott, Austin [R-GA-8]",Scott,R,GA,house,116
+W000812,"Rep. Wagner, Ann [R-MO-2]",Wagner,R,MO,house,116
+W000798,"Rep. Walberg, Tim [R-MI-7]",Walberg,R,MI,house,116
+W000824,"Rep. Watkins, Steve [R-KS-2]",Watkins,R,KS,house,116
+R000601,"Rep. Ratcliffe, John [R-TX-4]",Ratcliffe,R,TX,house,116
+T000467,"Rep. Thompson, Glenn [R-PA-15]",Thompson,R,PA,house,116
+C001053,"Rep. Cole, Tom [R-OK-4]",Cole,R,OK,house,116
+T000479,"Rep. Taylor, Van [R-TX-3]",Taylor,R,TX,house,116
+M001195,"Rep. Mooney, Alexander X. [R-WV-2]",Mooney,R,WV,house,116
+M001190,"Rep. Mullin, Markwayne [R-OK-2]",Mullin,R,OK,house,116
+B001260,"Rep. Buchanan, Vern [R-FL-16]",Buchanan,R,FL,house,116
+J000255,"Rep. Jones, Walter B., Jr. [R-NC-3]",Jones,R,NC,house,116
+B001301,"Rep. Bergman, Jack [R-MI-1]",Bergman,R,MI,house,116
+B001305,"Rep. Budd, Ted [R-NC-13]",Budd,R,NC,house,116
+C001109,"Rep. Cheney, Liz [R-WY-At Large]",Cheney,R,WY,house,116
+E000294,"Rep. Emmer, Tom [R-MN-6]",Emmer,R,MN,house,116
+H001071,"Rep. Hice, Jody B. [R-GA-10]",Hice,R,GA,house,116
+L000578,"Rep. LaMalfa, Doug [R-CA-1]",Lamalfa,R,CA,house,116
+M001198,"Rep. Marshall, Roger [R-KS-1]",Marshall,R,KS,house,116
+N000190,"Rep. Norman, Ralph [R-SC-5]",Norman,R,SC,house,116
+R000582,"Rep. Roe, David P. [R-TN-1]",Roe,R,TN,house,116
+R000607,"Rep. Rooney, Francis [R-FL-19]",Rooney,R,FL,house,116
+S001172,"Rep. Smith, Adrian [R-NE-3]",Smith,R,NE,house,116
+S001199,"Rep. Smucker, Lloyd [R-PA-11]",Smucker,R,PA,house,116
+A000375,"Rep. Arrington, Jodey C. [R-TX-19]",Arrington,R,TX,house,116
+B001299,"Rep. Banks, Jim [R-IN-3]",Banks,R,IN,house,116
+D000614,"Rep. Duffy, Sean P. [R-WI-7]",Duffy,R,WI,house,116
+E000298,"Rep. Estes, Ron [R-KS-4]",Estes,R,KS,house,116
+F000449,"Rep. Fortenberry, Jeff [R-NE-1]",Fortenberry,R,NE,house,116
+B001257,"Rep. Bilirakis, Gus M. [R-FL-12]",Bilirakis,R,FL,house,116
+C001108,"Rep. Comer, James [R-KY-1]",Comer,R,KY,house,116
+R000614,"Rep. Roy, Chip [R-TX-21]",Roy,R,TX,house,116
+D000619,"Rep. Davis, Rodney [R-IL-13]",Davis,R,IL,house,116
+B001250,"Rep. Bishop, Rob [R-UT-1]",Bishop,R,UT,house,116
+H001088,"Rep. Hagedorn, Jim [R-MN-1]",Hagedorn,R,MN,house,116
+G000578,"Rep. Gaetz, Matt [R-FL-1]",Gaetz,R,FL,house,116
+H001067,"Rep. Hudson, Richard [R-NC-8]",Hudson,R,NC,house,116
+F000450,"Rep. Foxx, Virginia [R-NC-5]",Foxx,R,NC,house,116
+W000827,"Rep. Wright, Ron [R-TX-6]",Wright,R,TX,house,116
+W000823,"Rep. Waltz, Michael [R-FL-6]",Waltz,R,FL,house,116
+C001115,"Rep. Cloud, Michael [R-TX-27]",Cloud,R,TX,house,116
+B001307,"Rep. Baird, James R. [R-IN-4]",Baird,R,IN,house,116
+P000601,"Rep. Palazzo, Steven M. [R-MS-4]",Palazzo,R,MS,house,116
+K000392,"Rep. Kustoff, David [R-TN-8]",Kustoff,R,TN,house,116
+M001199,"Rep. Mast, Brian J. [R-FL-18]",Mast,R,FL,house,116
+L000589,"Rep. Lesko, Debbie [R-AZ-8]",Lesko,R,AZ,house,116
+L000566,"Rep. Latta, Robert E. [R-OH-5]",Latta,R,OH,house,116
+B001298,"Rep. Bacon, Don [R-NE-2]",Bacon,R,NE,house,116
+B001282,"Rep. Barr, Andy [R-KY-6]",Barr,R,KY,house,116
+J000292,"Rep. Johnson, Bill [R-OH-6]",Johnson,R,OH,house,116
+H001065,"Rep. Holding, George [R-NC-2]",Holding,R,NC,house,116
+G000591,"Rep. Guest, Michael [R-MS-3]",Guest,R,MS,house,116
+B001274,"Rep. Brooks, Mo [R-AL-5]",Brooks,R,AL,house,116
+T000480,"Rep. Timmons, William R. IV [R-SC-4]",Timmons,R,SC,house,116
+S001212,"Rep. Stauber, Pete [R-MN-8]",Stauber,R,MN,house,116
+F000465,"Rep. Ferguson, A. Drew, IV [R-GA-3]",Ferguson,R,GA,house,116
+R000591,"Rep. Roby, Martha [R-AL-2]",Roby,R,AL,house,116
+J000289,"Rep. Jordan, Jim [R-OH-4]",Jordan,R,OH,house,116
+C001092,"Rep. Collins, Chris [R-NY-27]",Collins,R,NY,house,116
+A000055,"Rep. Aderholt, Robert B. [R-AL-4]",Aderholt,R,AL,house,116
+P000605,"Rep. Perry, Scott [R-PA-10]",Perry,R,PA,house,116
+G000589,"Rep. Gooden, Lance [R-TX-5]",Gooden,R,TX,house,116
+M001201,"Rep. Mitchell, Paul [R-MI-10]",Mitchell,R,MI,house,116
+G000576,"Rep. Grothman, Glenn [R-WI-6]",Grothman,R,WI,house,116
+W000819,"Rep. Walker, Mark [R-NC-6]",Walker,R,NC,house,116
+M001184,"Rep. Massie, Thomas [R-KY-4]",Massie,R,KY,house,116
+W000813,"Rep. Walorski, Jackie [R-IN-2]",Walorski,R,IN,house,116
+P000609,"Rep. Palmer, Gary J. [R-AL-6]",Palmer,R,AL,house,116
+M001210,"Rep. Murphy, Gregory [R-NC-3]",Murphy,R,NC,house,116
+G000584,"Rep. Gianforte, Greg [R-MT-At Large]",Gianforte,R,MT,house,116
+M001194,"Rep. Moolenaar, John R. [R-MI-4]",Moolenaar,R,MI,house,116
+K000376,"Rep. Kelly, Mike [R-PA-16]",Kelly,R,PA,house,116
+M001177,"Rep. McClintock, Tom [R-CA-4]",Mcclintock,R,CA,house,116
+W000821,"Rep. Westerman, Bruce [R-AR-4]",Westerman,R,AR,house,116
+D000628,"Rep. Dunn, Neal P. [R-FL-2]",Dunn,R,FL,house,116
+J000301,"Rep. Johnson, Dusty [R-SD-At Large]",Johnson,R,SD,house,116
+B001289,"Rep. Byrne, Bradley [R-AL-1]",Byrne,R,AL,house,116
+C001114,"Rep. Curtis, John R. [R-UT-3]",Curtis,R,UT,house,116
+L000576,"Rep. Long, Billy [R-MO-7]",Long,R,MO,house,116
+G000590,"Rep. Green, Mark E. [R-TN-7]",Green,R,TN,house,116
+L000583,"Rep. Loudermilk, Barry [R-GA-11]",Loudermilk,R,GA,house,116
+K000395,"Rep. Keller, Fred [R-PA-12]",Keller,R,PA,house,116
+J000299,"Rep. Johnson, Mike [R-LA-4]",Johnson,R,LA,house,116
+F000469,"Rep. Fulcher, Russ [R-ID-1]",Fulcher,R,ID,house,116
+A000377,"Rep. Armstrong, Kelly [R-ND-At Large]",Armstrong,R,ND,house,116
+C001118,"Rep. Cline, Ben [R-VA-6]",Cline,R,VA,house,116
+L000585,"Rep. LaHood, Darin [R-IL-18]",Lahood,R,IL,house,116
+B001311,"Rep. Bishop, Dan [R-NC-9]",Bishop,R,NC,house,116
+K000362,"Rep. King, Steve [R-IA-4]",King,R,IA,house,116
+B001295,"Rep. Bost, Mike [R-IL-12]",Bost,R,IL,house,116
+B001248,"Rep. Burgess, Michael C. [R-TX-26]",Burgess,R,TX,house,116
+S001213,"Rep. Steil, Bryan [R-WI-1]",Steil,R,WI,house,116
+G000588,"Rep. Gonzalez, Anthony [R-OH-16]",Gonzalez,R,OH,house,116
+M001165,"Rep. McCarthy, Kevin [R-CA-23]",Mccarthy,R,CA,house,116
+G000560,"Rep. Graves, Tom [R-GA-14]",Graves,R,GA,house,116
+F000459,"Rep. Fleischmann, Charles J. ""Chuck"" [R-TN-3]",Fleischmann,R,TN,house,116
+S001148,"Rep. Simpson, Michael K. [R-ID-2]",Simpson,R,ID,house,116
+B001291,"Rep. Babin, Brian [R-TX-36]",Babin,R,TX,house,116
+D000626,"Rep. Davidson, Warren [R-OH-8]",Davidson,R,OH,house,116
+M001159,"Rep. McMorris Rodgers, Cathy [R-WA-5]",Rodgers,R,WA,house,116
+M001180,"Rep. McKinley, David B. [R-WV-1]",Mckinley,R,WV,house,116
+R000611,"Rep. Riggleman, Denver [R-VA-5]",Riggleman,R,VA,house,116
+G000577,"Rep. Graves, Garret [R-LA-6]",Graves,R,LA,house,116
+M001209,"Rep. McAdams, Ben [D-UT-4]",Mcadams,D,UT,house,116
+M001156,"Rep. McHenry, Patrick T. [R-NC-10]",Mchenry,R,NC,house,116
+R000597,"Rep. Rice, Tom [R-SC-7]",Rice,R,SC,house,116
+S001183,"Rep. Schweikert, David [R-AZ-6]",Schweikert,R,AZ,house,116
+C001120,"Rep. Crenshaw, Dan [R-TX-2]",Crenshaw,R,TX,house,116
+G000568,"Rep. Griffith, H. Morgan [R-VA-9]",Griffith,R,VA,house,116
+R000612,"Rep. Rose, John W. [R-TN-6]",Rose,R,TN,house,116
+S001210,"Rep. Spano, Ross [R-FL-15]",Spano,R,FL,house,116
+T000470,"Rep. Tipton, Scott  R. [R-CO-3]",Tipton,R,CO,house,116
+C000059,"Rep. Calvert, Ken [R-CA-42]",Calvert,R,CA,house,116
+C001087,"Rep. Crawford, Eric A. ""Rick"" [R-AR-1]",Crawford,R,AR,house,116
+H001077,"Rep. Higgins, Clay [R-LA-3]",Higgins,R,LA,house,116
+J000302,"Rep. Joyce, John [R-PA-13]",Joyce,R,PA,house,116
+B001275,"Rep. Bucshon, Larry [R-IN-8]",Bucshon,R,IN,house,116
+H001074,"Rep. Hollingsworth, Trey [R-IN-9]",Hollingsworth,R,IN,house,116
+S001196,"Rep. Stefanik, Elise M. [R-NY-21]",Stefanik,R,NY,house,116
+J000020,"Rep. Jacobs, Chris [R-NY-27]",Jacobs,R,NY,house,116
+R000585,"Rep. Reed, Tom [R-NY-23]",Reed,R,NY,house,116
+R000395,"Rep. Rogers, Harold [R-KY-5]",Rogers,R,KY,house,116
+T000469,"Rep. Tonko, Paul [D-NY-20]",Tonko,D,NY,house,116
+M001206,"Rep. Morelle, Joseph D. [D-NY-25]",Morelle,D,NY,house,116
+K000210,"Rep. King, Peter T. [R-NY-2]",King,R,NY,house,116
+S001201,"Rep. Suozzi, Thomas R. [D-NY-3]",Suozzi,D,NY,house,116
+B001308,"Rep. Brindisi, Anthony [D-NY-22]",Brindisi,D,NY,house,116
+V000081,"Rep. Velazquez, Nydia M. [D-NY-7]",Velazquez,D,NY,house,116
+H001038,"Rep. Higgins, Brian [D-NY-26]",Higgins,D,NY,house,116
+C001067,"Rep. Clarke, Yvette D. [D-NY-9]",Clarke,D,NY,house,116
+N000188,"Rep. Norcross, Donald [D-NJ-1]",Norcross,D,NJ,house,116
+C001078,"Rep. Connolly, Gerald E. [D-VA-11]",Connolly,D,VA,house,116
+N000002,"Rep. Nadler, Jerrold [D-NY-10]",Nadler,D,NY,house,116
+P000604,"Rep. Payne, Donald M., Jr. [D-NJ-10]",Payne,D,NJ,house,116
+S001200,"Rep. Soto, Darren [D-FL-9]",Soto,D,FL,house,116
+C001101,"Rep. Clark, Katherine M. [D-MA-5]",Clark,D,MA,house,116
+M001188,"Rep. Meng, Grace [D-NY-6]",Meng,D,NY,house,116
+P000593,"Rep. Perlmutter, Ed [D-CO-7]",Perlmutter,D,CO,house,116
+M001137,"Rep. Meeks, Gregory W. [D-NY-5]",Meeks,D,NY,house,116
+E000297,"Rep. Espaillat, Adriano [D-NY-13]",Espaillat,D,NY,house,116
+N000191,"Rep. Neguse, Joe [D-CO-2]",Neguse,D,CO,house,116
+R000613,"Rep. Rose, Max [D-NY-11]",Rose,D,NY,house,116
+L000480,"Rep. Lowey, Nita M. [D-NY-17]",Lowey,D,NY,house,116
+M001143,"Rep. McCollum, Betty [D-MN-4]",Mccollum,D,MN,house,116
+J000294,"Rep. Jeffries, Hakeem S. [D-NY-8]",Jeffries,D,NY,house,116
+W000822,"Rep. Watson Coleman, Bonnie [D-NJ-12]",Watson Coleman,D,NJ,house,116
+D000096,"Rep. Davis, Danny K. [D-IL-7]",Davis,D,IL,house,116
+B001286,"Rep. Bustos, Cheri [D-IL-17]",Bustos,D,IL,house,116
+G000559,"Rep. Garamendi, John [D-CA-3]",Garamendi,D,CA,house,116
+D000399,"Rep. Doggett, Lloyd [D-TX-35]",Doggett,D,TX,house,116
+S000248,"Rep. Serrano, Jose E. [D-NY-15]",Serrano,D,NY,house,116
+F000454,"Rep. Foster, Bill [D-IL-11]",Foster,D,IL,house,116
+M001163,"Rep. Matsui, Doris O. [D-CA-6]",Matsui,D,CA,house,116
+Q000023,"Rep. Quigley, Mike [D-IL-5]",Quigley,D,IL,house,116
+M001166,"Rep. McNerney, Jerry [D-CA-9]",Mcnerney,D,CA,house,116
+L000551,"Rep. Lee, Barbara [D-CA-13]",Lee,D,CA,house,116
+E000215,"Rep. Eshoo, Anna G. [D-CA-18]",Eshoo,D,CA,house,116
+W000800,"Rep. Welch, Peter [D-VT-At Large]",Welch,D,VT,house,116
+C001110,"Rep. Correa, J. Luis [D-CA-46]",Correa,D,CA,house,116
+P000613,"Rep. Panetta, Jimmy [D-CA-20]",Panetta,D,CA,house,116
+L000397,"Rep. Lofgren, Zoe [D-CA-19]",Lofgren,D,CA,house,116
+T000460,"Rep. Thompson, Mike [D-CA-5]",Thompson,D,CA,house,116
+N000179,"Rep. Napolitano, Grace F. [D-CA-32]",Napolitano,D,CA,house,116
+S000344,"Rep. Sherman, Brad [D-CA-30]",Sherman,D,CA,house,116
+P000096,"Rep. Pascrell, Bill, Jr. [D-NJ-9]",Pascrell,D,NJ,house,116
+B001285,"Rep. Brownley, Julia [D-CA-26]",Brownley,D,CA,house,116
+S001165,"Rep. Sires, Albio [D-NJ-8]",Sires,D,NJ,house,116
+C001097,"Rep. Cárdenas, Tony [D-CA-29]",Cárdenas,D,CA,house,116
+E000179,"Rep. Engel, Eliot L. [D-NY-16]",Engel,D,NY,house,116
+D000482,"Rep. Doyle, Michael F. [D-PA-18]",Doyle,D,PA,house,116
+V000130,"Rep. Vargas, Juan [D-CA-51]",Vargas,D,CA,house,116
+L000579,"Rep. Lowenthal, Alan S. [D-CA-47]",Lowenthal,D,CA,house,116
+T000474,"Rep. Torres, Norma J. [D-CA-35]",Torres,D,CA,house,116
+R000515,"Rep. Rush, Bobby L. [D-IL-1]",Rush,D,IL,house,116
+L000582,"Rep. Lieu, Ted [D-CA-33]",Lieu,D,CA,house,116
+C001123,"Rep. Cisneros, Gilbert Ray, Jr. [D-CA-39]",Cisneros,D,CA,house,116
+S001150,"Rep. Schiff, Adam B. [D-CA-28]",Schiff,D,CA,house,116
+B001300,"Rep. Barragan, Nanette Diaz [D-CA-44]",Barragan,D,CA,house,116
+B001303,"Rep. Blunt Rochester, Lisa [D-DE-At Large]",Blunt Rochester,D,DE,house,116
+C001112,"Rep. Carbajal, Salud O. [D-CA-24]",Carbajal,D,CA,house,116
+B001270,"Rep. Bass, Karen [D-CA-37]",Bass,D,CA,house,116
+C001066,"Rep. Castor, Kathy [D-FL-14]",Castor,D,FL,house,116
+K000379,"Rep. Kennedy, Joseph P., III [D-MA-4]",Kennedy,D,MA,house,116
+H001090,"Rep. Harder, Josh [D-CA-10]",Harder,D,CA,house,116
+L000562,"Rep. Lynch, Stephen F. [D-MA-8]",Lynch,D,MA,house,116
+P000618,"Rep. Porter, Katie [D-CA-45]",Porter,D,CA,house,116
+C001069,"Rep. Courtney, Joe [D-CT-2]",Courtney,D,CT,house,116
+W000826,"Rep. Wild, Susan [D-PA-7]",Wild,D,PA,house,116
+E000296,"Rep. Evans, Dwight [D-PA-3]",Evans,D,PA,house,116
+P000617,"Rep. Pressley, Ayanna [D-MA-7]",Pressley,D,MA,house,116
+N000015,"Rep. Neal, Richard E. [D-MA-1]",Neal,D,MA,house,116
+L000565,"Rep. Loebsack, David [D-IA-2]",Loebsack,D,IA,house,116
+J000126,"Rep. Johnson, Eddie Bernice [D-TX-30]",Johnson,D,TX,house,116
+B001251,"Rep. Butterfield, G. K. [D-NC-1]",Butterfield,D,NC,house,116
+K000375,"Rep. Keating, William R. [D-MA-9]",Keating,D,MA,house,116
+S001145,"Rep. Schakowsky, Janice D. [D-IL-9]",Schakowsky,D,IL,house,116
+S001168,"Rep. Sarbanes, John P. [D-MD-3]",Sarbanes,D,MD,house,116
+R000486,"Rep. Roybal-Allard, Lucille [D-CA-40]",Roybal-Allard,D,CA,house,116
+D000197,"Rep. DeGette, Diana [D-CO-1]",Degette,D,CO,house,116
+P000608,"Rep. Peters, Scott H. [D-CA-52]",Peters,D,CA,house,116
+C000754,"Rep. Cooper, Jim [D-TN-5]",Cooper,D,TN,house,116
+D000617,"Rep. DelBene, Suzan K. [D-WA-1]",Delbene,D,WA,house,116
+M001196,"Rep. Moulton, Seth [D-MA-6]",Moulton,D,MA,house,116
+O000171,"Rep. O'Halleran, Tom [D-AZ-1]",O'halleran,D,AZ,house,116
+S001190,"Rep. Schneider, Bradley Scott [D-IL-10]",Schneider,D,IL,house,116
+C001059,"Rep. Costa, Jim [D-CA-16]",Costa,D,CA,house,116
+S001209,"Rep. Spanberger, Abigail Davis [D-VA-7]",Spanberger,D,VA,house,116
+B001278,"Rep. Bonamici, Suzanne [D-OR-1]",Bonamici,D,OR,house,116
+L000590,"Rep. Lee, Susie [D-NV-3]",Lee,D,NV,house,116
+L000591,"Rep. Luria, Elaine G. [D-VA-2]",Luria,D,VA,house,116
+K000391,"Rep. Krishnamoorthi, Raja [D-IL-8]",Krishnamoorthi,D,IL,house,116
+G000553,"Rep. Green, Al [D-TX-9]",Green,D,TX,house,116
+G000583,"Rep. Gottheimer, Josh [D-NJ-5]",Gottheimer,D,NJ,house,116
+K000381,"Rep. Kilmer, Derek [D-WA-6]",Kilmer,D,WA,house,116
+P000597,"Rep. Pingree, Chellie [D-ME-1]",Pingree,D,ME,house,116
+M000312,"Rep. McGovern, James P. [D-MA-2]",Mcgovern,D,MA,house,116
+A000371,"Rep. Aguilar, Pete [D-CA-31]",Aguilar,D,CA,house,116
+D000191,"Rep. DeFazio, Peter A. [D-OR-4]",Defazio,D,OR,house,116
+L000559,"Rep. Langevin, James R. [D-RI-2]",Langevin,D,RI,house,116
+Y000062,"Rep. Yarmuth, John A. [D-KY-3]",Yarmuth,D,KY,house,116
+A000369,"Rep. Amodei, Mark E. [R-NV-2]",Amodei,R,NV,house,116
+B001281,"Rep. Beatty, Joyce [D-OH-3]",Beatty,D,OH,house,116
+P000034,"Rep. Pallone, Frank, Jr. [D-NJ-6]",Pallone,D,NJ,house,116
+G000551,"Rep. Grijalva, Raúl M. [D-AZ-3]",Grijalva,D,AZ,house,116
+H001073,"Rep. Hurd, Will [R-TX-23]",Hurd,R,TX,house,116
+D000623,"Rep. DeSaulnier, Mark [D-CA-11]",Desaulnier,D,CA,house,116
+W000806,"Rep. Webster, Daniel [R-FL-11]",Webster,R,FL,house,116
+B000574,"Rep. Blumenauer, Earl [D-OR-3]",Blumenauer,D,OR,house,116
+A000367,"Rep. Amash, Justin [I-MI-3]",Amash,I,MI,house,116
+S000244,"Rep. Sensenbrenner, F. James, Jr. [R-WI-5]",Sensenbrenner,R,WI,house,116
+W000804,"Rep. Wittman, Robert J. [R-VA-1]",Wittman,R,VA,house,116
+M001157,"Rep. McCaul, Michael T. [R-TX-10]",Mccaul,R,TX,house,116
+D000610,"Rep. Deutch, Theodore E. [D-FL-22]",Deutch,D,FL,house,116
+C001084,"Rep. Cicilline, David N. [D-RI-1]",Cicilline,D,RI,house,116
+Y000065,"Rep. Yoho, Ted S. [R-FL-3]",Yoho,R,FL,house,116
+H001072,"Rep. Hill, J. French [R-AR-2]",Hill,R,AR,house,116
+W000814,"Rep. Weber, Randy K., Sr. [R-TX-14]",Weber,R,TX,house,116
+B001284,"Rep. Brooks, Susan W. [R-IN-5]",Brooks,R,IN,house,116
+S001187,"Rep. Stivers, Steve [R-OH-15]",Stivers,R,OH,house,116
+C001072,"Rep. Carson, Andre [D-IN-7]",Carson,D,IN,house,116
+G000579,"Rep. Gallagher, Mike [R-WI-8]",Gallagher,R,WI,house,116
+F000462,"Rep. Frankel, Lois [D-FL-21]",Frankel,D,FL,house,116
+L000593,"Rep. Levin, Mike [D-CA-49]",Levin,D,CA,house,116
+K000385,"Rep. Kelly, Robin L. [D-IL-2]",Kelly,D,IL,house,116
+W000187,"Rep. Waters, Maxine [D-CA-43]",Waters,D,CA,house,116
+M001203,"Rep. Malinowski, Tom [D-NJ-7]",Malinowski,D,NJ,house,116
+T000468,"Rep. Titus, Dina [D-NV-1]",Titus,D,NV,house,116
+B001292,"Rep. Beyer, Donald S., Jr. [D-VA-8]",Beyer,D,VA,house,116
+K000009,"Rep. Kaptur, Marcy [D-OH-9]",Kaptur,D,OH,house,116
+Z000017,"Rep. Zeldin, Lee M. [R-NY-1]",Zeldin,R,NY,house,116
+W000797,"Rep. Wasserman Schultz, Debbie [D-FL-23]",Wasserman Schultz,D,FL,house,116
+V000108,"Rep. Visclosky, Peter J. [D-IN-1]",Visclosky,D,IN,house,116
+P000607,"Rep. Pocan, Mark [D-WI-2]",Pocan,D,WI,house,116
+J000298,"Rep. Jayapal, Pramila [D-WA-7]",Jayapal,D,WA,house,116
+R000577,"Rep. Ryan, Tim [D-OH-13]",Ryan,D,OH,house,116
+S000185,"Rep. Scott, Robert C. ""Bobby"" [D-VA-3]",Scott,D,VA,house,116
+P000258,"Rep. Peterson, Collin C. [D-MN-7]",Peterson,D,MN,house,116
+V000133,"Rep. Van Drew, Jefferson [R-NJ-2]",Van Drew,R,NJ,house,116
+G000359,"Sen. Graham, Lindsey [R-SC]",Graham,R,SC,house,116
+V000128,"Sen. Van Hollen, Chris [D-MD]",Van Hollen,D,MD,house,116
+C001035,"Sen. Collins, Susan M. [R-ME]",Collins,R,ME,house,116
+W000805,"Sen. Warner, Mark R. [D-VA]",Warner,D,VA,house,116
+K000384,"Sen. Kaine, Tim [D-VA]",Kaine,D,VA,house,116
+C001088,"Sen. Coons, Christopher A. [D-DE]",Coons,D,DE,house,116
+K000383,"Sen. King, Angus S., Jr. [I-ME]",King,I,ME,house,116
+M001153,"Sen. Murkowski, Lisa [R-AK]",Murkowski,R,AK,house,116
+I000055,"Sen. Isakson, Johnny [R-GA]",Isakson,R,GA,house,116
+G000562,"Sen. Gardner, Cory [R-CO]",Gardner,R,CO,house,116
+S001191,"Sen. Sinema, Kyrsten [D-AZ]",Sinema,D,AZ,house,116
+S001181,"Sen. Shaheen, Jeanne [D-NH]",Shaheen,D,NH,house,116
+H001076,"Sen. Hassan, Margaret Wood [D-NH]",Hassan,D,NH,house,116
+M001160,"Rep. Moore, Gwen [D-WI-4]",Moore,D,WI,house,116
+S001205,"Rep. Scanlon, Mary Gay [D-PA-5]",Scanlon,D,PA,house,116
+U000040,"Rep. Underwood, Lauren [D-IL-14]",Underwood,D,IL,house,116
+H001083,"Rep. Horn, Kendra S. [D-OK-5]",Horn,D,OK,house,116
+K000386,"Rep. Katko, John [R-NY-24]",Katko,R,NY,house,116
+O000173,"Rep. Omar, Ilhan [D-MN-5]",Omar,D,MN,house,116
+U000031,"Rep. Upton, Fred [R-MI-6]",Upton,R,MI,house,116
+R000616,"Rep. Rouda, Harley [D-CA-48]",Rouda,D,CA,house,116
+S001207,"Rep. Sherrill, Mikie [D-NJ-11]",Sherrill,D,NJ,house,116
+G000574,"Rep. Gallego, Ruben [D-AZ-7]",Gallego,D,AZ,house,116
+H001085,"Rep. Houlahan, Chrissy [D-PA-6]",Houlahan,D,PA,house,116
+R000576,"Rep. Ruppersberger, C. A. Dutch [D-MD-2]",Ruppersberger,D,MD,house,116
+R000606,"Rep. Raskin, Jamie [D-MD-8]",Raskin,D,MD,house,116
+F000467,"Rep. Finkenauer, Abby [D-IA-1]",Finkenauer,D,IA,house,116
+L000557,"Rep. Larson, John B. [D-CT-1]",Larson,D,CT,house,116
+C001049,"Rep. Clay, Wm. Lacy [D-MO-1]",Clay,D,MO,house,116
+B000755,"Rep. Brady, Kevin [R-TX-8]",Brady,R,TX,house,116
+C001094,"Rep. Cook, Paul [R-CA-8]",Cook,R,CA,house,116
+T000463,"Rep. Turner, Michael R. [R-OH-10]",Turner,R,OH,house,116
+B000490,"Rep. Bishop, Sanford D., Jr. [D-GA-2]",Bishop,D,GA,house,116
+Y000033,"Rep. Young, Don [R-AK-At Large]",Young,R,AK,house,116
+K000388,"Rep. Kelly, Trent [R-MS-1]",Kelly,R,MS,house,116
+C001055,"Rep. Case, Ed [D-HI-1]",Case,D,HI,house,116
+K000368,"Rep. Kirkpatrick, Ann [D-AZ-2]",Kirkpatrick,D,AZ,house,116
+B001304,"Rep. Brown, Anthony G. [D-MD-4]",Brown,D,MD,house,116
+J000295,"Rep. Joyce, David P. [R-OH-14]",Joyce,R,OH,house,116
+L000560,"Rep. Larsen, Rick [D-WA-2]",Larsen,D,WA,house,116
+R000588,"Rep. Richmond, Cedric L. [D-LA-2]",Richmond,D,LA,house,116
+W000808,"Rep. Wilson, Frederica S. [D-FL-24]",Wilson,D,FL,house,116
+D000627,"Rep. Demings, Val Butler [D-FL-10]",Demings,D,FL,house,116
+T000472,"Rep. Takano, Mark [D-CA-41]",Takano,D,CA,house,116
+M001200,"Rep. McEachin, A. Donald [D-VA-4]",Mceachin,D,VA,house,116
+C000984,"Rep. Cummings, Elijah E. [D-MD-7]",Cummings,D,MD,house,116
+M000087,"Rep. Maloney, Carolyn B. [D-NY-12]",Maloney,D,NY,house,116
+L000287,"Rep. Lewis, John [D-GA-5]",Lewis,D,GA,house,116
+S001185,"Rep. Sewell, Terri A. [D-AL-7]",Sewell,D,AL,house,116
+T000193,"Rep. Thompson, Bennie G. [D-MS-2]",Thompson,D,MS,house,116
+S001156,"Rep. Sánchez, Linda T. [D-CA-38]",Sánchez,D,CA,house,116
+G000585,"Rep. Gomez, Jimmy [D-CA-34]",Gomez,D,CA,house,116
+M001202,"Rep. Murphy, Stephanie N. [D-FL-7]",Murphy,D,FL,house,116
+V000132,"Rep. Vela, Filemon [D-TX-34]",Vela,D,TX,house,116
+S000510,"Rep. Smith, Adam [D-WA-9]",Smith,D,WA,house,116
+D000598,"Rep. Davis, Susan A. [D-CA-53]",Davis,D,CA,house,116
+F000455,"Rep. Fudge, Marcia L. [D-OH-11]",Fudge,D,OH,house,116
+D000216,"Rep. DeLauro, Rosa L. [D-CT-3]",Delauro,D,CT,house,116
+C000537,"Rep. Clyburn, James E. [D-SC-6]",Clyburn,D,SC,house,116
+C001091,"Rep. Castro, Joaquin [D-TX-20]",Castro,D,TX,house,116
+H001047,"Rep. Himes, James A. [D-CT-4]",Himes,D,CT,house,116
+A000370,"Rep. Adams, Alma S. [D-NC-12]",Adams,D,NC,house,116
+V000131,"Rep. Veasey, Marc A. [D-TX-33]",Veasey,D,TX,house,116
+S001193,"Rep. Swalwell, Eric [D-CA-15]",Swalwell,D,CA,house,116
+C001080,"Rep. Chu, Judy [D-CA-27]",Chu,D,CA,house,116
+C001061,"Rep. Cleaver, Emanuel [D-MO-5]",Cleaver,D,MO,house,116
+H001087,"Rep. Hill, Katie [D-CA-25]",Hill,D,CA,house,116
+W000825,"Rep. Wexton, Jennifer [D-VA-10]",Wexton,D,VA,house,116
+H001080,"Rep. Haaland, Debra A. [D-NM-1]",Haaland,D,NM,house,116
+G000587,"Rep. Garcia, Sylvia R. [D-TX-29]",Garcia,D,TX,house,116
+O000172,"Rep. Ocasio-Cortez, Alexandria [D-NY-14]",Ocasio-Cortez,D,NY,house,116
+G000586,"Rep. Garcia, Jesus G. [D-IL-4]",Garcia,D,IL,house,116
+H001066,"Rep. Horsford, Steven [D-NV-4]",Horsford,D,NV,house,116
+C001121,"Rep. Crow, Jason [D-CO-6]",Crow,D,CO,house,116
+M001207,"Rep. Mucarsel-Powell, Debbie [D-FL-26]",Mucarsel-Powell,D,FL,house,116
+G000571,"Rep. Gabbard, Tulsi [D-HI-2]",Gabbard,D,HI,house,116
+A000376,"Rep. Allred, Colin Z. [D-TX-32]",Allred,D,TX,house,116
+E000299,"Rep. Escobar, Veronica [D-TX-16]",Escobar,D,TX,house,116
+S001206,"Rep. Shalala, Donna E. [D-FL-27]",Shalala,D,FL,house,116
+D000629,"Rep. Davids, Sharice [D-KS-3]",Davids,D,KS,house,116
+H000874,"Rep. Hoyer, Steny H. [D-MD-5]",Hoyer,D,MD,house,116
+H001081,"Rep. Hayes, Jahana [D-CT-5]",Hayes,D,CT,house,116
+H001064,"Rep. Heck, Denny [D-WA-10]",Heck,D,WA,house,116
+B001287,"Rep. Bera, Ami [D-CA-7]",Bera,D,CA,house,116
+R000599,"Rep. Ruiz, Raul [D-CA-36]",Ruiz,D,CA,house,116
+C001063,"Rep. Cuellar, Henry [D-TX-28]",Cuellar,D,TX,house,116
+F000468,"Rep. Fletcher, Lizzie [D-TX-7]",Fletcher,D,TX,house,116
+S001216,"Rep. Schrier, Kim [D-WA-8]",Schrier,D,WA,house,116
+S001211,"Rep. Stanton, Greg [D-AZ-9]",Stanton,D,AZ,house,116
+M000687,"Rep. Mfume, Kweisi [D-MD-7]",Mfume,D,MD,house,116
+S000364,"Rep. Shimkus, John [R-IL-15]",Shimkus,R,IL,house,116
+R000575,"Rep. Rogers, Mike D. [R-AL-3]",Rogers,R,AL,house,116
+M001205,"Rep. Miller, Carol D. [R-WV-3]",Miller,R,WV,house,116
+D000600,"Rep. Diaz-Balart, Mario [R-FL-25]",Diaz-Balart,R,FL,house,116
+T000165,"Rep. Tiffany, Thomas P. [R-WI-7]",Tiffany,R,WI,house,116
+D000616,"Rep. DesJarlais, Scott [R-TN-4]",Desjarlais,R,TN,house,116
+L000491,"Rep. Lucas, Frank D. [R-OK-3]",Lucas,R,OK,house,116
+G000592,"Rep. Golden, Jared F. [D-ME-2]",Golden,D,ME,house,116
+W000809,"Rep. Womack, Steve [R-AR-3]",Womack,R,AR,house,116
+C001051,"Rep. Carter, John R. [R-TX-31]",Carter,R,TX,house,116
+G000377,"Rep. Granger, Kay [R-TX-12]",Granger,R,TX,house,116
+B001306,"Rep. Balderson, Troy [R-OH-12]",Balderson,R,OH,house,116
+B001309,"Rep. Burchett, Tim [R-TN-2]",Burchett,R,TN,house,116
+N000181,"Rep. Nunes, Devin [R-CA-22]",Nunes,R,CA,house,116
+H001056,"Rep. Herrera Beutler, Jaime [R-WA-3]",Herrera Beutler,R,WA,house,116
+P000615,"Rep. Pence, Greg [R-IN-6]",Pence,R,IN,house,116
+M001179,"Rep. Marino, Tom [R-PA-12]",Marino,R,PA,house,116
+W000791,"Rep. Walden, Greg [R-OR-2]",Walden,R,OR,house,116
+T000238,"Rep. Thornberry, Mac [R-TX-13]",Thornberry,R,TX,house,116
+P000197,"Rep. Pelosi, Nancy [D-CA-12]",Pelosi,D,CA,house,116
+G000061,"Rep. Garcia, Mike [R-CA-25]",Garcia,R,CA,house,116
+R000584,"Sen. Risch, James E. [R-ID]",Risch,R,ID,house,116
+C000880,"Sen. Crapo, Mike [R-ID]",Crapo,R,ID,house,116
+M001176,"Sen. Merkley, Jeff [D-OR]",Merkley,D,OR,house,116
+R000608,"Sen. Rosen, Jacky [D-NV]",Rosen,D,NV,house,116
+H001092,"Rep. Hall, Kwanza [D-GA-5]",Hall,D,GA,house,116
+A000367,"Rep. Amash, Justin [L-MI-3]",Amash,L,MI,house,116
+L000174,"Sen. Leahy, Patrick J. [D-VT]",Leahy,D,VT,house,116
+H001089,"Sen. Hawley, Josh [R-MO]",Hawley,R,MO,house,116
+S000148,"Sen. Schumer, Charles E. [D-NY]",Schumer,D,NY,house,116
+L000594,"Sen. Loeffler, Kelly [R-GA]",Loeffler,R,GA,house,116
+L000582,"Rep. Lieu, Ted [D-CA-33]",Lieu,D,CA,house,117
+H001071,"Rep. Hice, Jody B. [R-GA-10]",Hice,R,GA,house,117
+J000032,"Rep. Jackson Lee, Sheila [D-TX-18]",Jackson Lee,D,TX,house,117
+S001145,"Rep. Schakowsky, Janice D. [D-IL-9]",Schakowsky,D,IL,house,117
+B001302,"Rep. Biggs, Andy [R-AZ-5]",Biggs,R,AZ,house,117
+B001285,"Rep. Brownley, Julia [D-CA-26]",Brownley,D,CA,house,117
+L000551,"Rep. Lee, Barbara [D-CA-13]",Lee,D,CA,house,117
+V000081,"Rep. Velazquez, Nydia M. [D-NY-7]",Velazquez,D,NY,house,117
+M001208,"Rep. McBath, Lucy [D-GA-6]",Mcbath,D,GA,house,117
+C001080,"Rep. Chu, Judy [D-CA-27]",Chu,D,CA,house,117
+M001188,"Rep. Meng, Grace [D-NY-6]",Meng,D,NY,house,117
+H001081,"Rep. Hayes, Jahana [D-CT-5]",Hayes,D,CT,house,117
+J000298,"Rep. Jayapal, Pramila [D-WA-7]",Jayapal,D,WA,house,117
+H000324,"Rep. Hastings, Alcee L. [D-FL-20]",Hastings,D,FL,house,117
+S001165,"Rep. Sires, Albio [D-NJ-8]",Sires,D,NJ,house,117
+M000087,"Rep. Maloney, Carolyn B. [D-NY-12]",Maloney,D,NY,house,117
+K000394,"Rep. Kim, Andy [D-NJ-3]",Kim,D,NJ,house,117
+R000486,"Rep. Roybal-Allard, Lucille [D-CA-40]",Roybal-Allard,D,CA,house,117
+K000368,"Rep. Kirkpatrick, Ann [D-AZ-2]",Kirkpatrick,D,AZ,house,117
+C001068,"Rep. Cohen, Steve [D-TN-9]",Cohen,D,TN,house,117
+F000462,"Rep. Frankel, Lois [D-FL-21]",Frankel,D,FL,house,117
+S001159,"Rep. Strickland, Marilyn [D-WA-10]",Strickland,D,WA,house,117
+A000378,"Rep. Axne, Cynthia [D-IA-3]",Axne,D,IA,house,117
+T000468,"Rep. Titus, Dina [D-NV-1]",Titus,D,NV,house,117
+T000479,"Rep. Taylor, Van [R-TX-3]",Taylor,R,TX,house,117
+G000595,"Rep. Good, Bob [R-VA-5]",Good,R,VA,house,117
+R000614,"Rep. Roy, Chip [R-TX-21]",Roy,R,TX,house,117
+H001084,"Rep. Herrell, Yvette [R-NM-2]",Herrell,R,NM,house,117
+P000605,"Rep. Perry, Scott [R-PA-10]",Perry,R,PA,house,117
+T000165,"Rep. Tiffany, Thomas P. [R-WI-7]",Tiffany,R,WI,house,117
+R000103,"Rep. Rosendale Sr., Matthew M. [R-MT-At Large]",Rosendale,R,MT,house,117
+B000825,"Rep. Boebert, Lauren [R-CO-3]",Boebert,R,CO,house,117
+B001291,"Rep. Babin, Brian [R-TX-36]",Babin,R,TX,house,117
+B001305,"Rep. Budd, Ted [R-NC-13]",Budd,R,NC,house,117
+B001274,"Rep. Brooks, Mo [R-AL-5]",Brooks,R,AL,house,117
+B001299,"Rep. Banks, Jim [R-IN-3]",Banks,R,IN,house,117
+G000596,"Rep. Greene, Marjorie Taylor [R-GA-14]",Greene,R,GA,house,117
+G000565,"Rep. Gosar, Paul A. [R-AZ-4]",Gosar,R,AZ,house,117
+G000578,"Rep. Gaetz, Matt [R-FL-1]",Gaetz,R,FL,house,117
+M001212,"Rep. Moore, Barry [R-AL-2]",Moore,R,AL,house,117
+B001311,"Rep. Bishop, Dan [R-NC-9]",Bishop,R,NC,house,117
+N000190,"Rep. Norman, Ralph [R-SC-5]",Norman,R,SC,house,117
+S001214,"Rep. Steube, W. Gregory [R-FL-17]",Steube,R,FL,house,117
+W000814,"Rep. Weber, Randy K., Sr. [R-TX-14]",Weber,R,TX,house,117
+C001115,"Rep. Cloud, Michael [R-TX-27]",Cloud,R,TX,house,117
+C001116,"Rep. Clyde, Andrew S. [R-GA-9]",Clyde,R,GA,house,117
+P000599,"Rep. Posey, Bill [R-FL-8]",Posey,R,FL,house,117
+M001211,"Rep. Miller, Mary E. [R-IL-15]",Miller,R,IL,house,117
+D000626,"Rep. Davidson, Warren [R-OH-8]",Davidson,R,OH,house,117
+G000589,"Rep. Gooden, Lance [R-TX-5]",Gooden,R,TX,house,117
+R000603,"Rep. Rouzer, David [R-NC-7]",Rouzer,R,NC,house,117
+S001168,"Rep. Sarbanes, John P. [D-MD-3]",Sarbanes,D,MD,house,117
+P000197,"Rep. Pelosi, Nancy [D-CA-12]",Pelosi,D,CA,house,117
+L000397,"Rep. Lofgren, Zoe [D-CA-19]",Lofgren,D,CA,house,117
+H000874,"Rep. Hoyer, Steny H. [D-MD-5]",Hoyer,D,MD,house,117
+C000537,"Rep. Clyburn, James E. [D-SC-6]",Clyburn,D,SC,house,117
+S001150,"Rep. Schiff, Adam B. [D-CA-28]",Schiff,D,CA,house,117
+S000510,"Rep. Smith, Adam [D-WA-9]",Smith,D,WA,house,117
+E000297,"Rep. Espaillat, Adriano [D-NY-13]",Espaillat,D,NY,house,117
+A000370,"Rep. Adams, Alma S. [D-NC-12]",Adams,D,NC,house,117
+B001287,"Rep. Bera, Ami [D-CA-7]",Bera,D,CA,house,117
+C001072,"Rep. Carson, Andre [D-IN-7]",Carson,D,IN,house,117
+L000592,"Rep. Levin, Andy [D-MI-9]",Levin,D,MI,house,117
+K000382,"Rep. Kuster, Ann M. [D-NH-2]",Kuster,D,NH,house,117
+E000215,"Rep. Eshoo, Anna G. [D-CA-18]",Eshoo,D,CA,house,117
+F000454,"Rep. Foster, Bill [D-IL-11]",Foster,D,IL,house,117
+R000515,"Rep. Rush, Bobby L. [D-IL-1]",Rush,D,IL,house,117
+S001190,"Rep. Schneider, Bradley Scott [D-IL-10]",Schneider,D,IL,house,117
+S000344,"Rep. Sherman, Brad [D-CA-30]",Sherman,D,CA,house,117
+L000581,"Rep. Lawrence, Brenda L. [D-MI-14]",Lawrence,D,MI,house,117
+B001296,"Rep. Boyle, Brendan F. [D-PA-2]",Boyle,D,PA,house,117
+H001038,"Rep. Higgins, Brian [D-NY-26]",Higgins,D,NY,house,117
+P000614,"Rep. Pappas, Chris [D-NH-1]",Pappas,D,NH,house,117
+B001224,"Rep. Bush, Cori [D-MO-1]",Bush,D,MO,house,117
+P000523,"Rep. Price, David E. [D-NC-4]",Price,D,NC,house,117
+S001157,"Rep. Scott, David [D-GA-13]",Scott,D,GA,house,117
+T000483,"Rep. Trone, David J. [D-MD-6]",Trone,D,MD,house,117
+P000616,"Rep. Phillips, Dean [D-MN-3]",Phillips,D,MN,house,117
+H001080,"Rep. Haaland, Debra A. [D-NM-1]",Haaland,D,NM,house,117
+W000797,"Rep. Wasserman Schultz, Debbie [D-FL-23]",Wasserman Schultz,D,FL,house,117
+R000305,"Rep. Ross, Deborah K. [D-NC-2]",Ross,D,NC,house,117
+K000381,"Rep. Kilmer, Derek [D-WA-6]",Kilmer,D,WA,house,117
+D000197,"Rep. DeGette, Diana [D-CO-1]",Degette,D,CO,house,117
+B001292,"Rep. Beyer, Donald S., Jr. [D-VA-8]",Beyer,D,VA,house,117
+N000188,"Rep. Norcross, Donald [D-NJ-1]",Norcross,D,NJ,house,117
+E000296,"Rep. Evans, Dwight [D-PA-3]",Evans,D,PA,house,117
+B000574,"Rep. Blumenauer, Earl [D-OR-3]",Blumenauer,D,OR,house,117
+C001055,"Rep. Case, Ed [D-HI-1]",Case,D,HI,house,117
+C001078,"Rep. Connolly, Gerald E. [D-VA-11]",Connolly,D,VA,house,117
+J000294,"Rep. Jeffries, Hakeem S. [D-NY-8]",Jeffries,D,NY,house,117
+J000288,"Rep. Johnson, Henry C. ""Hank,"" Jr. [D-GA-4]",Johnson,D,GA,house,117
+O000173,"Rep. Omar, Ilhan [D-MN-5]",Omar,D,MN,house,117
+R000606,"Rep. Raskin, Jamie [D-MD-8]",Raskin,D,MD,house,117
+G000592,"Rep. Golden, Jared F. [D-ME-2]",Golden,D,ME,house,117
+H001068,"Rep. Huffman, Jared [D-CA-2]",Huffman,D,CA,house,117
+N000002,"Rep. Nadler, Jerrold [D-NY-10]",Nadler,D,NY,house,117
+C000754,"Rep. Cooper, Jim [D-TN-5]",Cooper,D,TN,house,117
+G000585,"Rep. Gomez, Jimmy [D-CA-34]",Gomez,D,CA,house,117
+P000613,"Rep. Panetta, Jimmy [D-CA-20]",Panetta,D,CA,house,117
+C001069,"Rep. Courtney, Joe [D-CT-2]",Courtney,D,CT,house,117
+M001206,"Rep. Morelle, Joseph D. [D-NY-25]",Morelle,D,NY,house,117
+B001281,"Rep. Beatty, Joyce [D-OH-3]",Beatty,D,OH,house,117
+V000130,"Rep. Vargas, Juan [D-CA-51]",Vargas,D,CA,house,117
+K000396,"Rep. Kahele, Kaiali'i [D-HI-2]",Kahele,D,HI,house,117
+C001101,"Rep. Clark, Katherine M. [D-MA-5]",Clark,D,MA,house,117
+C001066,"Rep. Castor, Kathy [D-FL-14]",Castor,D,FL,house,117
+M001135,"Rep. Manning, Kathy E. [D-NC-6]",Manning,D,NC,house,117
+M000687,"Rep. Mfume, Kweisi [D-MD-7]",Mfume,D,MD,house,117
+U000040,"Rep. Underwood, Lauren [D-IL-14]",Underwood,D,IL,house,117
+B001303,"Rep. Blunt Rochester, Lisa [D-DE-At Large]",Blunt Rochester,D,DE,house,117
+T000482,"Rep. Trahan, Lori [D-MA-3]",Trahan,D,MA,house,117
+C001110,"Rep. Correa, J. Luis [D-CA-46]",Correa,D,CA,house,117
+D000631,"Rep. Dean, Madeleine [D-PA-4]",Dean,D,PA,house,117
+K000009,"Rep. Kaptur, Marcy [D-OH-9]",Kaptur,D,OH,house,117
+N000192,"Rep. Newman, Marie [D-IL-3]",Newman,D,IL,house,117
+D000623,"Rep. DeSaulnier, Mark [D-CA-11]",Desaulnier,D,CA,house,117
+Q000023,"Rep. Quigley, Mike [D-IL-5]",Quigley,D,IL,house,117
+T000460,"Rep. Thompson, Mike [D-CA-5]",Thompson,D,CA,house,117
+J000306,"Rep. Jones, Mondaire [D-NY-17]",Jones,D,NY,house,117
+B001300,"Rep. Barragan, Nanette Diaz [D-CA-44]",Barragan,D,CA,house,117
+W000788,"Rep. Williams, Nikema [D-GA-5]",Williams,D,GA,house,117
+T000474,"Rep. Torres, Norma J. [D-CA-35]",Torres,D,CA,house,117
+D000191,"Rep. DeFazio, Peter A. [D-OR-4]",Defazio,D,OR,house,117
+W000800,"Rep. Welch, Peter [D-VT-At Large]",Welch,D,VT,house,117
+K000391,"Rep. Krishnamoorthi, Raja [D-IL-8]",Krishnamoorthi,D,IL,house,117
+G000551,"Rep. Grijalva, Raúl M. [D-AZ-3]",Grijalva,D,AZ,house,117
+K000385,"Rep. Kelly, Robin L. [D-IL-2]",Kelly,D,IL,house,117
+D000216,"Rep. DeLauro, Rosa L. [D-CT-3]",Delauro,D,CT,house,117
+G000574,"Rep. Gallego, Ruben [D-AZ-7]",Gallego,D,AZ,house,117
+B000490,"Rep. Bishop, Sanford D., Jr. [D-GA-2]",Bishop,D,GA,house,117
+J000305,"Rep. Jacobs, Sara [D-CA-53]",Jacobs,D,CA,house,117
+C001117,"Rep. Casten, Sean [D-IL-6]",Casten,D,IL,house,117
+D000629,"Rep. Davids, Sharice [D-KS-3]",Davids,D,KS,house,117
+H001066,"Rep. Horsford, Steven [D-NV-4]",Horsford,D,NV,house,117
+W000826,"Rep. Wild, Susan [D-PA-7]",Wild,D,PA,house,117
+L000590,"Rep. Lee, Susie [D-NV-3]",Lee,D,NV,house,117
+D000617,"Rep. DelBene, Suzan K. [D-WA-1]",Delbene,D,WA,house,117
+B001278,"Rep. Bonamici, Suzanne [D-OR-1]",Bonamici,D,OR,house,117
+D000610,"Rep. Deutch, Theodore E. [D-FL-22]",Deutch,D,FL,house,117
+L000273,"Rep. Leger Fernandez, Teresa [D-NM-3]",Leger Fernandez,D,NM,house,117
+M001203,"Rep. Malinowski, Tom [D-NJ-7]",Malinowski,D,NJ,house,117
+D000627,"Rep. Demings, Val Butler [D-FL-10]",Demings,D,FL,house,117
+E000299,"Rep. Escobar, Veronica [D-TX-16]",Escobar,D,TX,house,117
+C001067,"Rep. Clarke, Yvette D. [D-NY-9]",Clarke,D,NY,house,117
+L000579,"Rep. Lowenthal, Alan S. [D-CA-47]",Lowenthal,D,CA,house,117
+C001119,"Rep. Craig, Angie [D-MN-2]",Craig,D,MN,house,117
+B001304,"Rep. Brown, Anthony G. [D-MD-4]",Brown,D,MD,house,117
+P000617,"Rep. Pressley, Ayanna [D-MA-7]",Pressley,D,MA,house,117
+M001143,"Rep. McCollum, Betty [D-MN-4]",Mccollum,D,MN,house,117
+K000375,"Rep. Keating, William R. [D-MA-9]",Keating,D,MA,house,117
+P000096,"Rep. Pascrell, Bill, Jr. [D-NJ-9]",Pascrell,D,NJ,house,117
+W000822,"Rep. Watson Coleman, Bonnie [D-NJ-12]",Watson Coleman,D,NJ,house,117
+P000597,"Rep. Pingree, Chellie [D-ME-1]",Pingree,D,ME,house,117
+H001085,"Rep. Houlahan, Chrissy [D-PA-6]",Houlahan,D,PA,house,117
+K000380,"Rep. Kildee, Daniel T. [D-MI-5]",Kildee,D,MI,house,117
+D000096,"Rep. Davis, Danny K. [D-IL-7]",Davis,D,IL,house,117
+C001084,"Rep. Cicilline, David N. [D-RI-1]",Cicilline,D,RI,house,117
+D000624,"Rep. Dingell, Debbie [D-MI-12]",Dingell,D,MI,house,117
+P000604,"Rep. Payne, Donald M., Jr. [D-NJ-10]",Payne,D,NJ,house,117
+R000576,"Rep. Ruppersberger, C. A. Dutch [D-MD-2]",Ruppersberger,D,MD,house,117
+P000593,"Rep. Perlmutter, Ed [D-CO-7]",Perlmutter,D,CO,house,117
+J000126,"Rep. Johnson, Eddie Bernice [D-TX-30]",Johnson,D,TX,house,117
+S001193,"Rep. Swalwell, Eric [D-CA-15]",Swalwell,D,CA,house,117
+V000132,"Rep. Vela, Filemon [D-TX-34]",Vela,D,TX,house,117
+P000034,"Rep. Pallone, Frank, Jr. [D-NJ-6]",Pallone,D,NJ,house,117
+N000179,"Rep. Napolitano, Grace F. [D-CA-32]",Napolitano,D,CA,house,117
+S001211,"Rep. Stanton, Greg [D-AZ-9]",Stanton,D,AZ,house,117
+M001160,"Rep. Moore, Gwen [D-WI-4]",Moore,D,WI,house,117
+C001063,"Rep. Cuellar, Henry [D-TX-28]",Cuellar,D,TX,house,117
+S001175,"Rep. Speier, Jackie [D-CA-14]",Speier,D,CA,house,117
+A000148,"Rep. Auchincloss, Jake [D-MA-4]",Auchincloss,D,MA,house,117
+C001121,"Rep. Crow, Jason [D-CO-6]",Crow,D,CO,house,117
+H001047,"Rep. Himes, James A. [D-CT-4]",Himes,D,CT,house,117
+M000312,"Rep. McGovern, James P. [D-MA-2]",Mcgovern,D,MA,house,117
+C001091,"Rep. Castro, Joaquin [D-TX-20]",Castro,D,TX,house,117
+H001090,"Rep. Harder, Josh [D-CA-10]",Harder,D,CA,house,117
+B001270,"Rep. Bass, Karen [D-CA-37]",Bass,D,CA,house,117
+P000618,"Rep. Porter, Katie [D-CA-45]",Porter,D,CA,house,117
+S001216,"Rep. Schrier, Kim [D-WA-8]",Schrier,D,WA,house,117
+S001156,"Rep. Sánchez, Linda T. [D-CA-38]",Sánchez,D,CA,house,117
+V000131,"Rep. Veasey, Marc A. [D-TX-33]",Veasey,D,TX,house,117
+P000607,"Rep. Pocan, Mark [D-WI-2]",Pocan,D,WI,house,117
+T000472,"Rep. Takano, Mark [D-CA-41]",Takano,D,CA,house,117
+S001205,"Rep. Scanlon, Mary Gay [D-PA-5]",Scanlon,D,PA,house,117
+D000482,"Rep. Doyle, Michael F. [D-PA-18]",Doyle,D,PA,house,117
+T000469,"Rep. Tonko, Paul [D-NY-20]",Tonko,D,NY,house,117
+T000481,"Rep. Tlaib, Rashida [D-MI-13]",Tlaib,D,MI,house,117
+R000599,"Rep. Ruiz, Raul [D-CA-36]",Ruiz,D,CA,house,117
+L000560,"Rep. Larsen, Rick [D-WA-2]",Larsen,D,WA,house,117
+T000486,"Rep. Torres, Ritchie [D-NY-15]",Torres,D,NY,house,117
+K000188,"Rep. Kind, Ron [D-WI-3]",Kind,D,WI,house,117
+C001112,"Rep. Carbajal, Salud O. [D-CA-24]",Carbajal,D,CA,house,117
+M001185,"Rep. Maloney, Sean Patrick [D-NY-18]",Maloney,D,NY,house,117
+M001196,"Rep. Moulton, Seth [D-MA-6]",Moulton,D,MA,house,117
+L000562,"Rep. Lynch, Stephen F. [D-MA-8]",Lynch,D,MA,house,117
+S001185,"Rep. Sewell, Terri A. [D-AL-7]",Sewell,D,AL,house,117
+S001201,"Rep. Suozzi, Thomas R. [D-NY-3]",Suozzi,D,NY,house,117
+R000577,"Rep. Ryan, Tim [D-OH-13]",Ryan,D,OH,house,117
+C001097,"Rep. Cárdenas, Tony [D-CA-29]",Cárdenas,D,CA,house,117
+G000581,"Rep. Gonzalez, Vicente [D-TX-15]",Gonzalez,D,TX,house,117
+S000185,"Rep. Scott, Robert C. ""Bobby"" [D-VA-3]",Scott,D,VA,house,117
+A000376,"Rep. Allred, Colin Z. [D-TX-32]",Allred,D,TX,house,117
+L000588,"Rep. Lamb, Conor [D-PA-17]",Lamb,D,PA,house,117
+S001200,"Rep. Soto, Darren [D-FL-9]",Soto,D,FL,house,117
+B001251,"Rep. Butterfield, G. K. [D-NC-1]",Butterfield,D,NC,house,117
+S001215,"Rep. Stevens, Haley M. [D-MI-11]",Stevens,D,MI,house,117
+M001166,"Rep. McNerney, Jerry [D-CA-9]",Mcnerney,D,CA,house,117
+C001059,"Rep. Costa, Jim [D-CA-16]",Costa,D,CA,house,117
+L000559,"Rep. Langevin, James R. [D-RI-2]",Langevin,D,RI,house,117
+N000191,"Rep. Neguse, Joe [D-CO-2]",Neguse,D,CO,house,117
+G000559,"Rep. Garamendi, John [D-CA-3]",Garamendi,D,CA,house,117
+L000557,"Rep. Larson, John B. [D-CT-1]",Larson,D,CT,house,117
+Y000062,"Rep. Yarmuth, John A. [D-KY-3]",Yarmuth,D,KY,house,117
+D000399,"Rep. Doggett, Lloyd [D-TX-35]",Doggett,D,TX,house,117
+C001090,"Rep. Cartwright, Matt [D-PA-8]",Cartwright,D,PA,house,117
+W000187,"Rep. Waters, Maxine [D-CA-43]",Waters,D,CA,house,117
+P000608,"Rep. Peters, Scott H. [D-CA-52]",Peters,D,CA,house,117
+O000172,"Rep. Ocasio-Cortez, Alexandria [D-NY-14]",Ocasio-Cortez,D,NY,house,117
+D000630,"Rep. Delgado, Antonio [D-NY-19]",Delgado,D,NY,house,117
+B001312,"Rep. Bourdeaux, Carolyn [D-GA-7]",Bourdeaux,D,GA,house,117
+C001111,"Rep. Crist, Charlie [D-FL-13]",Crist,D,FL,house,117
+B001286,"Rep. Bustos, Cheri [D-IL-17]",Bustos,D,IL,house,117
+M001163,"Rep. Matsui, Doris O. [D-CA-6]",Matsui,D,CA,house,117
+C001061,"Rep. Cleaver, Emanuel [D-MO-5]",Cleaver,D,MO,house,117
+M001214,"Rep. Mrvan, Frank J. [D-IN-1]",Mrvan,D,IN,house,117
+M001137,"Rep. Meeks, Gregory W. [D-NY-5]",Meeks,D,NY,house,117
+B001223,"Rep. Bowman, Jamaal [D-NY-16]",Bowman,D,NY,house,117
+G000586,"Rep. Garcia, Jesus G. ""Chuy"" [D-IL-4]",Garcia,D,IL,house,117
+F000468,"Rep. Fletcher, Lizzie [D-TX-7]",Fletcher,D,TX,house,117
+L000593,"Rep. Levin, Mike [D-CA-49]",Levin,D,CA,house,117
+A000371,"Rep. Aguilar, Pete [D-CA-31]",Aguilar,D,CA,house,117
+K000389,"Rep. Khanna, Ro [D-CA-17]",Khanna,D,CA,house,117
+T000193,"Rep. Thompson, Bennie G. [D-MS-2]",Thompson,D,MS,house,117
+S001180,"Rep. Schrader, Kurt [D-OR-5]",Schrader,D,OR,house,117
+N000015,"Rep. Neal, Richard E. [D-MA-1]",Neal,D,MA,house,117
+G000587,"Rep. Garcia, Sylvia R. [D-TX-29]",Garcia,D,TX,house,117
+R000602,"Rep. Rice, Kathleen M. [D-NY-4]",Rice,D,NY,house,117
+L000586,"Rep. Lawson, Al, Jr. [D-FL-5]",Lawson,D,FL,house,117
+O000171,"Rep. O'Halleran, Tom [D-AZ-1]",O'halleran,D,AZ,house,117
+G000553,"Rep. Green, Al [D-TX-9]",Green,D,TX,house,117
+F000455,"Rep. Fudge, Marcia L. [D-OH-11]",Fudge,D,OH,house,117
+S001208,"Rep. Slotkin, Elissa [D-MI-8]",Slotkin,D,MI,house,117
+G000583,"Rep. Gottheimer, Josh [D-NJ-5]",Gottheimer,D,NJ,house,117
+W000808,"Rep. Wilson, Frederica S. [D-FL-24]",Wilson,D,FL,house,117
+S001207,"Rep. Sherrill, Mikie [D-NJ-11]",Sherrill,D,NJ,house,117
+M001202,"Rep. Murphy, Stephanie N. [D-FL-7]",Murphy,D,FL,house,117
+M001200,"Rep. McEachin, A. Donald [D-VA-4]",Mceachin,D,VA,house,117
+W000825,"Rep. Wexton, Jennifer [D-VA-10]",Wexton,D,VA,house,117
+S001209,"Rep. Spanberger, Abigail Davis [D-VA-7]",Spanberger,D,VA,house,117
+L000591,"Rep. Luria, Elaine G. [D-VA-2]",Luria,D,VA,house,117
+R000612,"Rep. Rose, John W. [R-TN-6]",Rose,R,TN,house,117
+A000375,"Rep. Arrington, Jodey C. [R-TX-19]",Arrington,R,TX,house,117
+E000298,"Rep. Estes, Ron [R-KS-4]",Estes,R,KS,house,117
+G000552,"Rep. Gohmert, Louie [R-TX-1]",Gohmert,R,TX,house,117
+W000816,"Rep. Williams, Roger [R-TX-25]",Williams,R,TX,house,117
+R000597,"Rep. Rice, Tom [R-SC-7]",Rice,R,SC,house,117
+J000020,"Rep. Jacobs, Chris [R-NY-27]",Jacobs,R,NY,house,117
+A000372,"Rep. Allen, Rick W. [R-GA-12]",Allen,R,GA,house,117
+H001053,"Rep. Hartzler, Vicky [R-MO-4]",Hartzler,R,MO,house,117
+B001275,"Rep. Bucshon, Larry [R-IN-8]",Bucshon,R,IN,house,117
+J000304,"Rep. Jackson, Ronny [R-TX-13]",Jackson,R,TX,house,117
+C001051,"Rep. Carter, John R. [R-TX-31]",Carter,R,TX,house,117
+C001108,"Rep. Comer, James [R-KY-1]",Comer,R,KY,house,117
+F000466,"Rep. Fitzpatrick, Brian K. [R-PA-1]",Fitzpatrick,R,PA,house,117
+C001118,"Rep. Cline, Ben [R-VA-6]",Cline,R,VA,house,117
+C000059,"Rep. Calvert, Ken [R-CA-42]",Calvert,R,CA,house,117
+C000266,"Rep. Chabot, Steve [R-OH-1]",Chabot,R,OH,house,117
+D000615,"Rep. Duncan, Jeff [R-SC-3]",Duncan,R,SC,house,117
+L000589,"Rep. Lesko, Debbie [R-AZ-8]",Lesko,R,AZ,house,117
+S000522,"Rep. Smith, Christopher H. [R-NJ-4]",Smith,R,NJ,house,117
+B001248,"Rep. Burgess, Michael C. [R-TX-26]",Burgess,R,TX,house,117
+N000026,"Rep. Nehls, Troy E. [R-TX-22]",Nehls,R,TX,house,117
+R000609,"Rep. Rutherford, John H. [R-FL-4]",Rutherford,R,FL,house,117
+M001215,"Rep. Miller-Meeks, Mariannette [R-IA-2]",Miller-Meeks,R,IA,house,117
+O000019,"Rep. Obernolte, Jay [R-CA-8]",Obernolte,R,CA,house,117
+W000809,"Rep. Womack, Steve [R-AR-3]",Womack,R,AR,house,117
+H001052,"Rep. Harris, Andy [R-MD-1]",Harris,R,MD,house,117
+B001260,"Rep. Buchanan, Vern [R-FL-16]",Buchanan,R,FL,house,117
+P000609,"Rep. Palmer, Gary J. [R-AL-6]",Palmer,R,AL,house,117
+L000569,"Rep. Luetkemeyer, Blaine [R-MO-3]",Luetkemeyer,R,MO,house,117
+R000588,"Rep. Richmond, Cedric L. [D-LA-2]",Richmond,D,LA,house,117
+L000564,"Rep. Lamborn, Doug [R-CO-5]",Lamborn,R,CO,house,117
+S001199,"Rep. Smucker, Lloyd [R-PA-11]",Smucker,R,PA,house,117
+L000583,"Rep. Loudermilk, Barry [R-GA-11]",Loudermilk,R,GA,house,117
+G000591,"Rep. Guest, Michael [R-MS-3]",Guest,R,MS,house,117
+V000133,"Rep. Van Drew, Jefferson [R-NJ-2]",Van Drew,R,NJ,house,117
+M001204,"Rep. Meuser, Daniel [R-PA-9]",Meuser,R,PA,house,117
+K000395,"Rep. Keller, Fred [R-PA-12]",Keller,R,PA,house,117
+H001074,"Rep. Hollingsworth, Trey [R-IN-9]",Hollingsworth,R,IN,house,117
+H001058,"Rep. Huizenga, Bill [R-MI-2]",Huizenga,R,MI,house,117
+L000578,"Rep. LaMalfa, Doug [R-CA-1]",Lamalfa,R,CA,house,117
+B001301,"Rep. Bergman, Jack [R-MI-1]",Bergman,R,MI,house,117
+W000823,"Rep. Waltz, Michael [R-FL-6]",Waltz,R,FL,house,117
+L000491,"Rep. Lucas, Frank D. [R-OK-3]",Lucas,R,OK,house,117
+T000480,"Rep. Timmons, William R. IV [R-SC-4]",Timmons,R,SC,house,117
+Y000033,"Rep. Young, Don [R-AK-At Large]",Young,R,AK,house,117
+D000619,"Rep. Davis, Rodney [R-IL-13]",Davis,R,IL,house,117
+S001218,"Rep. Stansbury, Melanie Ann [D-NM-1]",Stansbury,D,NM,house,117
+S001195,"Rep. Smith, Jason [R-MO-8]",Smith,R,MO,house,117
+K000376,"Rep. Kelly, Mike [R-PA-16]",Kelly,R,PA,house,117
+R000585,"Rep. Reed, Tom [R-NY-23]",Reed,R,NY,house,117
+J000302,"Rep. Joyce, John [R-PA-13]",Joyce,R,PA,house,117
+M001159,"Rep. McMorris Rodgers, Cathy [R-WA-5]",Rodgers,R,WA,house,117
+O000086,"Rep. Owens, Burgess [R-UT-4]",Owens,R,UT,house,117
+M001199,"Rep. Mast, Brian J. [R-FL-18]",Mast,R,FL,house,117
+I000056,"Rep. Issa, Darrell E. [R-CA-50]",Issa,R,CA,house,117
+C001104,"Rep. Cawthorn, Madison [R-NC-11]",Cawthorn,R,NC,house,117
+L000576,"Rep. Long, Billy [R-MO-7]",Long,R,MO,house,117
+S001172,"Rep. Smith, Adrian [R-NE-3]",Smith,R,NE,house,117
+K000392,"Rep. Kustoff, David [R-TN-8]",Kustoff,R,TN,house,117
+M001177,"Rep. McClintock, Tom [R-CA-4]",Mcclintock,R,CA,house,117
+B001309,"Rep. Burchett, Tim [R-TN-2]",Burchett,R,TN,house,117
+H001091,"Rep. Hinson, Ashley [R-IA-1]",Hinson,R,IA,house,117
+D000032,"Rep. Donalds, Byron [R-FL-19]",Donalds,R,FL,house,117
+F000472,"Rep. Franklin, C. Scott [R-FL-15]",Franklin,R,FL,house,117
+D000600,"Rep. Diaz-Balart, Mario [R-FL-25]",Diaz-Balart,R,FL,house,117
+R000610,"Rep. Reschenthaler, Guy [R-PA-14]",Reschenthaler,R,PA,house,117
+K000388,"Rep. Kelly, Trent [R-MS-1]",Kelly,R,MS,house,117
+F000246,"Rep. Fallon, Pat [R-TX-4]",Fallon,R,TX,house,117
+B001297,"Rep. Buck, Ken [R-CO-4]",Buck,R,CO,house,117
+G000590,"Rep. Green, Mark E. [R-TN-7]",Green,R,TN,house,117
+B001313,"Rep. Brown, Shontel M. [D-OH-11]",Brown,D,OH,house,117
+C001103,"Rep. Carter, Earl L. ""Buddy"" [R-GA-1]",Carter,R,GA,house,117
+J000295,"Rep. Joyce, David P. [R-OH-14]",Joyce,R,OH,house,117
+F000459,"Rep. Fleischmann, Charles J. ""Chuck"" [R-TN-3]",Fleischmann,R,TN,house,117
+B001298,"Rep. Bacon, Don [R-NE-2]",Bacon,R,NE,house,117
+J000299,"Rep. Johnson, Mike [R-LA-4]",Johnson,R,LA,house,117
+H001086,"Rep. Harshbarger, Diana [R-TN-1]",Harshbarger,R,TN,house,117
+W000827,"Rep. Wright, Ron [R-TX-6]",Wright,R,TX,house,117
+M001195,"Rep. Mooney, Alexander X. [R-WV-2]",Mooney,R,WV,house,117
+A000055,"Rep. Aderholt, Robert B. [R-AL-4]",Aderholt,R,AL,house,117
+W000804,"Rep. Wittman, Robert J. [R-VA-1]",Wittman,R,VA,house,117
+G000576,"Rep. Grothman, Glenn [R-WI-6]",Grothman,R,WI,house,117
+J000289,"Rep. Jordan, Jim [R-OH-4]",Jordan,R,OH,house,117
+B001307,"Rep. Baird, James R. [R-IN-4]",Baird,R,IN,house,117
+S000250,"Rep. Sessions, Pete [R-TX-17]",Sessions,R,TX,house,117
+D000616,"Rep. DesJarlais, Scott [R-TN-4]",Desjarlais,R,TN,house,117
+B001257,"Rep. Bilirakis, Gus M. [R-FL-12]",Bilirakis,R,FL,house,117
+S000168,"Rep. Salazar, Maria Elvira [R-FL-27]",Salazar,R,FL,house,117
+G000593,"Rep. Gimenez, Carlos A. [R-FL-26]",Gimenez,R,FL,house,117
+G000588,"Rep. Gonzalez, Anthony [R-OH-16]",Gonzalez,R,OH,house,117
+C001125,"Rep. Carter, Troy [D-LA-2]",Carter,D,LA,house,117
+G000577,"Rep. Graves, Garret [R-LA-6]",Graves,R,LA,house,117
+H001077,"Rep. Higgins, Clay [R-LA-3]",Higgins,R,LA,house,117
+M000194,"Rep. Mace, Nancy [R-SC-1]",Mace,R,SC,house,117
+M000317,"Rep. Malliotakis, Nicole [R-NY-11]",Malliotakis,R,NY,house,117
+T000463,"Rep. Turner, Michael R. [R-OH-10]",Turner,R,OH,house,117
+H001067,"Rep. Hudson, Richard [R-NC-8]",Hudson,R,NC,house,117
+B001282,"Rep. Barr, Andy [R-KY-6]",Barr,R,KY,house,117
+M001190,"Rep. Mullin, Markwayne [R-OK-2]",Mullin,R,OK,house,117
+L000585,"Rep. LaHood, Darin [R-IL-18]",Lahood,R,IL,house,117
+Z000017,"Rep. Zeldin, Lee M. [R-NY-1]",Zeldin,R,NY,house,117
+M000871,"Rep. Mann, Tracey [R-KS-1]",Mann,R,KS,house,117
+G000579,"Rep. Gallagher, Mike [R-WI-8]",Gallagher,R,WI,house,117
+G000061,"Rep. Garcia, Mike [R-CA-25]",Garcia,R,CA,house,117
+F000446,"Rep. Feenstra, Randy [R-IA-4]",Feenstra,R,IA,house,117
+B000740,"Rep. Bice, Stephanie I. [R-OK-5]",Bice,R,OK,house,117
+M001186,"Rep. Meijer, Peter [R-MI-3]",Meijer,R,MI,house,117
+K000397,"Rep. Kim, Young [R-CA-39]",Kim,R,CA,house,117
+W000813,"Rep. Walorski, Jackie [R-IN-2]",Walorski,R,IN,house,117
+H001082,"Rep. Hern, Kevin [R-OK-1]",Hern,R,OK,house,117
+M001180,"Rep. McKinley, David B. [R-WV-1]",Mckinley,R,WV,house,117
+B001295,"Rep. Bost, Mike [R-IL-12]",Bost,R,IL,house,117
+C001109,"Rep. Cheney, Liz [R-WY-At Large]",Cheney,R,WY,house,117
+W000815,"Rep. Wenstrup, Brad R. [R-OH-2]",Wenstrup,R,OH,house,117
+W000812,"Rep. Wagner, Ann [R-MO-2]",Wagner,R,MO,house,117
+F000470,"Rep. Fischbach, Michelle [R-MN-7]",Fischbach,R,MN,house,117
+P000615,"Rep. Pence, Greg [R-IN-6]",Pence,R,IN,house,117
+S000929,"Rep. Spartz, Victoria [R-IN-5]",Spartz,R,IN,house,117
+L000566,"Rep. Latta, Robert E. [R-OH-5]",Latta,R,OH,house,117
+B000755,"Rep. Brady, Kevin [R-TX-8]",Brady,R,TX,house,117
+C001054,"Rep. Carl, Jerry L. [R-AL-1]",Carl,R,AL,house,117
+C001120,"Rep. Crenshaw, Dan [R-TX-2]",Crenshaw,R,TX,house,117
+W000821,"Rep. Westerman, Bruce [R-AR-4]",Westerman,R,AR,house,117
+S001212,"Rep. Stauber, Pete [R-MN-8]",Stauber,R,MN,house,117
+J000301,"Rep. Johnson, Dusty [R-SD-At Large]",Johnson,R,SD,house,117
+L000266,"Rep. LaTurner, Jake [R-KS-2]",Laturner,R,KS,house,117
+A000377,"Rep. Armstrong, Kelly [R-ND-At Large]",Armstrong,R,ND,house,117
+R000575,"Rep. Rogers, Mike D. [R-AL-3]",Rogers,R,AL,house,117
+P000601,"Rep. Palazzo, Steven M. [R-MS-4]",Palazzo,R,MS,house,117
+U000031,"Rep. Upton, Fred [R-MI-6]",Upton,R,MI,house,117
+C001114,"Rep. Curtis, John R. [R-UT-3]",Curtis,R,UT,house,117
+M001213,"Rep. Moore, Blake D. [R-UT-1]",Moore,R,UT,house,117
+A000369,"Rep. Amodei, Mark E. [R-NV-2]",Amodei,R,NV,house,117
+S001192,"Rep. Stewart, Chris [R-UT-2]",Stewart,R,UT,house,117
+M001194,"Rep. Moolenaar, John R. [R-MI-4]",Moolenaar,R,MI,house,117
+V000129,"Rep. Valadao, David G. [R-CA-21]",Valadao,R,CA,house,117
+F000471,"Rep. Fitzgerald, Scott [R-WI-5]",Fitzgerald,R,WI,house,117
+T000478,"Rep. Tenney, Claudia [R-NY-22]",Tenney,R,NY,house,117
+K000386,"Rep. Katko, John [R-NY-24]",Katko,R,NY,house,117
+M001210,"Rep. Murphy, Gregory [R-NC-3]",Murphy,R,NC,house,117
+W000795,"Rep. Wilson, Joe [R-SC-2]",Wilson,R,SC,house,117
+M001136,"Rep. McClain, Lisa C. [R-MI-10]",Mcclain,R,MI,house,117
+M001184,"Rep. Massie, Thomas [R-KY-4]",Massie,R,KY,house,117
+V000134,"Rep. Van Duyne, Beth [R-TX-24]",Van Duyne,R,TX,house,117
+S001213,"Rep. Steil, Bryan [R-WI-1]",Steil,R,WI,house,117
+G000597,"Rep. Garbarino, Andrew R. [R-NY-2]",Garbarino,R,NY,house,117
+E000071,"Rep. Ellzey, Jake [R-TX-6]",Ellzey,R,TX,house,117
+H001088,"Rep. Hagedorn, Jim [R-MN-1]",Hagedorn,R,MN,house,117
+J000292,"Rep. Johnson, Bill [R-OH-6]",Johnson,R,OH,house,117
+P000048,"Rep. Pfluger, August [R-TX-11]",Pfluger,R,TX,house,117
+S001196,"Rep. Stefanik, Elise M. [R-NY-21]",Stefanik,R,NY,house,117
+W000806,"Rep. Webster, Daniel [R-FL-11]",Webster,R,FL,house,117
+D000628,"Rep. Dunn, Neal P. [R-FL-2]",Dunn,R,FL,house,117
+C001039,"Rep. Cammack, Kat [R-FL-3]",Cammack,R,FL,house,117
+W000798,"Rep. Walberg, Tim [R-MI-7]",Walberg,R,MI,house,117
+B001306,"Rep. Balderson, Troy [R-OH-12]",Balderson,R,OH,house,117
+G000594,"Rep. Gonzales, Tony [R-TX-23]",Gonzales,R,TX,house,117
+N000189,"Rep. Newhouse, Dan [R-WA-4]",Newhouse,R,WA,house,117
+F000469,"Rep. Fulcher, Russ [R-ID-1]",Fulcher,R,ID,house,117
+C001053,"Rep. Cole, Tom [R-OK-4]",Cole,R,OK,house,117
+G000563,"Rep. Gibbs, Bob [R-OH-7]",Gibbs,R,OH,house,117
+S001183,"Rep. Schweikert, David [R-AZ-6]",Schweikert,R,AZ,house,117
+R000395,"Rep. Rogers, Harold [R-KY-5]",Rogers,R,KY,house,117
+G000377,"Rep. Granger, Kay [R-TX-12]",Granger,R,TX,house,117
+M001157,"Rep. McCaul, Michael T. [R-TX-10]",Mccaul,R,TX,house,117
+M001156,"Rep. McHenry, Patrick T. [R-NC-10]",Mchenry,R,NC,house,117
+H001072,"Rep. Hill, J. French [R-AR-2]",Hill,R,AR,house,117
+S001135,"Rep. Steel, Michelle [R-CA-48]",Steel,R,CA,house,117
+H001056,"Rep. Herrera Beutler, Jaime [R-WA-3]",Herrera Beutler,R,WA,house,117
+E000294,"Rep. Emmer, Tom [R-MN-6]",Emmer,R,MN,house,117
+L000595,"Rep. Letlow, Julia [R-LA-5]",Letlow,R,LA,house,117
+F000465,"Rep. Ferguson, A. Drew, IV [R-GA-3]",Ferguson,R,GA,house,117
+M001165,"Rep. McCarthy, Kevin [R-CA-23]",Mccarthy,R,CA,house,117
+N000181,"Rep. Nunes, Devin [R-CA-22]",Nunes,R,CA,house,117
+G000558,"Rep. Guthrie, Brett [R-KY-2]",Guthrie,R,KY,house,117
+S001187,"Rep. Stivers, Steve [R-OH-15]",Stivers,R,OH,house,117
+K000378,"Rep. Kinzinger, Adam [R-IL-16]",Kinzinger,R,IL,house,117
+G000568,"Rep. Griffith, H. Morgan [R-VA-9]",Griffith,R,VA,house,117
+T000467,"Rep. Thompson, Glenn [R-PA-15]",Thompson,R,PA,house,117
+M001205,"Rep. Miller, Carol D. [R-WV-3]",Miller,R,WV,house,117
+S001189,"Rep. Scott, Austin [R-GA-8]",Scott,R,GA,house,117
+S001176,"Rep. Scalise, Steve [R-LA-1]",Scalise,R,LA,house,117
+F000474,"Rep. Flood, Mike [R-NE-1]",Flood,R,NE,house,117
+S001148,"Rep. Simpson, Michael K. [R-ID-2]",Simpson,R,ID,house,117
+F000450,"Rep. Foxx, Virginia [R-NC-5]",Foxx,R,NC,house,117
+C001087,"Rep. Crawford, Eric A. ""Rick"" [R-AR-1]",Crawford,R,AR,house,117
+C001126,"Rep. Carey, Mike [R-OH-15]",Carey,R,OH,house,117
+F000449,"Rep. Fortenberry, Jeff [R-NE-1]",Fortenberry,R,NE,house,117
+C001127,"Rep. Cherfilus-McCormick, Sheila [D-FL-20]",Cherfilus-Mccormick,D,FL,house,117
+B000668,"Rep. Bentz, Cliff [R-OR-2]",Bentz,R,OR,house,117
+G000546,"Rep. Graves, Sam [R-MO-6]",Graves,R,MO,house,117
+F000475,"Rep. Finstad, Brad [R-MN-1]",Finstad,R,MN,house,117
+R000579,"Rep. Ryan, Patrick [D-NY-19]",Ryan,D,NY,house,117
+P000619,"Rep. Peltola, Mary Sattler [D-AK-At Large]",Peltola,D,AK,house,117
+C001128,"Rep. Conway, Connie [R-CA-22]",Conway,R,CA,house,117
+F000473,"Rep. Flores, Mayra [R-TX-34]",Flores,R,TX,house,117
+S001219,"Rep. Sempolinski, Joseph [R-NY-23]",Sempolinski,R,NY,house,117
+S000320,"Sen. Shelby, Richard C. [R-AL]",Shelby,R,AL,house,117
+T000278,"Sen. Tuberville, Tommy [R-AL]",Tuberville,R,AL,house,117
+C001056,"Sen. Cornyn, John [R-TX]",Cornyn,R,TX,house,117
+H000601,"Sen. Hagerty, Bill [R-TN]",Hagerty,R,TN,house,117
+S001184,"Sen. Scott, Tim [R-SC]",Scott,R,SC,house,117
+H001079,"Sen. Hyde-Smith, Cindy [R-MS]",Hyde-Smith,R,MS,house,117
+B001310,"Sen. Braun, Mike [R-IN]",Braun,R,IN,house,117
+D000618,"Sen. Daines, Steve [R-MT]",Daines,R,MT,house,117
+L000575,"Sen. Lankford, James [R-OK]",Lankford,R,OK,house,117
+E000295,"Sen. Ernst, Joni [R-IA]",Ernst,R,IA,house,117
+P000449,"Sen. Portman, Rob [R-OH]",Portman,R,OH,house,117
+G000386,"Sen. Grassley, Chuck [R-IA]",Grassley,R,IA,house,117
+S001217,"Sen. Scott, Rick [R-FL]",Scott,R,FL,house,117
+S001198,"Sen. Sullivan, Dan [R-AK]",Sullivan,R,AK,house,117
+L000577,"Sen. Lee, Mike [R-UT]",Lee,R,UT,house,117
+F000463,"Sen. Fischer, Deb [R-NE]",Fischer,R,NE,house,117
+B001261,"Sen. Barrasso, John [R-WY]",Barrasso,R,WY,house,117
+M001153,"Sen. Murkowski, Lisa [R-AK]",Murkowski,R,AK,house,117
+M001198,"Sen. Marshall, Roger [R-KS]",Marshall,R,KS,house,117
+C001098,"Sen. Cruz, Ted [R-TX]",Cruz,R,TX,house,117
+R000595,"Sen. Rubio, Marco [R-FL]",Rubio,R,FL,house,117
+P000595,"Sen. Peters, Gary C. [D-MI]",Peters,D,MI,senate,115
+G000359,"Sen. Graham, Lindsey [R-SC]",Graham,R,SC,senate,115
+C001056,"Sen. Cornyn, John [R-TX]",Cornyn,R,TX,senate,115
+S000770,"Sen. Stabenow, Debbie [D-MI]",Stabenow,D,MI,senate,115
+C000567,"Sen. Cochran, Thad [R-MS]",Cochran,R,MS,senate,115
+C001070,"Sen. Casey, Robert P., Jr. [D-PA]",Casey,D,PA,senate,115
+B000575,"Sen. Blunt, Roy [R-MO]",Blunt,R,MO,senate,115
+B001230,"Sen. Baldwin, Tammy [D-WI]",Baldwin,D,WI,senate,115
+M001170,"Sen. McCaskill, Claire [D-MO]",Mccaskill,D,MO,senate,115
+C001047,"Sen. Capito, Shelley Moore [R-WV]",Capito,R,WV,senate,115
+W000805,"Sen. Warner, Mark R. [D-VA]",Warner,D,VA,senate,115
+R000595,"Sen. Rubio, Marco [R-FL]",Rubio,R,FL,senate,115
+H001069,"Sen. Heitkamp, Heidi [D-ND]",Heitkamp,D,ND,senate,115
+M001176,"Sen. Merkley, Jeff [D-OR]",Merkley,D,OR,senate,115
+H000338,"Sen. Hatch, Orrin G. [R-UT]",Hatch,R,UT,senate,115
+G000555,"Sen. Gillibrand, Kirsten E. [D-NY]",Gillibrand,D,NY,senate,115
+C001035,"Sen. Collins, Susan M. [R-ME]",Collins,R,ME,senate,115
+H001075,"Sen. Harris, Kamala D. [D-CA]",Harris,D,CA,senate,115
+N000032,"Sen. Nelson, Bill [D-FL]",Nelson,D,FL,senate,115
+K000384,"Sen. Kaine, Tim [D-VA]",Kaine,D,VA,senate,115
+C001075,"Sen. Cassidy, Bill [R-LA]",Cassidy,R,LA,senate,115
+Y000064,"Sen. Young, Todd [R-IN]",Young,R,IN,senate,115
+V000128,"Sen. Van Hollen, Chris [D-MD]",Van Hollen,D,MD,senate,115
+H001076,"Sen. Hassan, Margaret Wood [D-NH]",Hassan,D,NH,senate,115
+H001046,"Sen. Heinrich, Martin [D-NM]",Heinrich,D,NM,senate,115
+C001113,"Sen. Cortez Masto, Catherine [D-NV]",Cortez Masto,D,NV,senate,115
+W000817,"Sen. Warren, Elizabeth [D-MA]",Warren,D,MA,senate,115
+R000605,"Sen. Rounds, Mike [R-SD]",Rounds,R,SD,senate,115
+K000393,"Sen. Kennedy, John [R-LA]",Kennedy,R,LA,senate,115
+M000639,"Sen. Menendez, Robert [D-NJ]",Menendez,D,NJ,senate,115
+M000133,"Sen. Markey, Edward J. [D-MA]",Markey,D,MA,senate,115
+L000575,"Sen. Lankford, James [R-OK]",Lankford,R,OK,senate,115
+F000062,"Sen. Feinstein, Dianne [D-CA]",Feinstein,D,CA,senate,115
+W000779,"Sen. Wyden, Ron [D-OR]",Wyden,D,OR,senate,115
+L000174,"Sen. Leahy, Patrick J. [D-VT]",Leahy,D,VT,senate,115
+F000457,"Sen. Franken, Al [D-MN]",Franken,D,MN,senate,115
+S000033,"Sen. Sanders, Bernard [I-VT]",Sanders,I,VT,senate,115
+B000944,"Sen. Brown, Sherrod [D-OH]",Brown,D,OH,senate,115
+A000360,"Sen. Alexander, Lamar [R-TN]",Alexander,R,TN,senate,115
+C001071,"Sen. Corker, Bob [R-TN]",Corker,R,TN,senate,115
+J000293,"Sen. Johnson, Ron [R-WI]",Johnson,R,WI,senate,115
+G000386,"Sen. Grassley, Chuck [R-IA]",Grassley,R,IA,senate,115
+P000612,"Sen. Perdue, David [R-GA]",Perdue,R,GA,senate,115
+I000055,"Sen. Isakson, Johnny [R-GA]",Isakson,R,GA,senate,115
+R000584,"Sen. Risch, James E. [R-ID]",Risch,R,ID,senate,115
+H001061,"Sen. Hoeven, John [R-ND]",Hoeven,R,ND,senate,115
+R000307,"Sen. Roberts, Pat [R-KS]",Roberts,R,KS,senate,115
+S001194,"Sen. Schatz, Brian [D-HI]",Schatz,D,HI,senate,115
+K000383,"Sen. King, Angus S., Jr. [I-ME]",King,I,ME,senate,115
+M001169,"Sen. Murphy, Christopher [D-CT]",Murphy,D,CT,senate,115
+B001277,"Sen. Blumenthal, Richard [D-CT]",Blumenthal,D,CT,senate,115
+D000607,"Sen. Donnelly, Joe [D-IN]",Donnelly,D,IN,senate,115
+M001111,"Sen. Murray, Patty [D-WA]",Murray,D,WA,senate,115
+B001267,"Sen. Bennet, Michael F. [D-CO]",Bennet,D,CO,senate,115
+C001088,"Sen. Coons, Christopher A. [D-DE]",Coons,D,DE,senate,115
+D000563,"Sen. Durbin, Richard J. [D-IL]",Durbin,D,IL,senate,115
+S001181,"Sen. Shaheen, Jeanne [D-NH]",Shaheen,D,NH,senate,115
+T000464,"Sen. Tester, Jon [D-MT]",Tester,D,MT,senate,115
+C000127,"Sen. Cantwell, Maria [D-WA]",Cantwell,D,WA,senate,115
+H001042,"Sen. Hirono, Mazie K. [D-HI]",Hirono,D,HI,senate,115
+M001183,"Sen. Manchin, Joe, III [D-WV]",Manchin,D,WV,senate,115
+D000622,"Sen. Duckworth, Tammy [D-IL]",Duckworth,D,IL,senate,115
+C000141,"Sen. Cardin, Benjamin L. [D-MD]",Cardin,D,MD,senate,115
+B001288,"Sen. Booker, Cory A. [D-NJ]",Booker,D,NJ,senate,115
+K000367,"Sen. Klobuchar, Amy [D-MN]",Klobuchar,D,MN,senate,115
+W000437,"Sen. Wicker, Roger F. [R-MS]",Wicker,R,MS,senate,115
+R000122,"Sen. Reed, Jack [D-RI]",Reed,D,RI,senate,115
+C000174,"Sen. Carper, Thomas R. [D-DE]",Carper,D,DE,senate,115
+W000802,"Sen. Whitehouse, Sheldon [D-RI]",Whitehouse,D,RI,senate,115
+U000039,"Sen. Udall, Tom [D-NM]",Udall,D,NM,senate,115
+M001153,"Sen. Murkowski, Lisa [R-AK]",Murkowski,R,AK,senate,115
+S001198,"Sen. Sullivan, Dan [R-AK]",Sullivan,R,AK,senate,115
+D000618,"Sen. Daines, Steve [R-MT]",Daines,R,MT,senate,115
+F000463,"Sen. Fischer, Deb [R-NE]",Fischer,R,NE,senate,115
+E000295,"Sen. Ernst, Joni [R-IA]",Ernst,R,IA,senate,115
+B001135,"Sen. Burr, Richard [R-NC]",Burr,R,NC,senate,115
+M000934,"Sen. Moran, Jerry [R-KS]",Moran,R,KS,senate,115
+H001041,"Sen. Heller, Dean [R-NV]",Heller,R,NV,senate,115
+J000300,"Sen. Jones, Doug [D-AL]",Jones,D,AL,senate,115
+B001236,"Sen. Boozman, John [R-AR]",Boozman,R,AR,senate,115
+F000444,"Sen. Flake, Jeff [R-AZ]",Flake,R,AZ,senate,115
+C000880,"Sen. Crapo, Mike [R-ID]",Crapo,R,ID,senate,115
+S001202,"Sen. Strange, Luther [R-AL]",Strange,R,AL,senate,115
+T000461,"Sen. Toomey, Patrick [R-PA]",Toomey,R,PA,senate,115
+S000148,"Sen. Schumer, Charles E. [D-NY]",Schumer,D,NY,senate,115
+P000449,"Sen. Portman, Rob [R-OH]",Portman,R,OH,senate,115
+S001184,"Sen. Scott, Tim [R-SC]",Scott,R,SC,senate,115
+M000303,"Sen. McCain, John [R-AZ]",Mccain,R,AZ,senate,115
+C001098,"Sen. Cruz, Ted [R-TX]",Cruz,R,TX,senate,115
+E000285,"Sen. Enzi, Michael B. [R-WY]",Enzi,R,WY,senate,115
+B001261,"Sen. Barrasso, John [R-WY]",Barrasso,R,WY,senate,115
+P000603,"Sen. Paul, Rand [R-KY]",Paul,R,KY,senate,115
+I000024,"Sen. Inhofe, James M. [R-OK]",Inhofe,R,OK,senate,115
+G000562,"Sen. Gardner, Cory [R-CO]",Gardner,R,CO,senate,115
+T000476,"Sen. Tillis, Thomas [R-NC]",Tillis,R,NC,senate,115
+T000250,"Sen. Thune, John [R-SD]",Thune,R,SD,senate,115
+C001095,"Sen. Cotton, Tom [R-AR]",Cotton,R,AR,senate,115
+H001079,"Sen. Hyde-Smith, Cindy [R-MS]",Hyde-Smith,R,MS,senate,115
+S001203,"Sen. Smith, Tina [D-MN]",Smith,D,MN,senate,115
+S001197,"Sen. Sasse, Ben [R-NE]",Sasse,R,NE,senate,115
+S000320,"Sen. Shelby, Richard C. [R-AL]",Shelby,R,AL,senate,115
+L000577,"Sen. Lee, Mike [R-UT]",Lee,R,UT,senate,115
+M000355,"Sen. McConnell, Mitch [R-KY]",Mcconnell,R,KY,senate,115
+K000352,"Sen. Kyl, Jon [R-AZ]",Kyl,R,AZ,senate,115
+S001141,"Sen. Sessions, Jeff [R-AL]",Sessions,R,AL,senate,115
+B000944,"Sen. Brown, Sherrod [D-OH]",Brown,D,OH,senate,116
+W000437,"Sen. Wicker, Roger F. [R-MS]",Wicker,R,MS,senate,116
+C000141,"Sen. Cardin, Benjamin L. [D-MD]",Cardin,D,MD,senate,116
+C001035,"Sen. Collins, Susan M. [R-ME]",Collins,R,ME,senate,116
+B001230,"Sen. Baldwin, Tammy [D-WI]",Baldwin,D,WI,senate,116
+B001261,"Sen. Barrasso, John [R-WY]",Barrasso,R,WY,senate,116
+B001277,"Sen. Blumenthal, Richard [D-CT]",Blumenthal,D,CT,senate,116
+B001288,"Sen. Booker, Cory A. [D-NJ]",Booker,D,NJ,senate,116
+B001236,"Sen. Boozman, John [R-AR]",Boozman,R,AR,senate,116
+C001070,"Sen. Casey, Robert P., Jr. [D-PA]",Casey,D,PA,senate,116
+C001047,"Sen. Capito, Shelley Moore [R-WV]",Capito,R,WV,senate,116
+C001088,"Sen. Coons, Christopher A. [D-DE]",Coons,D,DE,senate,116
+C001113,"Sen. Cortez Masto, Catherine [D-NV]",Cortez Masto,D,NV,senate,116
+C001095,"Sen. Cotton, Tom [R-AR]",Cotton,R,AR,senate,116
+C001096,"Sen. Cramer, Kevin [R-ND]",Cramer,R,ND,senate,116
+D000622,"Sen. Duckworth, Tammy [D-IL]",Duckworth,D,IL,senate,116
+F000062,"Sen. Feinstein, Dianne [D-CA]",Feinstein,D,CA,senate,116
+H001075,"Sen. Harris, Kamala D. [D-CA]",Harris,D,CA,senate,116
+H001076,"Sen. Hassan, Margaret Wood [D-NH]",Hassan,D,NH,senate,116
+H001046,"Sen. Heinrich, Martin [D-NM]",Heinrich,D,NM,senate,116
+H001042,"Sen. Hirono, Mazie K. [D-HI]",Hirono,D,HI,senate,116
+H001079,"Sen. Hyde-Smith, Cindy [R-MS]",Hyde-Smith,R,MS,senate,116
+J000300,"Sen. Jones, Doug [D-AL]",Jones,D,AL,senate,116
+K000383,"Sen. King, Angus S., Jr. [I-ME]",King,I,ME,senate,116
+K000367,"Sen. Klobuchar, Amy [D-MN]",Klobuchar,D,MN,senate,116
+L000174,"Sen. Leahy, Patrick J. [D-VT]",Leahy,D,VT,senate,116
+M000133,"Sen. Markey, Edward J. [D-MA]",Markey,D,MA,senate,116
+M000639,"Sen. Menendez, Robert [D-NJ]",Menendez,D,NJ,senate,116
+M001176,"Sen. Merkley, Jeff [D-OR]",Merkley,D,OR,senate,116
+P000595,"Sen. Peters, Gary C. [D-MI]",Peters,D,MI,senate,116
+R000122,"Sen. Reed, Jack [D-RI]",Reed,D,RI,senate,116
+S000033,"Sen. Sanders, Bernard [I-VT]",Sanders,I,VT,senate,116
+S001181,"Sen. Shaheen, Jeanne [D-NH]",Shaheen,D,NH,senate,116
+S001191,"Sen. Sinema, Kyrsten [D-AZ]",Sinema,D,AZ,senate,116
+S001203,"Sen. Smith, Tina [D-MN]",Smith,D,MN,senate,116
+S000770,"Sen. Stabenow, Debbie [D-MI]",Stabenow,D,MI,senate,116
+S001198,"Sen. Sullivan, Dan [R-AK]",Sullivan,R,AK,senate,116
+T000476,"Sen. Tillis, Thomas [R-NC]",Tillis,R,NC,senate,116
+U000039,"Sen. Udall, Tom [D-NM]",Udall,D,NM,senate,116
+V000128,"Sen. Van Hollen, Chris [D-MD]",Van Hollen,D,MD,senate,116
+W000802,"Sen. Whitehouse, Sheldon [D-RI]",Whitehouse,D,RI,senate,116
+B001243,"Sen. Blackburn, Marsha [R-TN]",Blackburn,R,TN,senate,116
+R000608,"Sen. Rosen, Jacky [D-NV]",Rosen,D,NV,senate,116
+B000575,"Sen. Blunt, Roy [R-MO]",Blunt,R,MO,senate,116
+C000127,"Sen. Cantwell, Maria [D-WA]",Cantwell,D,WA,senate,116
+F000463,"Sen. Fischer, Deb [R-NE]",Fischer,R,NE,senate,116
+T000464,"Sen. Tester, Jon [D-MT]",Tester,D,MT,senate,116
+M001153,"Sen. Murkowski, Lisa [R-AK]",Murkowski,R,AK,senate,116
+B001267,"Sen. Bennet, Michael F. [D-CO]",Bennet,D,CO,senate,116
+C000174,"Sen. Carper, Thomas R. [D-DE]",Carper,D,DE,senate,116
+H001089,"Sen. Hawley, Josh [R-MO]",Hawley,R,MO,senate,116
+M000934,"Sen. Moran, Jerry [R-KS]",Moran,R,KS,senate,116
+M001197,"Sen. McSally, Martha [R-AZ]",Mcsally,R,AZ,senate,116
+B001135,"Sen. Burr, Richard [R-NC]",Burr,R,NC,senate,116
+R000584,"Sen. Risch, James E. [R-ID]",Risch,R,ID,senate,116
+M001169,"Sen. Murphy, Christopher [D-CT]",Murphy,D,CT,senate,116
+Y000064,"Sen. Young, Todd [R-IN]",Young,R,IN,senate,116
+G000562,"Sen. Gardner, Cory [R-CO]",Gardner,R,CO,senate,116
+G000555,"Sen. Gillibrand, Kirsten E. [D-NY]",Gillibrand,D,NY,senate,116
+D000618,"Sen. Daines, Steve [R-MT]",Daines,R,MT,senate,116
+S001217,"Sen. Scott, Rick [R-FL]",Scott,R,FL,senate,116
+M001183,"Sen. Manchin, Joe, III [D-WV]",Manchin,D,WV,senate,116
+S000148,"Sen. Schumer, Charles E. [D-NY]",Schumer,D,NY,senate,116
+R000595,"Sen. Rubio, Marco [R-FL]",Rubio,R,FL,senate,116
+W000817,"Sen. Warren, Elizabeth [D-MA]",Warren,D,MA,senate,116
+C000880,"Sen. Crapo, Mike [R-ID]",Crapo,R,ID,senate,116
+E000295,"Sen. Ernst, Joni [R-IA]",Ernst,R,IA,senate,116
+T000250,"Sen. Thune, John [R-SD]",Thune,R,SD,senate,116
+R000605,"Sen. Rounds, Mike [R-SD]",Rounds,R,SD,senate,116
+C001098,"Sen. Cruz, Ted [R-TX]",Cruz,R,TX,senate,116
+J000293,"Sen. Johnson, Ron [R-WI]",Johnson,R,WI,senate,116
+S001197,"Sen. Sasse, Ben [R-NE]",Sasse,R,NE,senate,116
+P000603,"Sen. Paul, Rand [R-KY]",Paul,R,KY,senate,116
+T000461,"Sen. Toomey, Patrick [R-PA]",Toomey,R,PA,senate,116
+L000575,"Sen. Lankford, James [R-OK]",Lankford,R,OK,senate,116
+L000577,"Sen. Lee, Mike [R-UT]",Lee,R,UT,senate,116
+I000024,"Sen. Inhofe, James M. [R-OK]",Inhofe,R,OK,senate,116
+S001184,"Sen. Scott, Tim [R-SC]",Scott,R,SC,senate,116
+L000594,"Sen. Loeffler, Kelly [R-GA]",Loeffler,R,GA,senate,116
+G000386,"Sen. Grassley, Chuck [R-IA]",Grassley,R,IA,senate,116
+K000393,"Sen. Kennedy, John [R-LA]",Kennedy,R,LA,senate,116
+G000359,"Sen. Graham, Lindsey [R-SC]",Graham,R,SC,senate,116
+D000563,"Sen. Durbin, Richard J. [D-IL]",Durbin,D,IL,senate,116
+W000779,"Sen. Wyden, Ron [D-OR]",Wyden,D,OR,senate,116
+C001075,"Sen. Cassidy, Bill [R-LA]",Cassidy,R,LA,senate,116
+K000384,"Sen. Kaine, Tim [D-VA]",Kaine,D,VA,senate,116
+W000805,"Sen. Warner, Mark R. [D-VA]",Warner,D,VA,senate,116
+S001194,"Sen. Schatz, Brian [D-HI]",Schatz,D,HI,senate,116
+M001111,"Sen. Murray, Patty [D-WA]",Murray,D,WA,senate,116
+H001061,"Sen. Hoeven, John [R-ND]",Hoeven,R,ND,senate,116
+E000285,"Sen. Enzi, Michael B. [R-WY]",Enzi,R,WY,senate,116
+C001056,"Sen. Cornyn, John [R-TX]",Cornyn,R,TX,senate,116
+B001310,"Sen. Braun, Mike [R-IN]",Braun,R,IN,senate,116
+P000612,"Sen. Perdue, David [R-GA]",Perdue,R,GA,senate,116
+P000449,"Sen. Portman, Rob [R-OH]",Portman,R,OH,senate,116
+R000615,"Sen. Romney, Mitt [R-UT]",Romney,R,UT,senate,116
+R000307,"Sen. Roberts, Pat [R-KS]",Roberts,R,KS,senate,116
+A000360,"Sen. Alexander, Lamar [R-TN]",Alexander,R,TN,senate,116
+M000355,"Sen. McConnell, Mitch [R-KY]",Mcconnell,R,KY,senate,116
+I000055,"Sen. Isakson, Johnny [R-GA]",Isakson,R,GA,senate,116
+S000320,"Sen. Shelby, Richard C. [R-AL]",Shelby,R,AL,senate,116
+K000377,"Sen. Kelly, Mark [D-AZ]",Kelly,D,AZ,senate,116
+S000148,"Sen. Schumer, Charles E. [D-NY]",Schumer,D,NY,senate,117
+H001076,"Sen. Hassan, Margaret Wood [D-NH]",Hassan,D,NH,senate,117
+Y000064,"Sen. Young, Todd [R-IN]",Young,R,IN,senate,117
+K000384,"Sen. Kaine, Tim [D-VA]",Kaine,D,VA,senate,117
+C001035,"Sen. Collins, Susan M. [R-ME]",Collins,R,ME,senate,117
+W000817,"Sen. Warren, Elizabeth [D-MA]",Warren,D,MA,senate,117
+F000062,"Sen. Feinstein, Dianne [D-CA]",Feinstein,D,CA,senate,117
+L000174,"Sen. Leahy, Patrick J. [D-VT]",Leahy,D,VT,senate,117
+M001176,"Sen. Merkley, Jeff [D-OR]",Merkley,D,OR,senate,117
+M000133,"Sen. Markey, Edward J. [D-MA]",Markey,D,MA,senate,117
+S000033,"Sen. Sanders, Bernard [I-VT]",Sanders,I,VT,senate,117
+S001184,"Sen. Scott, Tim [R-SC]",Scott,R,SC,senate,117
+H001061,"Sen. Hoeven, John [R-ND]",Hoeven,R,ND,senate,117
+C001096,"Sen. Cramer, Kevin [R-ND]",Cramer,R,ND,senate,117
+C001095,"Sen. Cotton, Tom [R-AR]",Cotton,R,AR,senate,117
+L000575,"Sen. Lankford, James [R-OK]",Lankford,R,OK,senate,117
+F000463,"Sen. Fischer, Deb [R-NE]",Fischer,R,NE,senate,117
+E000295,"Sen. Ernst, Joni [R-IA]",Ernst,R,IA,senate,117
+S001198,"Sen. Sullivan, Dan [R-AK]",Sullivan,R,AK,senate,117
+C001047,"Sen. Capito, Shelley Moore [R-WV]",Capito,R,WV,senate,117
+C001075,"Sen. Cassidy, Bill [R-LA]",Cassidy,R,LA,senate,117
+B001236,"Sen. Boozman, John [R-AR]",Boozman,R,AR,senate,117
+M000934,"Sen. Moran, Jerry [R-KS]",Moran,R,KS,senate,117
+R000605,"Sen. Rounds, Mike [R-SD]",Rounds,R,SD,senate,117
+M001198,"Sen. Marshall, Roger [R-KS]",Marshall,R,KS,senate,117
+L000571,"Sen. Lummis, Cynthia M. [R-WY]",Lummis,R,WY,senate,117
+D000618,"Sen. Daines, Steve [R-MT]",Daines,R,MT,senate,117
+B001243,"Sen. Blackburn, Marsha [R-TN]",Blackburn,R,TN,senate,117
+H000601,"Sen. Hagerty, Bill [R-TN]",Hagerty,R,TN,senate,117
+B001288,"Sen. Booker, Cory A. [D-NJ]",Booker,D,NJ,senate,117
+D000563,"Sen. Durbin, Richard J. [D-IL]",Durbin,D,IL,senate,117
+C001088,"Sen. Coons, Christopher A. [D-DE]",Coons,D,DE,senate,117
+H001042,"Sen. Hirono, Mazie K. [D-HI]",Hirono,D,HI,senate,117
+D000622,"Sen. Duckworth, Tammy [D-IL]",Duckworth,D,IL,senate,117
+W000802,"Sen. Whitehouse, Sheldon [D-RI]",Whitehouse,D,RI,senate,117
+K000367,"Sen. Klobuchar, Amy [D-MN]",Klobuchar,D,MN,senate,117
+C001070,"Sen. Casey, Robert P., Jr. [D-PA]",Casey,D,PA,senate,117
+M001111,"Sen. Murray, Patty [D-WA]",Murray,D,WA,senate,117
+B001277,"Sen. Blumenthal, Richard [D-CT]",Blumenthal,D,CT,senate,117
+G000555,"Sen. Gillibrand, Kirsten E. [D-NY]",Gillibrand,D,NY,senate,117
+B000944,"Sen. Brown, Sherrod [D-OH]",Brown,D,OH,senate,117
+V000128,"Sen. Van Hollen, Chris [D-MD]",Van Hollen,D,MD,senate,117
+C000141,"Sen. Cardin, Benjamin L. [D-MD]",Cardin,D,MD,senate,117
+S001203,"Sen. Smith, Tina [D-MN]",Smith,D,MN,senate,117
+B001230,"Sen. Baldwin, Tammy [D-WI]",Baldwin,D,WI,senate,117
+P000145,"Sen. Padilla, Alex [D-CA]",Padilla,D,CA,senate,117
+W000779,"Sen. Wyden, Ron [D-OR]",Wyden,D,OR,senate,117
+S001191,"Sen. Sinema, Kyrsten [D-AZ]",Sinema,D,AZ,senate,117
+P000449,"Sen. Portman, Rob [R-OH]",Portman,R,OH,senate,117
+I000024,"Sen. Inhofe, James M. [R-OK]",Inhofe,R,OK,senate,117
+C001113,"Sen. Cortez Masto, Catherine [D-NV]",Cortez Masto,D,NV,senate,117
+S001181,"Sen. Shaheen, Jeanne [D-NH]",Shaheen,D,NH,senate,117
+B001267,"Sen. Bennet, Michael F. [D-CO]",Bennet,D,CO,senate,117
+M000639,"Sen. Menendez, Robert [D-NJ]",Menendez,D,NJ,senate,117
+R000122,"Sen. Reed, Jack [D-RI]",Reed,D,RI,senate,117
+R000608,"Sen. Rosen, Jacky [D-NV]",Rosen,D,NV,senate,117
+S000770,"Sen. Stabenow, Debbie [D-MI]",Stabenow,D,MI,senate,117
+P000595,"Sen. Peters, Gary C. [D-MI]",Peters,D,MI,senate,117
+R000584,"Sen. Risch, James E. [R-ID]",Risch,R,ID,senate,117
+M001169,"Sen. Murphy, Christopher [D-CT]",Murphy,D,CT,senate,117
+B001261,"Sen. Barrasso, John [R-WY]",Barrasso,R,WY,senate,117
+G000359,"Sen. Graham, Lindsey [R-SC]",Graham,R,SC,senate,117
+O000174,"Sen. Ossoff, Jon [D-GA]",Ossoff,D,GA,senate,117
+T000464,"Sen. Tester, Jon [D-MT]",Tester,D,MT,senate,117
+C001098,"Sen. Cruz, Ted [R-TX]",Cruz,R,TX,senate,117
+K000393,"Sen. Kennedy, John [R-LA]",Kennedy,R,LA,senate,117
+W000790,"Sen. Warnock, Raphael G. [D-GA]",Warnock,D,GA,senate,117
+C000880,"Sen. Crapo, Mike [R-ID]",Crapo,R,ID,senate,117
+L000577,"Sen. Lee, Mike [R-UT]",Lee,R,UT,senate,117
+W000437,"Sen. Wicker, Roger F. [R-MS]",Wicker,R,MS,senate,117
+S001217,"Sen. Scott, Rick [R-FL]",Scott,R,FL,senate,117
+K000383,"Sen. King, Angus S., Jr. [I-ME]",King,I,ME,senate,117
+R000615,"Sen. Romney, Mitt [R-UT]",Romney,R,UT,senate,117
+S001194,"Sen. Schatz, Brian [D-HI]",Schatz,D,HI,senate,117
+R000595,"Sen. Rubio, Marco [R-FL]",Rubio,R,FL,senate,117
+S001197,"Sen. Sasse, Ben [R-NE]",Sasse,R,NE,senate,117
+C001056,"Sen. Cornyn, John [R-TX]",Cornyn,R,TX,senate,117
+T000476,"Sen. Tillis, Thomas [R-NC]",Tillis,R,NC,senate,117
+B001310,"Sen. Braun, Mike [R-IN]",Braun,R,IN,senate,117
+P000603,"Sen. Paul, Rand [R-KY]",Paul,R,KY,senate,117
+B001135,"Sen. Burr, Richard [R-NC]",Burr,R,NC,senate,117
+H001079,"Sen. Hyde-Smith, Cindy [R-MS]",Hyde-Smith,R,MS,senate,117
+T000250,"Sen. Thune, John [R-SD]",Thune,R,SD,senate,117
+H001089,"Sen. Hawley, Josh [R-MO]",Hawley,R,MO,senate,117
+M001153,"Sen. Murkowski, Lisa [R-AK]",Murkowski,R,AK,senate,117
+T000461,"Sen. Toomey, Patrick [R-PA]",Toomey,R,PA,senate,117
+J000293,"Sen. Johnson, Ron [R-WI]",Johnson,R,WI,senate,117
+B000575,"Sen. Blunt, Roy [R-MO]",Blunt,R,MO,senate,117
+G000386,"Sen. Grassley, Chuck [R-IA]",Grassley,R,IA,senate,117
+T000278,"Sen. Tuberville, Tommy [R-AL]",Tuberville,R,AL,senate,117
+C000174,"Sen. Carper, Thomas R. [D-DE]",Carper,D,DE,senate,117
+C000127,"Sen. Cantwell, Maria [D-WA]",Cantwell,D,WA,senate,117
+H001046,"Sen. Heinrich, Martin [D-NM]",Heinrich,D,NM,senate,117
+W000805,"Sen. Warner, Mark R. [D-VA]",Warner,D,VA,senate,117
+L000570,"Sen. Lujan, Ben Ray [D-NM]",Lujan,D,NM,senate,117
+H000273,"Sen. Hickenlooper, John W. [D-CO]",Hickenlooper,D,CO,senate,117
+M001183,"Sen. Manchin, Joe, III [D-WV]",Manchin,D,WV,senate,117
+K000377,"Sen. Kelly, Mark [D-AZ]",Kelly,D,AZ,senate,117
+M000355,"Sen. McConnell, Mitch [R-KY]",Mcconnell,R,KY,senate,117
+S000320,"Sen. Shelby, Richard C. [R-AL]",Shelby,R,AL,senate,117

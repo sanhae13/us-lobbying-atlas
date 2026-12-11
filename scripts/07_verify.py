@@ -1,0 +1,68 @@
+"""Step 7: release checks. Exits non-zero if anything fails.
+
+1. No sensitive strings anywhere in the release (keys, local paths,
+   database account ids, personal names from the private notes file).
+2. No Orbis-derived columns.
+3. Every file < 50 MB, total < 300 MB.
+4. Vectors round-trip: release legislator vectors match the originals
+   within float16 precision (firm vectors are rebuilt from LDA data, step 16).
+Extra private patterns can be listed one per line in a git-ignored
+file passed as --private (never committed).
+"""
+import re
+import sys
+
+import pyarrow.parquet as pq
+from common import *
+
+src, out = args()
+fail = []
+
+patterns = [r"api_key\s*=\s*[\"']\w", r"[A-Za-z]:[\\/]+Users[\\/]", r"\b[A-Z]:[\\/]\S", r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.(com|edu|org|net)\b"]
+priv = out / "private_patterns.txt"           # git-ignored, optional
+if priv.exists():
+    patterns += [l.strip() for l in priv.read_text(encoding="utf-8").splitlines() if l.strip()]
+rx = re.compile("|".join(patterns), re.I)
+orbis_cols = {"zscore", "altscore", "ebit", "total_asset", "bvdid", "gvkey", "workingcapital",
+              "retainedearnings", "market_cap", "pb_ratio", "employee_num", "financial_leverage"}
+
+skip = {"private_patterns.txt", "PRIVATE_NOTES.md", ".env"}
+files = [p for p in out.rglob("*") if p.is_file() and ".git" not in p.parts
+         and not {"source", ".venv", "raw", ".ruff_cache", ".pytest_cache", "__pycache__", "rag"} & set(p.relative_to(out).parts) and p.name not in skip]
+total = 0
+for p in files:
+    mb = size_mb(p); total += mb
+    if mb >= 50: fail.append(f"too big: {p} {mb}MB")
+    if p.suffix == ".parquet":
+        t = pq.read_table(p)
+        if orbis_cols & set(t.column_names): fail.append(f"orbis column in {p}")
+        for c in t.column_names:
+            if str(t.schema.field(c).type) in ("string", "large_string"):
+                for v in t.column(c).to_pylist():
+                    if v and rx.search(v): fail.append(f"pattern in {p}:{c}: {rx.search(v).group(0)}"); break
+    elif p.suffix in (".csv", ".md", ".py", ".txt", ".json", ".jsonl", ".gitignore", ""):
+        txt = p.read_text(encoding="utf-8", errors="ignore")
+        if p.suffix == ".csv" and orbis_cols & set(txt.split("\n", 1)[0].split(",")):
+            fail.append(f"orbis column in {p}")
+        m = rx.search(txt)
+        if m: fail.append(f"pattern in {p}: {m.group(0)}")
+if total >= 300: fail.append(f"total {total:.1f}MB")
+
+# round-trip check
+for name, srcf, key in [("legislator_year", "Data/[Vector]politician_year_notoken.csv", "id")]:
+    if not (src / srcf).exists(): continue
+    t = pq.read_table(out / f"data/vectors/{name}.parquet")
+    rel = t.drop(["vector"]).to_pandas()
+    R = np.stack(t.column("vector").to_numpy(zero_copy_only=False)).astype(np.float32)
+    o = pd.read_csv(src / srcf, usecols=[key, "year", "vector"]).rename(columns={key: rel.columns[0]})
+    o = rel.reset_index().merge(o, on=[rel.columns[0], "year"])
+    O = np.stack(o.vector.map(parse_vec))
+    err = float(np.abs(R[o["index"].values] - O).max())
+    if err > 1e-2: fail.append(f"{name} vectors differ: {err}")
+    print(f"{name}: {len(o)} rows compared, max abs diff {err:.2e}")
+
+print(f"{len(files)} files, {total:.1f} MB")
+if fail:
+    print("FAILED:\n  " + "\n  ".join(fail)); sys.exit(1)
+print("all checks passed")
+log(out, "07_verify", files=len(files), total_mb=round(total, 1), result="passed")

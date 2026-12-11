@@ -1,0 +1,112 @@
+# US Lobbying Atlas (2017-2022)
+
+[한국어](README.ko.md)
+
+Word-embedding issue map, knowledge graph and retrieval data built from U.S. bill texts
+(115th-117th Congress) and corporate lobbying disclosures. Firms, legislators and bills
+are placed in the same yearly word-vector space, so you can see which policy issues a
+firm's lobbying sits close to, and which legislators it is tied to.
+
+Derived from a 2025 course project ("Lobbying for Connection"). Only processed,
+embedded outputs are published here; see `DATA_SOURCES.md`.
+
+## Data
+
+| Path | Rows | What it is |
+| --- | --- | --- |
+| `data/embeddings/w2v_bill_{2017..2022}.parquet` | 13-19k words each | Word2Vec (skip-gram, 300d, window 10, min_count 5) trained on that year's bill texts. `word`, `count`, `vector` |
+| `data/vectors/firm_year.parquet` | 4,593 | Firm-year vector: mean word vector (that year's bill model) of the firm's LDA lobbying descriptions and issue-code names |
+| `data/vectors/legislator_year.parquet` | 3,261 | Legislator-year vector: mean word vector of bills they sponsored |
+| `data/vectors/bill.parquet` | 40,071 | Bill vector: mean word vector of the bill text (H.R. and S. bills) |
+| `data/meta/firms.csv` | 1,156 | Firms: `firm_id` (our id), name, filings, years. LDA client records grouped by name (`scripts/12`) |
+| `data/meta/firm_sec.csv` | 1,156 | SEC EDGAR match per firm: CIK, ticker, SIC code (1,032 matched, 980 with SIC) |
+| `data/meta/legislators.csv` | 1,718 | Members by Congress: bioguide id, name, party, state, chamber |
+| `data/meta/bills.parquet` | 47,985 | Bills and resolutions of the 115th-117th Congress (govinfo BILLSTATUS): title, policy area, latest action, sponsor, CRS summary |
+| `data/meta/issue_codes.csv` | 79 | LDA general issue codes |
+| `data/lda/filings.parquet` | 46,798 | LDA filings of these firms, 2017-2022: registrant, client, period, amount (no lobbyist names) |
+| `data/lda/activities.parquet` | 119,753 | One row per lobbying activity: issue code and description |
+| `data/lda/activity_bills.csv` | 103,668 | Bill numbers found in activity descriptions (`legmap.lda.extract_bills`) |
+| `data/lda/client_firm.csv`, `filing_firm.csv` | 3,585 / 46,798 | LDA client record → `firm_id` (with the grouping rule), filing → `firm_id` |
+| `data/text/lobbying_issues.parquet` | 61,275 | Lobbying descriptions per firm-year-issue code, de-duplicated (for RAG) |
+| `data/graph/edges_firm_bill.csv` | 27,248 | firm → bill (lobbied on), with issue codes |
+| `data/graph/edges_legislator_bill.csv` | 47,974 | legislator → bill (sponsored) |
+| `data/graph/edges_legislator_bill_cosponsor.csv` | 601,506 | legislator → bill (cosponsored, withdrawn ones removed) |
+| `data/graph/edges_firm_legislator.csv` | 427,495 | firm — legislator in a year, `n_bills` = bills the firm lobbied on that the member sponsored or cosponsored |
+| `data/analysis/firm_legislator_cosine.parquet` | 427,495 | the same edges with cosine similarity of the two vectors |
+| `data/analysis/firm_year_connectedness.csv` | 2,505 | firm-year average and bill-weighted average similarity to connected legislators |
+
+Vectors are stored as `fixed_size_list<float16>[300]`. Vectors live in yearly spaces:
+compare a firm, legislator and bill only within the same year.
+
+```python
+import numpy as np, pyarrow.parquet as pq
+t = pq.read_table("data/vectors/firm_year.parquet")
+V = np.stack(t.column("vector").to_numpy(zero_copy_only=False)).astype("float32")
+```
+
+Keys: `firm_id` (`F0001`…, assigned in `scripts/12_lda_firms.py`), `bioguide_id` (Congress member id),
+`bill_id` (`{type}{number}-{congress}`, e.g. `hr41-115`).
+
+## Run the app
+
+```
+python -m venv .venv
+.venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app/streamlit_app.py
+```
+
+Status (M3): the **Issue map** tab shows each year's bills, firms and legislators on one 2D map
+(colour by type, policy area, industry or party; click or search an item to list its nearest
+bills, firms and legislators by 300-d cosine). The **Graph** tab draws the links around any
+firm, legislator, bill, issue code or policy area (one or two steps, filtered by year and link
+type; click a node to re-center), lists the most similar items by text, and finds the shortest
+chain between two firms or legislators through lobbied and sponsored bills. The **Ask** tab
+answers questions from bill summaries, lobbying descriptions and graph links, citing each
+source as [S#] (see below). The **Words** and **Data** tabs also work.
+
+Map coordinates are prebuilt in `build/map_coords.parquet`. To rebuild them:
+`pip install umap-learn` then `python scripts/08_map_coords.py --out .`. Bills are laid out with
+UMAP; each firm and legislator is placed at the centre of its 10 most similar bills, after
+removing each type's mean vector (`legmap.vecs.center_by_kind`).
+The knowledge graph is prebuilt in `build/graph/` (`nodes.parquet`, `edges.parquet`). To rebuild it:
+`python scripts/09_graph.py --out . --legislators raw/congress_legislators`, after downloading
+`legislators-current.csv` and `legislators-historical.csv` from
+[unitedstates/congress-legislators](https://github.com/unitedstates/congress-legislators) into that folder.
+They fill in 150 sponsors and cosponsors who are missing from `data/meta/legislators.csv`
+(written to `data/meta/legislators_other.csv`).
+The **Ask** tab needs a local search index (about 100 MB, not in git):
+
+```
+pip install -r requirements-rag.txt
+python scripts/10_rag_index.py --out .     # 30-60 min on a laptop CPU, no API calls
+```
+
+It embeds about 110,000 documents (bill title + CRS summary, split into chunks; lobbying
+issue descriptions) with `BAAI/bge-small-en-v1.5` and searches them two ways, by meaning
+(cosine of embeddings) and by keyword (BM25), merging the two rankings with reciprocal rank
+fusion. For the bills it finds, it adds the sponsor and the lobbying firms from the graph.
+To get a written answer, each user enters their own Claude API key in the tab; the app never
+reads a key from `.env`, environment variables or a local login, and the key is not saved.
+Without a key the tab shows the sources only. A question costs roughly $0.03 with
+Claude Sonnet 5.5 or $0.002 with Claude Haiku 5.5.
+
+Tests: `pip install -r requirements-dev.txt; pytest`.
+
+## Rebuild
+
+Steps 02, 03, 05 and 07 read the original project folder (yearly Word2Vec models, bill
+texts, legislator vectors). Steps 11-16 rebuild everything else from public sources:
+
+```
+python scripts/lda_fetch.py ...                       # LDA.gov filings -> raw/lda/ (see the script)
+python scripts/11_lda_parse.py --out .                # filings, activities, issue codes
+python scripts/12_lda_firms.py --out .                # firm ids
+python scripts/15_bills_govinfo.py --out .            # bills, sponsors, cosponsors (raw/govinfo/BILLSTATUS-*.zip)
+python scripts/13_lda_links.py --out .                # bill numbers in lobbying text, firm-bill links
+python scripts/14_sec_sic.py --out .                  # SEC CIK/SIC; needs SEC_USER_AGENT="name email" in .env
+python scripts/16_lda_vectors.py --src <original folder> --out .   # firm vectors, firm-legislator links, cosine
+python scripts/07_verify.py --src <original folder> --out .
+```
+
+`CLEANUP_LOG.md` records what each step read, wrote and dropped.

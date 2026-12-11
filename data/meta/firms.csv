@@ -1,0 +1,1157 @@
+firm_id,norm,name,n_filings,n_client_records,first_year,last_year,description
+F0001,10 SOUTH STREET MASTER TENANT,10 SOUTH STREET MASTER TENANT LLC,4,1,2021,2022,Real Estate Developer
+F0002,10X GENOMICS,10X GENOMICS,17,2,2020,2022,"10x Genomics builds products to interrogate, understand & master biology to advance health"
+F0003,3D SYSTEMS,3D SYSTEMS CORPORATION,25,1,2017,2022,"Provides comprehensive 3D products and services, including 3D printers, materials, etc."
+F0004,3M,3M COMPANY,170,14,2017,2022,Manufacturing
+F0005,3M HEALTH INFORMATION SYSTEMS,3M HEALTH INFORMATION SYSTEMS,26,1,2017,2022,Software Company
+F0006,5E ADVANCED MATERIALS,"5E ADVANCED MATERIALS, INC.",12,2,2021,2022,Borate Compounds (Natural) Mining business
+F0007,908 DEVICES,"908 DEVICES, INC.",18,3,2019,2022,Manufacturing.
+F0008,A O SMITH,A.O. SMITH CORPORATION,96,7,2017,2022,Manufacturer of water products and electrical products.
+F0009,A W A R E,A.W.A.R.E. INC.,3,1,2017,2017,"&#226;€‹Private, non-profit corporation, providing quality, community-based services."
+F0010,AAR,AAR CORP.,79,7,2017,2022,Manufacturing and Machinery
+F0011,ABBOTT,ABBOTT LABORATORIES,306,20,2017,2022,Healthcare
+F0012,ABBVIE,ABBVIE INC.,196,11,2017,2022,Biopharmaceutical company
+F0013,ABF FREIGHT SYSTEM,"ABF FREIGHT SYSTEMS, INC.",25,2,2017,2022,Trucking and Logistics
+F0014,ABM ENERGY,ABM ENERGY,11,1,2019,2021,Facilities management services
+F0015,ABM HEALTHCARE,ABM HEALTHCARE,18,1,2018,2022,Healthcare Support Services
+F0016,ACACIA RESEARCH,ACACIA RESEARCH CORPORATION,1,1,2019,2019,invests in intellectual property and related absolute return assets and engages in the lic
+F0017,ACADIA HEALTHCARE,"ACADIA HEALTHCARE, INC.",35,4,2017,2022,"Acadia Healthcare, Inc. is a provider of behavioral healthcare services."
+F0018,ACADIA PHARMACEUTICALS,ACADIA PHARMACEUTICALS INC.,38,3,2018,2022,Pharmaceutical Company
+F0019,ACCENDRA HEALTH,ACCENDRA HEALTH INC.,33,4,2020,2022,"Health care logistics, PPE distribution and manufacturing"
+F0020,ACCSES,ACCSES,33,3,2017,2022,Advance workforce employment opportunities for disabled workforce in America.
+F0021,ACCURAY,ACCURAY INCORPORATED,38,2,2017,2022,Medical Devices
+F0022,ACER THERAPEUTICS,ACER THERAPEUTICS,17,1,2019,2022,therapies for serious rare and life-threatening diseases with critical unmet medical need
+F0023,ACESSA HEALTH,ACESSA HEALTH INC.,13,1,2018,2020,Medical Technology Company
+F0024,ACI WORLDWIDE,ACI WORLDWIDE INC.,7,2,2022,2022,Software solutions for digital payments.
+F0025,ACUITY BRANDS LIGHTING,ACUITY BRANDS LIGHTING,24,1,2017,2022,Manufacturer of lighting fixtures
+F0026,ADAPTHEALTH,"ADAPTHEALTH, LLC",4,1,2019,2019,Health care provider of medical equipment and supplies
+F0027,ADAPTIVE BIOTECHNOLOGIES,ADAPTIVE BIOTECHNOLOGIES,22,3,2020,2022,Biotechnology company focusing on immune-driven medicine
+F0028,ADMA BIOLOGICS,"ADMA BIOLOGICS, INC.",11,1,2020,2022,Biopharmaceutical company
+F0029,ADOBE,ADOBE INC,129,8,2017,2022,"Adobe is a global software, digital content and digital solutions company"
+F0030,ADP,ADP LLC,82,4,2017,2022,Business services provider.
+F0031,ADP TOTALSOURCE,ADP TOTALSOURCE,27,1,2017,2022,Professional employer organization providing human resources outsourcing.
+F0032,ADTALEM GLOBAL EDUCATION,ADTALEM GLOBAL EDUCATION (FORMERLY DEVRY EDUCATION GROUP),12,1,2017,2019,Education Institution
+F0033,ADVANCED DRAINAGE SYSTEMS,ADVANCED DRAINAGE SYSTEMS,11,1,2017,2020,Pipe manufacturer
+F0034,ADVANCED MEASUREMENT TECHNOLOGY,ADVANCED MEASUREMENT TECHNOLOGY,25,1,2017,2022,Design and manufacture of ionizing radiation detectors and nuclear instrumentation.
+F0035,ADVANCED MICRO DEVICES,"ADVANCED MICRO DEVICES, INC.",39,2,2017,2022,Semiconductor company that develops computer processors and related technologies.
+F0036,ADVANSIX,ADVANSIX INC.,5,1,2022,2022,American Chemical Company
+F0037,AECOM,AECOM,170,14,2017,2022,infrastructure consulting
+F0038,AECOM TECHNICAL SERVICES,"AECOM TECHNICAL SERVICES, INC.",14,1,2019,2022,"Integrated Engineering, Construction and Management"
+F0039,AEROVIRONMENT,AEROVIRONMENT INC.,58,5,2017,2022,Manufacturer of unmanned aircraft systems and tactical missile systems
+F0040,AES,THE AES CORPORATION,65,4,2017,2022,RE: Item 23.  Elizabeth Hackenson was erroneously listed - never a lobbyist.
+F0041,AFFILIATED MANAGERS,"AFFILIATED MANAGERS GROUP, INC.",1,1,2017,2017,Asset management company
+F0042,AGILON HEALTH,AGILON HEALTH,14,1,2019,2022,Health care company partnering with primary care physicians to improve care
+F0043,AGIOS PHARMACEUTICALS,AGIOS PHARMACEUTICALS INC.,3,1,2021,2021,Pharmaceutical company.
+F0044,AGNC INVESTMENT,AGNC INVESTMENT CORP.,5,1,2021,2022,Real estate investment trust
+F0045,AIR PRODUCTS AND CHEMICALS,"AIR PRODUCTS AND CHEMICALS, INC.",48,5,2017,2022,industrial gas producer
+F0046,AIRBNB,"AIRBNB, INC.",89,8,2017,2022,Online marketplace for travel and tourism.
+F0047,AJG COAL,AJG COAL,5,1,2017,2017,Coal
+F0048,AKAMAI TECHNOLOGIES,AKAMAI TECHNOLOGIES,26,2,2017,2022,Internet technology company providing content delivery and security services
+F0049,AKCEA THERAPEUTICS,"AKCEA THERAPEUTICS, INC.",7,1,2019,2020,Pharmaceutical company
+F0050,AKEBIA THERAPEUTICS,"AKEBIA THERAPEUTICS, INC.",47,4,2018,2022,Biopharmaceutical company
+F0051,ALBANY ENGINEERED COMPOSITES,ALBANY ENGINEERED COMPOSITES INC,9,1,2021,2022,"Designs, develops, and manufactures advanced composite components"
+F0052,ALBEMARLE,ALBEMARLE CORPORATION,27,2,2017,2022,Specialty Chemical manufacturer
+F0053,ALBERTSONS COMPANIES,"ALBERTSONS COMPANIES, INC.",24,4,2018,2022,national food and drug retailer
+F0054,ALLEGIANT TRAVEL,ALLEGIANT TRAVEL COMPANY,24,1,2017,2022,Airline
+F0055,ALLERGAN,ALLERGAN INC,50,5,2017,2020,Pharmaceutical company
+F0056,ALLETE,ALLETE,25,3,2017,2022,Energy Provider
+F0057,ALLIANCE BERNSTEIN,ALLIANCE BERNSTEIN,25,1,2017,2022,Publicly traded global asset management firm
+F0058,ALLIANCE RESOURCE PARTNERS L P,"ALLIANCE RESOURCE PARTNERS, L.P.",7,1,2019,2020,Energy production
+F0059,ALLIANT ENERGY,ALLIANT ENERGY CORPORATION,57,3,2017,2022,Public utility holding company
+F0060,ALNYLAM PHARMACEUTICALS,"ALNYLAM PHARMACEUTICALS, INC.",89,6,2017,2022,Biopharmaceutical company
+F0061,ALTHEADX,ALTHEADX,4,1,2019,2019,Medical research
+F0062,ALTICE,"ALTICE USA, INC.",20,3,2017,2021,Broadband communications and video services provider.
+F0063,ALTRIA CLIENT SERVICES,ALTRIA CLIENT SERVICES LLC,589,35,2017,2022,manufacturing
+F0064,AMAZON WEB SERVICES,AMAZON WEB SERVICES,108,12,2017,2022,Cloud Service Provider
+F0065,AMEDISYS,"AMEDISYS, INC.",56,3,2017,2022,Home health provider
+F0066,AMEDISYS HOME HEALTH AND HOSPICE CARE,AMEDISYS HOME HEALTH AND HOSPICE CARE,18,1,2018,2022,Health care provider
+F0067,AMENTUM,"AMENTUM HOLDINGS, INC",13,1,2020,2022,"Defense, space, energy, intelligence, buildings, infrastructure"
+F0068,AMEREN,AMEREN SERVICES,126,6,2017,2022,Energy
+F0069,AMERESCO,AMERESCO,114,10,2017,2022,"Energy services industry, renewable energy activities"
+F0070,AMERICAN AIRLINES,AMERICAN AIRLINES INC,331,20,2017,2022,Airline
+F0071,AMERICAN ELECTRIC POWER,AMERICAN ELECTRIC POWER,61,3,2017,2022,Energy
+F0072,AMERICAN EXPRESS,AMERICAN EXPRESS COMPANY,70,4,2017,2022,Provide charge and credit cards and travel-related services to consumers and businesses.
+F0073,AMERICAN OUTDOOR BRANDS,AMERICAN OUTDOOR BRANDS CORPORATION,5,2,2020,2021,American manufacturer of firearms and sporting goods.
+F0074,AMERICAN PUBLIC EDUCATION,"AMERICAN PUBLIC EDUCATION, INC.",10,2,2022,2022,Provider of higher education
+F0075,AMERICAN RESOURCES,AMERICAN RESOURCES CORPORATION,19,2,2020,2022,Supplier
+F0076,AMERICAN SUPERCONDUCTOR,AMERICAN SUPERCONDUCTOR CORPORATION,76,3,2017,2022,Edwards
+F0077,AMERICAN TOWER,AMERICAN TOWER CORPORATION,115,5,2017,2022,Wireless infrastructure and network company
+F0078,AMERICAN WATER,AMERICAN WATER,86,6,2017,2022,Water and waste water management.
+F0079,AMESITE,AMESITE INC,8,1,2020,2021,Education Technology Company
+F0080,AMICUS THERAPEUTICS,"AMICUS THERAPEUTICS, INC.",40,2,2017,2022,Biopharmaceutical Company
+F0081,AMN HEALTHCARE,"AMN HEALTHCARE, INC.",2,1,2017,2017,Healthcare staffing company
+F0082,AMNEAL,AMNEAL PHARMACEUTICALS,32,4,2017,2022,pharmaceutical company
+F0083,AMPHASTAR PHARMACEUTICALS,AMPHASTAR PHARMACEUTICALS INC.,3,1,2017,2017,"Specialty and generic pharmaceutical company; injectable, inhalation &amp; other products"
+F0084,AMPLIFIER RESEARCH,AMPLIFIER RESEARCH CORP.,3,1,2019,2020,Manufacturer of microwave amplifiers and associated equipment
+F0085,AMPLIFY ENERGY,AMPLIFY ENERGY CORP.,8,1,2019,2020,Oil and gas development
+F0086,AMYLYX,AMYLYX,11,2,2021,2022,Pharmaceutical company
+F0087,ANDEAVOR,ANDEAVOR,28,4,2017,2018,Petroleum Refining and Delivery
+F0088,ANI PHARMACEUTICALS,"ANI PHARMACEUTICALS, INC.",9,2,2018,2022,specialty pharmaceutical company
+F0089,ANSYS,"ANSYS, INC.",32,5,2020,2022,Develops and markets multiphysics engineering simulation software
+F0090,ANTERIX,"ANTERIX INC. (FORMERLY KNOWN AS PDVWIRELESS, INC.)",20,2,2018,2022,Provides network and mobile communication solutions to infrastructure/enterprise customers
+F0091,ANTHEM INCLUDING ITS SUBSIDIARY CAREMORE HEALTH,ANTHEM INC INCLUDING ITS SUBSIDIARY CAREMORE HEALTH,20,1,2017,2021,Healthcare organization that provides care to Medicare beneficiaries.
+F0092,ANYWHERE REAL ESTATE,ANYWHERE REAL ESTATE INC. (FKA REALOGY HOLDINGS CORP.),11,2,2021,2022,Real estate
+F0093,APACHE,APACHE CORPORATION,14,1,2017,2020,"Independent energy company that explores for, develops and produces natural gas, crude oil and natural gas liquids"
+F0094,APARTMENT INVESTMENT MANAGEMENT,APARTMENT INVESTMENT MANAGEMENT COMPANY,25,1,2017,2022,Apartment community owner/operator
+F0095,APEI,"MERCURY PUBLIC AFFAIRS, LLC OBO APEI (FKA AMERICAN PUBLIC UNIVERSITY SYSTEM)",8,1,2020,2022,Strategic communications and government relations firm
+F0096,APELLIS PHARMACUETICALS,APELLIS PHARMACUETICALS,10,1,2020,2022,"biopharmaceutical company that develops therapies for hematology, ophthalmology, etc."
+F0097,APPALACHIAN NATURAL GAS OPERATORS COALITION,APPALACHIAN NATURAL GAS OPERATORS COALITION,8,1,2021,2022,Oil and Natural Gas
+F0098,APPIAN,APPIAN CORPORATION,6,1,2018,2022,Builds digital transformation platforms
+F0099,APPLE,APPLE INC.,195,14,2017,2022,Hardware and software maunfacturer
+F0100,APPLIED DIGITAL,APPLIED DIGITAL,4,1,2022,2022,Builder and operator of data centers.
+F0101,APPLIED INDUSTRIAL TECHNOLOGIES,"APPLIED INDUSTRIAL TECHNOLOGIES, INC.",4,1,2022,2022,distributor and technical solutions provider of industrial motion
+F0102,APPLIED MATERIALS,"APPLIED MATERIALS, INC.",111,6,2017,2022,Semiconductor equipment manufacturer
+F0103,APTARGROUP,"APTARGROUP, INC.",10,1,2020,2022,"Designer and manufacturer of drug delivery, dispensing and active packaging solutions."
+F0104,AQUA METALS,"AQUA METALS, INC.",1,1,2022,2022,"Commercialized clean, water-based recycling technology"
+F0105,AQUABOUNTY TECHNOLOGIES,"AQUABOUNTY TECHNOLOGIES, INC.",30,3,2017,2022,Aquaculture production company
+F0106,AQUESTIVE THERAPEUTICS,"AQUESTIVE THERAPEUTICS, INC.",11,2,2019,2022,Pharmaceutical
+F0107,ARAMARK,"ARAMARK SERVICES, INC.",32,5,2017,2022,"Food, service, facilities management, and uniforms company"
+F0108,ARAMARK DESTINATIONS,ARAMARK DESTINATIONS,25,1,2017,2022,"Service company for food, lodging, retail, and recreation"
+F0109,ARCBEST,ARCBEST,49,2,2017,2022,Transportation
+F0110,ARCH RESOURCES,"ARCH RESOURCES, INC. (FORMERLY ARCH COAL, INC.)",46,3,2017,2022,Producer of high-quality metallurgical products for the global steel industry
+F0111,ARCHER AVIATION,ARCHER AVIATION INC.,7,1,2021,2022,Electric vertical takeoff and landing air mobility
+F0112,ARCHER DANIELS MIDLAND,ARCHER DANIELS MIDLAND COMPANY,26,1,2017,2022,
+F0113,ARCOSA,"ARCOSA, INC.",18,1,2018,2022,"Construction, manufacturing and transportation."
+F0114,ARDELYX,"ARDELYX, INC.",36,4,2018,2022,Biopharmaceutical company
+F0115,ARES CAPITAL,ARES CAPITAL CORPORATION,27,1,2017,2022,
+F0116,ARISTA NETWORKS,"ARISTA NETWORKS, INC.",7,2,2017,2018,Computer networking.
+F0117,ARMOUR RESIDENTIAL REIT,"ARMOUR RESIDENTIAL REIT, INC.",3,1,2020,2020,Invests in residential mortgage backed securities in the United States
+F0118,ARRAY TECH,"ARRAY TECH, INC.",6,1,2021,2022,American company and global provider of utility-scale solar tracker technology
+F0119,ARRAY TECHNOLOGIES,"ARRAY TECHNOLOGIES, INC.",5,1,2020,2021,Energy
+F0120,ARTHUR J GALLAGHER AND,ARTHUR J. GALLAGHER & CO.,22,1,2018,2022,US-based global insurance brokerage and risk management services firm
+F0121,ARTHUR J GALLAGHER FINANCIAL SERVICES,"ARTHUR J. GALLAGHER FINANCIAL SERVICES, INC.",24,1,2017,2022,Clean energy investment firm
+F0122,ASCENT SOLAR TECHNOLOGIES,"ASCENT SOLAR TECHNOLOGIES, INC.",24,1,2017,2022,NOTE:3 foreign owners = >100% Further information available to support filing if needed.
+F0123,ASHLAND,ASHLAND INC.,28,2,2017,2021,Chemical manufacturer
+F0124,ASTROTECH,ASTROTECH CORPORATION,8,1,2017,2018,Science and technology development and commercialization company.
+F0125,AT AND T SERVICES,"AT&T SERVICES, INC.",642,39,2017,2022,Telecommunications
+F0126,ATARA BIOTHERAPEUTICS,"ATARA BIOTHERAPEUTICS, INC.",9,1,2021,2022,Biotechnology company
+F0127,ATEA PHARMACEUTICALS,ATEA PHARMACEUTICALS,27,3,2020,2022,"Drug development and COVID 19 issues involving FDA, DOD, HHS, and OWS"
+F0128,ATI,ATI INC. (FORMERLY ALLEGHENY TECHNOLOGIES INC.),78,6,2017,2022,Manufacturer - specialty metals industry
+F0129,ATLASSIAN,ATLASSIAN,7,1,2021,2022,Software development company
+F0130,ATMOS ENERGY,ATMOS ENERGY CORPORATION,3,1,2018,2018,Natural gas distributor to residential and commercial customers.
+F0131,ATN INTERNATIONAL,ATN INTERNATIONAL,2,1,2022,2022,Telecommunications
+F0132,ATNI,ATNI,24,1,2017,2022,Telecommunications provider and renewable energy operator
+F0133,ATOSSA THERAPEUTICS,"ATOSSA THERAPEUTICS, INC.",5,1,2020,2021,clinical-stage biopharmaceutical company
+F0134,ATRICURE,ATRICURE,5,2,2021,2022,Afib Medical Technology
+F0135,ATT SERVICES,ATT SERVICES INC (FORMERLY ATT),17,1,2017,2020,Telecommunications
+F0136,ATTIVO NETWORKS,ATTIVO NETWORKS,17,1,2019,2022,Cybersecurity defense technology
+F0137,AUGMENIX,"AUGMENIX, INC.",6,1,2018,2019,Improving the outcomes of radiotherapy through the use of absorbable hydrogels.
+F0138,AUTOLIV ASP,"AUTOLIV ASP, INC.",2,1,2017,2017,Manufacturer of state-of-the-art automotive safety systems
+F0139,AV THERAPEUTICS,AV THERAPEUTICS INC.,8,2,2017,2021,Developer of cancer therapeutics and immunotherapeutic vaccines&#226;€‹.&#226;€‹
+F0140,AVERY DENNISON,AVERY DENNISON CORPORATION,7,1,2021,2022,manufacturing
+F0141,AVIAT NETWORKS,"AVIAT NETWORKS, INC.",2,1,2021,2021,telecommunications company
+F0142,AVIENT,AVIENT CORPORATION FORMERLY REPORTED AS POLYONE CORPORATION,24,1,2017,2022,"Provider of specialized polymer materials, services and solutions"
+F0143,AVIS BUDGET,"AVIS-BUDGET GROUP, INC.",26,2,2017,2022,Airport car rental business
+F0144,AVISTA,AVISTA CORPORATION,24,1,2017,2022,utility company
+F0145,AVITA MEDICAL,"AVITA MEDICAL, INC.",5,1,2017,2017,Healthcare
+F0146,AXIO,AXIO,9,1,2021,2022,Integrated cyber risk management solutions.
+F0147,AXOGEN,"AXOGEN, INC.",5,1,2022,2022,Regenerative medicine
+F0148,AXON ENTERPRISE,"AXON ENTERPRISE, INC.",60,6,2020,2022,"Axon Enterprise, Inc. develops and manufactures security systems."
+F0149,B RILEY FINANCIAL,"B. RILEY FINANCIAL, INC.",13,1,2020,2022,Financial Services
+F0150,BADGER METER,BADGER METER,8,1,2021,2022,Advanced Water Metering Solutions
+F0151,BAKER HUGHES,BAKER HUGHES COMPANY,39,3,2019,2022,energy technology company
+F0152,BAKKT,"BAKKT HOLDINGS, INC.",2,1,2022,2022,Technology
+F0153,BALL,BALL CORPORATION,44,2,2017,2022,Ball Corporation is a provider of metal packaging and aerospace technologies.
+F0154,BALLY S,BALLY'S CORPORATION,26,3,2017,2022,Casino management
+F0155,BARNES AND NOBLE EDUCATION,"BARNES & NOBLE EDUCATION, INC.",5,1,2020,2020,Solutions provider for the education industry.
+F0156,BATH AND BODY WORKS,"BATH & BODY WORKS, INC.",11,2,2021,2022,Retail sales of personal care items.
+F0157,BAXTER,BAXTER HEALTHCARE CORPORATION,219,15,2017,2022,"Maker of healthcare, renal, and hospital products."
+F0158,BD,"BD (BECTON, DICKINSON AND COMPANY)",35,2,2017,2022,BD is a medical device technology company.
+F0159,BEAM GLOBAL,BEAM GLOBAL,21,3,2019,2022,sustainable energy and technology company
+F0160,BECTON DICKINSON AND,BECTON DICKINSON AND COMPANY,50,5,2017,2022,Medical technology manufacturer
+F0161,BED BATH AND BEYOND,"BED, BATH AND BEYOND [FORMERLY KNOWN AS OVERSTOCK.COM, INC.]",24,1,2017,2022,Online Retail
+F0162,BELDEN,"BELDEN, INC.",6,1,2019,2020,"American manufacturer of networking, connectivity, and cable products."
+F0163,BELL AND LINDSAY,BELL AND LINDSAY (FOR HC LOGICS),8,1,2020,2022,consulting/healthcare (suicide prevention and screening)
+F0164,BELL HELICOPTER TEXTRON,BELL HELICOPTER TEXTRON INC.,3,1,2017,2017,Aircraft manufacturer
+F0165,BENCHMARK ELECTRONICS,"BENCHMARK ELECTRONICS, INC.",19,2,2018,2020,Electronics design and precision manufacturing
+F0166,BEST BUY,BEST BUY CO. INC.,54,3,2017,2022,Retailer
+F0167,BEYOND MEAT,"BEYOND MEAT, INC.",8,1,2019,2022,Plant-based food company
+F0168,BI,BI INCORPORATED,1,1,2017,2017,Community-based supervision services & technologies for immigration proceedings.
+F0169,BIO TECHNE,BIO-TECHNE,5,1,2020,2021,biotechnology
+F0170,BIOCRYST PHARMACEUTICALS,"BIOCRYST PHARMACEUTICALS, INC.",10,2,2017,2018,Pharmaceutical company.
+F0171,BIODELIVERY SCIENCES INTERNATIONAL,BIODELIVERY SCIENCES INTERNATIONAL,26,2,2017,2022,Pharmaceutical company focusing in the areas of pain management and addiction medicine.
+F0172,BIODELIVERY SERVICES INTERNATIONAL,"BIODELIVERY SERVICES INTERNATIONAL, INC.",5,2,2017,2020,Specialty pharmaceutical company dedicated to patients living with chronic conditions
+F0173,BIOGEN,BIOGEN,137,12,2017,2022,Biotech Medical Technologies
+F0174,BIOGEN IDEC,BIOGEN IDEC,7,2,2017,2017,Biotechnology company that develops biopharmaceutical therapies
+F0175,BIOMARIN,BIOMARIN PHARMACEUTICAL INC.,55,4,2017,2022,Pharmaceutical Company
+F0176,BLACK HILLS,BLACK HILLS CORPORATION,26,1,2017,2022,
+F0177,BLACKLINE,"BLACKLINE, INC.",13,1,2018,2021,software company
+F0178,BLADE AIR MOBILITY,"BLADE AIR MOBILITY, INC.",4,1,2022,2022,Air transportation company
+F0179,BLADE URBAN AIR MOBILITY,"BLADE URBAN AIR MOBILITY, INC.",4,1,2021,2021,Urban air mobility platform
+F0180,BLINK CHARGING,BLINK CHARGING CO.,16,2,2021,2022,EV Infrastructure
+F0181,BLOCK,"BLOCK, INC.",38,4,2020,2022,"Financial services, merchant services aggregator and mobile payments"
+F0182,BLOOM ENERGY,BLOOM ENERGY,86,7,2017,2022,Energy Company
+F0183,BLOOMIN BRANDS,BLOOMIN BRANDS,48,2,2017,2022,"Restaurant, Hospitality, Food Service"
+F0184,BLUE BIRD BODY,BLUE BIRD BODY COMPANY,10,1,2021,2022,Original Equipment of Manufacturer of School Bus and other type buses.
+F0185,BLUE OWL CAPITAL,BLUE OWL CAPITAL HOLDINGS LLC,11,1,2020,2022,alternative asset manager
+F0186,BLUEBIRD BIO,BLUEBIRD BIO,75,5,2017,2022,Clinical-stage company developing gene therapies for severe genetic and rare diseases.
+F0187,BOEING,THE BOEING COMPANY,446,24,2017,2022,Aerospace/Aircraft Manufacturing
+F0188,BORGWARNER,BORGWARNER INC.,57,3,2017,2022,Global tier one automotive supplier
+F0189,BOSTON BEER,THE BOSTON BEER COMPANY,24,1,2017,2022,American craft brewery
+F0190,BOSTON SCIENTIFIC,BOSTON SCIENTIFIC CORPORATION,78,4,2017,2022,"Developer, manufacturer and marketer of medical devices."
+F0191,BOWMAN,THE BOWMAN CORPORATION,1,1,2018,2018,"Politics, Homeless Projects, AIDS/HIV and Health area's, Second Chance Housing projects"
+F0192,BOYD GAMING,BOYD GAMING CORPORATION,80,5,2017,2022,Multi-jursidictional gaming company.
+F0193,BRANDYWINE REALTY TRUST,BRANDYWINE REALTY TRUST,9,1,2017,2019,Real Estate
+F0194,BRAVEN,BRAVEN,6,1,2021,2022,nonprofit focused on solving the education-to-employment gap
+F0195,BRAXTON SCIENCE AND TECHNOLOGY,BRAXTON SCIENCE & TECHNOLOGY GROUP,9,1,2019,2021,"Satellite Ground Systems, simulation, situational awareness"
+F0196,BRIGHTFIELDS DEVELOPMENT,BRIGHTFIELDS DEVELOPMENT LLC,8,1,2017,2018,Energy Generation Development
+F0197,BRINK S,BRINKS COMPANY,21,2,2017,2020,Armored transportation and home security company
+F0198,BRISTOW,"BRISTOW GROUP, INC.",22,5,2017,2022,Aviation services and integrated aviation solutions.
+F0199,BROADCOM,BROADCOM INC.,142,14,2017,2022,diversified global semiconductor leader
+F0200,BROADRIDGE FINANCIAL SOLUTIONS,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",27,2,2019,2022,FINANCIAL SERVICES
+F0201,BROCADE COMMUNICATIONS SYSTEMS,"BROCADE COMMUNICATIONS SYSTEMS, INC.",3,1,2017,2017,technology company specializing in data and storage networking products
+F0202,BROOKDALE SENIOR LIVING,BROOKDALE SENIOR LIVING INC.,33,4,2017,2022,Senior living provider
+F0203,BROWN FORMAN,BROWN-FORMAN CORPORATION,123,7,2017,2022,distilled spirits producer and importer
+F0204,BRUNSWICK,BRUNSWICK CORPORATION,42,2,2017,2022,recreational manufacturing
+F0205,BUMBLE TRADING,BUMBLE TRADING LLC,27,2,2019,2022,"social media platform-online application for dating, friendship or business relationships"
+F0206,BUTTERFLY NETWORK,"BUTTERFLY NETWORK, INC.",26,4,2021,2022,Medical imaging
+F0207,BWX TECHNOLOGIES,BWX TECHNOLOGIES INC,69,5,2017,2022,Global Nuclear Technology and Manufacturing Enterprise
+F0208,C H ROBINSON WORLDWIDE,"C.H. ROBINSON WORLDWIDE, INC.",58,3,2017,2022,Third Party Logistics Services
+F0209,C R BARD,C.R. BARD INC.,15,1,2017,2020,Medical technology manufacturer
+F0210,CABOT,CABOT CORPORATION,39,3,2017,2022,manufacturing and machinery
+F0211,CACI,"CACI INTERNATIONAL, INC.",54,4,2017,2022,"Defense, intelligence, homeland/national security"
+F0212,CADENCE DESIGN SYSTEMS,"CADENCE DESIGN SYSTEMS, INC.",9,1,2021,2022,Computational Software
+F0213,CADIZ,"CADIZ, INC.",66,4,2017,2022,&#226;€‹Renewable resources
+F0214,CAESARS ENTERPRISE SERVICES,CAESARS ENTERPRISE SERVICES LLC,76,4,2017,2022,Gaming
+F0215,CALIFORNIA RESOURCES,CALIFORNIA RESOURCES CORPORATION,5,1,2022,2022,An independent oil and natural gas company committed to energy transition in the sector
+F0216,CAPITAL ONE FINANCIAL,CAPITAL ONE FINANCIAL CORPORATION,175,11,2017,2022,financial institution
+F0217,CAPITAL ONE MULTIFAMILY FINANCE,CAPITAL ONE MULTIFAMILY FINANCE LLC (FORMERLY BEECH STREET CAPITAL),8,1,2017,2018,Multifamily Mortgage Lending
+F0218,CARA THERAPEUTICS,CARA THERAPEUTICS,19,1,2018,2022,biotechnology company
+F0219,CAREDX,"CAREDX, INC.",51,3,2017,2022,Molecular diagnostics.
+F0220,CARPENTER TECHNOLOGY,CARPENTER TECHNOLOGY CORPORATION,9,1,2021,2022,High-performance specialty alloy-based materials and process solutions
+F0221,CARRIER,CARRIER CORP,37,3,2019,2022,Manufacturing
+F0222,CARS COM,CARS.COM,14,1,2020,2022,Automotive digital marketplake
+F0223,CARTER S,"CARTER'S, INC.",18,1,2018,2022,Retail
+F0224,CARVANA,CARVANA,6,1,2021,2022,auto sales and ecommerce
+F0225,CATALYST PHARMACEUTICALS,CATALYST PHARMACEUTICALS,19,2,2019,2022,Pharmaceutical Company.
+F0226,CATERPILLAR,CATERPILLAR INC,87,5,2017,2022,"Mfr of construction/mining equip, heavy engines, turbines, locomotives"
+F0227,CELANESE,CELANESE CORPORATION,38,3,2017,2022,Chemical & specialty materials company
+F0228,CENCORA,"CENCORA, INC.",155,9,2017,2022,Global Healthcare Solutions; works to create patient access to global healthcare product
+F0229,CENTURY ALUM,CENTURY ALUM,10,1,2018,2020,Manufacturing Firm
+F0230,CENTURY ALUMINUM,CENTURY ALUMINUM COMPANY,57,3,2017,2022,Producer of primary aluminum
+F0231,CERUS,CERUS CORPORATION,24,1,2017,2022,
+F0232,CH2M HILL COMPANIES,CH2M HILL COMPANIES LTD,5,1,2017,2017,
+F0233,CHARLES RIVER LABORATORIES,CHARLES RIVER LABORATORIES,19,4,2019,2022,Pharmaceutical Company
+F0234,CHART INDUSTRIES,"CHART INDUSTRIES, INC.",10,2,2021,2022,Manufacturer of cryogenic equipment.
+F0235,CHEGG,"CHEGG, INC.",22,5,2021,2022,Education
+F0236,CHEMOURS,THE CHEMOURS COMPANY,84,7,2017,2022,Chemical products company
+F0237,CHENIERE ENERGY,"CHENIERE ENERGY, INC.",91,9,2017,2022,&#226;€‹energy company primarily engaged in LNG-related businesses
+F0238,CHESAPEAKE UTILITIES,CHESAPEAKE UTILITIES CORPORATION,2,1,2022,2022,Energy delivery company
+F0239,CHIPOTLE MEXICAN GRILL,"CHIPOTLE MEXICAN GRILL, INC.",26,4,2020,2022,Restaurant
+F0240,CHOICE HOTELS,CHOICE HOTELS,4,2,2019,2020,Hospitality
+F0241,CHSPSC,"CHSPSC, LLC (FKA COMMUNITY HEALTH SYSTEMS, INC.)",41,4,2017,2022,Operator of general acute care hospitals
+F0242,CHURCH AND DWIGHT,"CHURCH & DWIGHT CO., INC.",10,2,2017,2021,Manufacturer and seller of household and personal care products
+F0243,CHURCHILL DOWNS,CHURCHILL DOWNS INCORPORATED,79,3,2017,2022,"Racing, gaming and entertainment company"
+F0244,CIENA,CIENA CORPORATION,24,1,2017,2022,Telecommunications network infrastructure provider.
+F0245,CIMAREX ENERGY,CIMAREX ENERGY COMPANY,8,1,2019,2021,An energy exploration and production company
+F0246,CINTAS,CINTAS CORPORATION,52,3,2017,2022,A specialized products and services company
+F0247,CITY OF CARLSBAD NEW MEXICO,"FTI CONSULTING, INC. ON BEHALF OF CITY OF CARLSBAD, NEW MEXICO",3,1,2021,2021,Business Advisory firm
+F0248,CLEAN ENERGY FUELS,CLEAN ENERGY FUELS CORP.,35,6,2017,2022,Provider of natural gas for transportation usage
+F0249,CLEAN HARBORS ENVIRONMENTAL SERVICES,"CLEAN HARBORS ENVIRONMENTAL SERVICES, INC.",6,1,2021,2022,Waste management
+F0250,CLEARWATER PAPER,CLEARWATER PAPER,5,1,2022,2022,Manufacturing
+F0251,CLEVELAND CLIFFS,CLEVELAND-CLIFFS INC,26,1,2017,2022,Cleveland-Cliffs Inc. is a producer of differentiated iron ore and steel products.
+F0252,CLOROX,CLOROX CORPORATION,24,3,2018,2022,Manufacture and marketing of household goods
+F0253,CLOUD COMPUTING TECHNOLOGIES,"CLOUD COMPUTING TECHNOLOGIES, LLC",18,1,2019,2022,Cloud Computing and defense contracting
+F0254,CLOUDFLARE,CLOUDFLARE,25,1,2017,2022,Protects and accelerates websites online
+F0255,CMC MATERIALS,"CMC MATERIALS, INC.",5,1,2021,2022,Produces components used in semiconductor manufacturing.
+F0256,CMS ENERGY,CMS ENERGY CORP,50,2,2017,2022,Electric and natural gas utility.
+F0257,CNX RESOURCES,CNX RESOURCES CORPORATION,30,5,2018,2022,Natural gas company
+F0258,COCA COLA,THE COCA COLA COMPANY,153,12,2017,2022,Beverage Manufacturer
+F0259,COEUR MINING,"COEUR MINING, INC.",34,2,2017,2022,Precious Metals Mining
+F0260,COGNIZANT TECHNOLOGY SOLUTIONS,COGNIZANT TECHNOLOGY SOLUTIONS,153,11,2017,2022,Technology
+F0261,COHU,"COHU, INC.",4,1,2017,2018,"Semiconductor handlers, MEMS test modules, test contractors & thermal subsystems."
+F0262,COLGATE PALMOLIVE,COLGATE- PALMOLIVE,27,3,2017,2022,Manaufacturer
+F0263,COLLEGIUM PHARMACEUTICAL,"COLLEGIUM PHARMACEUTICAL, INC.",5,2,2017,2021,Pharmaceutical company
+F0264,COLUMBIA SPORTSWEAR,COLUMBIA SPORTSWEAR,41,4,2017,2022,Manufacturer and distributor of outdoor clothing and gear.
+F0265,COMCAST,COMCAST CORPORATION,980,55,2017,2022,Telecommunications
+F0266,COMCAST NBCUNIVERSAL,COMCAST NBCUNIVERSAL FORMERLY REPORTED AS NBCUNIVERSAL MEDIA LLC,3,2,2019,2020,Mass media and entertainment conglomerate
+F0267,COMCOSM INTERNATIONAL,"COMCOSM INTERNATIONAL, INC.",4,1,2021,2021,Provide Information and Communications Technology offerings and socio-engineering solution
+F0268,COMMERCIAL METALS,COMMERCIAL METALS COMPANY,21,2,2019,2022,"Steel recycling, production and fabrication"
+F0269,COMMUNITY NOW,COMMUNITY NOW,8,1,2017,2018,Non Profit
+F0270,COMTECH TELECOMMUNICATIONS CYBER STRONG,"COMTECH TELECOMMUNICATIONS CYBER STRONG (FKA TELECOMMUNICATIONS SYSTEMS, INC.)",9,1,2021,2022,Cybersecurity
+F0271,CON EDISON SOLUTIONS,"CON EDISON SOLUTIONS, INC.",11,1,2020,2022,Clean Energy Business
+F0272,CONAGRA BRANDS,CONAGRA BRANDS INC,31,2,2017,2022,food company
+F0273,CONCHO RESOURCES,"CONCHO RESOURCES, INC.",17,1,2017,2020,"Energy, Environment, Tax issues of interest to oil and gas industry"
+F0274,CONDUENT,CONDUENT INCORPORATED AND ITS AFFILIATES,65,6,2017,2022,business process services
+F0275,CONFLUENCE SECURITY,CONFLUENCE SECURITY GROUP,9,1,2017,2019,Security systems for institutions
+F0276,CONOCOPHILLIPS,CONOCOPHILLIPS,88,6,2017,2022,International integrated energy company
+F0277,CONSOLIDATED EDISON SOLUTIONS,"CONSOLIDATED EDISON SOLUTIONS, INC.",11,1,2017,2020,delivering energy conservation measures & renewable energy solutions to Federal agencies
+F0278,CONSTELLATION BRANDS,CONSTELLATION BRANDS,52,3,2017,2022,"International producer and marketer of wine, beer, and spirits."
+F0279,CONTAINER LIFE CYCLE MANAGEMENT,CONTAINER LIFE CYCLE MANAGEMENT LLC (GREIF INC),14,1,2017,2019,industrial packaging
+F0280,CONTURA ENERGY,"CONTURA ENERGY, INC.",16,2,2017,2020,Mining Support Services
+F0281,COPART,"COPART, INC.",11,3,2017,2018,Online Automotive Auctions
+F0282,CORE AND MAIN,CORE AND MAIN LP,6,1,2021,2022,"Distributor of water, sewer, storm drain and fire protection products"
+F0283,CORECIVIC,CORECIVIC,178,8,2017,2022,"finance, construction and management of prisons"
+F0284,CORMEDIX,CORMEDIX,6,1,2017,2018,Reimbursement issues regarding anti-infective products.
+F0285,CORTEVA AGRISCIENCE,CORTEVA AGRISCIENCE LLC (FKA E I DU PONT DE NEMOURS AND COMPANY),88,7,2017,2022,A global science company that offers a diverse array of products and services
+F0286,COSTCO WHOLESALE,COSTCO WHOLESALE CORPORATION,13,1,2017,2020,American membership-only warehouse club that provides a wide selection of merchandise.
+F0287,COUPANG,"COUPANG, INC.",16,2,2021,2022,E-commerce.
+F0288,COURSERA,COURSERA INC.,7,1,2021,2022,online learning provider.
+F0289,COVISTA,COVISTA INC.,53,2,2017,2022,Education
+F0290,COYA THERAPEUTICS,COYA THERAPEUTICS,3,1,2022,2022,Biotechnology
+F0291,CREDIT ACCEPTANCE,CREDIT ACCEPTANCE CORPORATION,4,1,2019,2019,Automobile financing for consumers thru automobile dealers.
+F0292,CROWN CASTLE,CROWN CASTLE,61,6,2017,2022,Communications infrastructure provider
+F0293,CSC,"CSC HOLDINGS, LLC",15,2,2017,2021,Telecommunications
+F0294,CSRA,CSRA LLC (FORMALLY KNOWN AS CSC GOVERNMENT SOLUTIONS LLC),5,1,2017,2018,"Formed to help U.S. government customers, meet their mission and operational challenges."
+F0295,CSX,CSX CORPORATION,88,5,2017,2022,Rail-based freight transportation.
+F0296,CUMBERLAND PHARMACEUTICALS,CUMBERLAND PHARMACEUTICALS,2,1,2020,2020,Pharmaceutical manufacturing
+F0297,CUMMINS,CUMMINS INC,79,5,2017,2022,"Design, manufacture, distribute and service diesel and natural gas engines."
+F0298,CURTISS WRIGHT,CURTISS-WRIGHT CORPORATION,24,1,2017,2022,Advanced communications software and equipment provider.
+F0299,D AND D LANDHOLDINGS,"HARRISON, TEMBLADOR, HUNGERFORD, & GUERNSEY ON BEHALF OF D&D LANDHOLDINGS",6,1,2022,2022,Land Development
+F0300,DANAHER,DANAHER CORPORATION,12,3,2021,2022,"Life Sciences, diagnostics, research corporation"
+F0301,DARLING INGREDIENTS,DARLING INGREDIENTS INC,25,1,2017,2022,Animal and food waste conversion into commercial goods
+F0302,DAVITA,DAVITA INC,198,13,2017,2022,healthcare company
+F0303,DAXOR,DAXOR CORPORATION,9,2,2017,2022,Investment company with medical instrumentation and biotechnology operations.
+F0304,DAYFORCE US,"DAYFORCE US, INC (FKA CERIDIAN HCM, INC.)",5,1,2022,2022,American provider of human resources software and services
+F0305,DECKERS OUTDOOR,DECKERS OUTDOOR CORPORATION,24,1,2017,2022,Manufacturer of outdoor wear
+F0306,DEERE AND,DEERE & COMPANY,32,1,2017,2022,
+F0307,DELL,"DELL TECHNOLOGIES, INC.",151,9,2017,2022,"provides technology solutions, services and support"
+F0308,DELTA,DELTA,25,1,2017,2022,
+F0309,DELTA AIR LINES,DELTA AIR LINES,251,15,2017,2022,Airline
+F0310,DENBURY,MERCURY PUBLIC AFFAIRS LLC ON BEHALF OF DENBURY INC.,7,1,2021,2022,Strategic communications and government relations firm
+F0311,DESALITECH,DESALITECH INC.,6,1,2017,2018,Industrial water treatment products and wastewater reuse technology.
+F0312,DEVON ENERGY,DEVON ENERGY,60,5,2017,2022,independent energy company
+F0313,DEXCOM,"DEXCOM, INC.",53,3,2017,2022,Medical Device manufacturing.
+F0314,DIAMOND ROCK HOSPITALITY,DIAMONDROCK HOSPITALITY CO.,10,2,2019,2020,Real estate investment trust
+F0315,DIGIMARC,DIGIMARC,8,1,2017,2019,Security and identification technology software
+F0316,DIGITAL REALTY TRUST,"DIGITAL REALTY TRUST, INC.",23,3,2019,2022,"Global provider of data center, colocation, and interconnection solutions"
+F0317,DINE BRANDS GLOBAL,DINE BRANDS GLOBAL INC.,13,1,2020,2022,Restaurant franchising
+F0318,DINEEQUITY,"DINEEQUITY, INC.",3,1,2017,2017,Franchise restaurants.
+F0319,DISCOVERY COMMUNICATIONS,"DISCOVERY COMMUNICATIONS, LLC",8,1,2021,2022,Media company.
+F0320,DME,DME CORPORATION (ASTRONICS CORPORATION),25,1,2017,2022,
+F0321,DOCUSIGN,DOCUSIGN,26,3,2019,2022,Information technology/ electronic documents
+F0322,DOLLAR GENERAL,DOLLAR GENERAL,4,1,2022,2022,Retailer
+F0323,DOLLAR TREE MANAGEMENT,"DOLLAR TREE MANAGEMENT, INC.",25,1,2017,2022,Dollar Stores
+F0324,DOMINION ENERGY,DOMINION ENERGY INC,97,5,2017,2022,Distribution of Electricity
+F0325,DOMINION RESOURCES,DOMINION RESOURCES INC,63,4,2017,2022,Energy generation and distribution
+F0326,DONALDSON,"DONALDSON COMPANY, INC.",3,1,2020,2020,Filtration solutions
+F0327,DONNELLEY FINANCIAL SOLUTIONS,"DONNELLEY FINANCIAL SOLUTIONS, INC.",24,1,2017,2022,Financial communications content provider to public companies.
+F0328,DOORDASH,DOORDASH,58,7,2020,2022,Delivery service
+F0329,DOW CHEMICAL,DOW CHEMICAL COMPANY,8,1,2021,2022,"Plastics, chemicals, and hydrocarbons producer"
+F0330,DROPBOX,"DROPBOX, INC.",85,4,2017,2022,File sharing company
+F0331,DT MIDSTREAM,"DT MIDSTREAM HOLDINGS, LLC",1,1,2021,2021,Natural Gas Pipeline
+F0332,DTE ENERGY,DTE ENERGY,95,7,2017,2022,Utility Company
+F0333,DUKE ENERGY,DUKE ENERGY CORPORATION,205,11,2017,2022,Electric power holding company.
+F0334,DUPONT,DUPONT,10,2,2017,2018,Science-based products and services company.
+F0335,DUPONT DE NEMOURS,"DUPONT DE NEMOURS, INC.",26,2,2019,2022,Consumer safety and protection products
+F0336,DUPONT SPECIALTY PRODUCTS,DUPONT SPECIALTY PRODUCTS(PREVIOUSLY REPORTED AS E.I. DU PONT DE NEMOURS AND CO),27,2,2017,2022,DePont is a science-based products and services company.
+F0337,DXC TECHNOLOGY,DXC TECHNOLOGY,31,4,2017,2022,Technology consulting
+F0338,DYNATRACE,DYNATRACE,3,1,2022,2022,Dynatrace (NYSE: DT) exists to make the worlds software work perfectly
+F0339,DYNAVAX TECHNOLOGIES,DYNAVAX TECHNOLOGIES,31,2,2017,2022,Pharmaceuticals
+F0340,EASTMAN CHEMICAL,EASTMAN CHEMICAL COMPANY,131,9,2017,2022,chemical company
+F0341,EASTMAN KODAK,EASTMAN KODAK COMPANY,15,1,2017,2022,
+F0342,EBAY,EBAY INC.,131,8,2017,2022,American multinational Internet consumer-to-consumer corporation
+F0343,ECHOSTAR,ECHOSTAR,7,2,2017,2017,broadband products and related products
+F0344,EDDY COUNTY NEW MEXICO,"FTI CONSULTING, INC. ON BEHALF OF EDDY COUNTY, NEW MEXICO",3,1,2021,2021,Business Advisory firm
+F0345,EDGE THERAPEUTICS,"EDGE THERAPEUTICS, INC.",10,2,2017,2018,Biotechnology company
+F0346,EDGEWELL PERSONAL CARE,EDGEWELL PERSONAL CARE COMPANY,2,1,2020,2020,Personal care products
+F0347,EDISON INTERNATIONAL,EDISON INTERNATIONAL,122,7,2017,2022,Public utility holding company
+F0348,EDITAS MEDICINE,EDITAS MEDICINE,27,2,2017,2020,Genome editing company dedicated to treating patients with genetically-defined diseases.
+F0349,EDWARDS LIFESCIENCES,EDWARDS LIFESCIENCES LLC,116,7,2017,2022,Medical equipment company
+F0350,EHEALTH,"EHEALTH, INC.",47,3,2017,2022,Health insurance
+F0351,EHEALTH INSURANCE SERVICES,"EHEALTH INSURANCE SERVICES, INC",44,3,2017,2022,Health insurance broker
+F0352,ELEVANCE HEALTH,"ELEVANCE HEALTH, INC.",113,6,2017,2022,Health benefits company.
+F0353,ELI LILLLY AND,ELI LILLY AND COMPANY,295,21,2017,2022,Pharmaceutical company focused on innovation to improve global health
+F0354,ENACT,"ENACT HOLDINGS, INC.",6,1,2021,2022,Underwriter of private mortgage insurance.
+F0355,ENCOMPASS HEALTH,ENCOMPASS HEALTH,99,5,2017,2022,Healthcare Services Provider
+F0356,ENCORE CAPITAL,ENCORE CAPITAL GROUP,24,1,2017,2022,provider of debt management and recovery solutions
+F0357,ENERGIZER,"ENERGIZER HOLDINGS, INC.",14,1,2020,2022,Manufacturing
+F0358,ENERGY FOCUS,"ENERGY FOCUS, INC.",6,1,2017,2018,
+F0359,ENERGY FORWARD,ENERGY FORWARD,25,1,2017,2022,&#226;€‹Unincorporated association of electric utilities
+F0360,ENERSYS,ENERSYS,11,1,2017,2019,Manufacturers of industrial batteries
+F0361,ENERSYS ADVANCE SYSTEMS,ENERSYS ADVANCE SYSTEMS INC,24,1,2017,2022,Batteries and Power supply
+F0362,ENERSYS DELAWARE,"ENERSYS DELAWARE, INC.",6,1,2021,2022,Manufacturer and supplier of industrial batteries.
+F0363,ENERSYS ENERGY PRODUCTS,"ENERSYS ENERGY PRODUCTS, INC.",24,1,2017,2022,Batteries for military vehicles and aircraft
+F0364,ENHABIT,ENHABIT,6,1,2017,2018,non-profit home performance provider
+F0365,ENHABIT HOME HEALTH AND HOSPICE,ENHABIT HOME HEALTH & HOSPICE,3,1,2022,2022,Advocating on behalf of home health and hospice industries.
+F0366,ENOVA,ENOVA INC.,19,2,2021,2022,Financial Services
+F0367,ENOVA ONLINE SERVICES,"ENOVA ONLINE SERVICES, INC.",16,1,2017,2020,Online lending
+F0368,ENOVIS,ENOVIS,26,2,2017,2022,"Provider of high-quality, orthopedic devices."
+F0369,ENOVIX,ENOVIX CORPORATION,7,1,2021,2022,Manufacturer of Lithium Ion batteries
+F0370,ENPHASE ENERGY,ENPHASE ENERGY,15,1,2018,2021,A leading clean energy solution provider and microinverter manufacturer
+F0371,ENPRO INDUSTRIES,ENPRO INDUSTRIES,4,1,2022,2022,
+F0372,ENTEGRIS,ENTEGRIS,3,1,2022,2022,Manufacturers materials for the semiconductor supply chain.
+F0373,ENTERGY,ENTERGY SERVICES LLC,179,9,2017,2022,Energy Company
+F0374,ENTERGY CORPORARTION,ENTERGY CORPORARTION,27,1,2017,2021,Entergy Services LLC (formerly known as Entergy Corp.)
+F0375,ENVEN ENERGY VENTURES,"ENVEN ENERGY VENTURES, LLC",11,1,2018,2020,"oil, gas & energy"
+F0376,ENVIGO RMS,ENVIGO RMS LLC,24,2,2020,2022,Medical Research
+F0377,ENVIRI,ENVIRI,17,3,2021,2022,Global industrial company
+F0378,ENVIROTECH VEHICLES,"ENVIROTECH VEHICLES, INC.",2,1,2022,2022,Automotive industry company
+F0379,EOG RESOURCES,EOG RESOURCES,17,3,2018,2022,Natural Gas Production
+F0380,EQT,EQT CORPORATION,50,5,2017,2022,Gas Production
+F0381,EQUINIX,"EQUINIX, INC.",56,4,2017,2022,Global interconnection provider
+F0382,EQUITRANS MIDSTREAM,EQUITRANS MIDSTREAM CORPORATION,39,3,2019,2022,Natural gas gatherer in the United States
+F0383,ESTEE LAUDER COMPANIES,ESTEE LAUDER COMPANIES,25,1,2017,2022,"Manufacturer and marketer of skin care, makeup, fragrance and hair care products"
+F0384,ETSY,ETSY,62,6,2017,2022,Etsy is an e-commerce website focused on handmade or vintage items and supplies.
+F0385,EURONET WORLDWIDE,"EURONET WORLDWIDE, INC.",11,1,2017,2022,Provides secure payment and transaction processing solutions.
+F0386,EVENTBRITE,"EVENTBRITE, INC.",28,3,2017,2022,"Event technology platform for ticketing, registration, promotion and management of events."
+F0387,EVERGY,EVERGY FORMERLY KANSAS CITY POWER AND LIGHT COMPANY,25,2,2017,2022,Public Utility
+F0388,EVOLUS,EVOLUS INC,4,1,2020,2021,Pharmaceutical Company
+F0389,EVOLUS BEAUTY,EVOLUS BEAUTY,7,1,2019,2020,Medical Aesthetic Product Provider
+F0390,EXACT SCIENCES,EXACT SCIENCES CORPORATION,70,7,2017,2022,cancer diagnostic company
+F0391,EXAGEN,EXAGEN INC,6,1,2021,2022,Exagen is a patient-focused and discovery-driven commercial-stage life sciences company
+F0392,EXELIXIS,"EXELIXIS, INC.",58,4,2018,2022,Oncology-focused biotechnology company
+F0393,EXELON,EXELON BUSINESS SERVICES LLC (FORMERLY KNOWN AS CONSTELLATION ENERGY GROUP),118,13,2017,2022,Energy products and services provider.
+F0394,EXELON GENERATION,EXELON GENERATION COMPANY LLC,2,1,2019,2019,Energy Company
+F0395,EXPEDIA,EXPEDIA INC.,64,4,2017,2022,Travel and tourism industry
+F0396,EXTREME NETWORKS,EXTREME NETWORKS,8,1,2018,2019,Network Equipment Company
+F0397,EXXON MOBIL,EXXON MOBIL CORPORATION,301,23,2017,2022,Oil and gas company
+F0398,EYEPOINT PHARMACEUTICALS,"EYEPOINT PHARMACEUTICALS, INC.",18,2,2019,2022,Specialty biopharmaceutical company.
+F0399,F5,F5,3,1,2017,2017,IT infrastructure
+F0400,FAIR ISAAC,FAIR ISAAC CORPORATION (DBA FICO),104,6,2017,2022,Predictive analytics and data science to improve operational decisions.
+F0401,FEDERAL EXPRESS,FEDERAL EXPRESS CORPORATION,48,2,2017,2022,Shipping and Delivery Service
+F0402,FEDERATED HERMES,"FEDERATED HERMES, INC. (FORMERLY KNOWN AS FEDERATED INVESTORS, INC.)",54,4,2017,2022,Money market fund manager
+F0403,FEDEX,FEDEX CORPORATION,323,18,2017,2022,Transportation and Delivery Systems
+F0404,FFP NEW HYDRO,"FFP NEW HYDRO, LLC",15,1,2019,2022,Hydropower development
+F0405,FIBERTOWER,FIBERTOWER CORPORATION,15,2,2017,2018,Wireless backhaul provider
+F0406,FIDELITY INFORMATION SERVICES,FIDELITY INFORMATION SERVICES (FKS FIDELITY INVESTMENT SERVICES),5,1,2020,2020,Investment company
+F0407,FIDELITY NATIONAL INFORMATION SERVICES,"FIDELITY NATIONAL INFORMATION SERVICES, INC. AND SUBSIDIARIES",24,3,2019,2022,Provider of financial services software and payment processing.
+F0408,FIDELITY NATIONAL INFORMATION SYSTEMS,FIDELITY NATIONAL INFORMATION SYSTEMS INC AND SUBSIDIARIES,39,2,2017,2022,Financial Services Software & Payment Processing
+F0409,FIFTH THIRD BANCORP,FIFTH THIRD BANCORP,40,3,2017,2022,Banking and Financial Services
+F0410,FIFTH THIRD BANK,FIFTH THIRD BANK,7,1,2021,2022,Banking.
+F0411,FIGG,FIGG,2,1,2022,2022,engineering
+F0412,FIGS,FIGS,4,1,2022,2022,Medical apparel industry.
+F0413,FINSBURY,DICK'S SPORTING GOODS (FKA DICK'S SPORTING GOODS (ON BEHALF OF FINSBURY LLC)),9,2,2017,2020,Retailer
+F0414,FIREHAWK HELICOPTERS,FIREHAWK HELICOPTERS,6,1,2021,2022,Client provides aerial firefighting services to the federal government.
+F0415,FIRST AMERICAN FINANCIAL,FIRST AMERICAN FINANCIAL CORPORATION,31,4,2017,2022,Real estate services.
+F0416,FIRST BANCORP,FIRST BANCORP,6,1,2017,2018,Community bank and financial institution
+F0417,FIRST SOLAR,"FIRST SOLAR, INC.",42,4,2017,2022,Solar energy product manufacturing and solar energy development
+F0418,FIRSTENERGY,FIRSTENERGY CORP,138,7,2017,2022,diversified energy company
+F0419,FIS,FIS GLOBAL,23,2,2018,2022,"core processing, card issuer and transaction processing services to financial institutions"
+F0420,FLUOR,FLUOR CORPORATION,249,13,2017,2022,Engineering and construction company
+F0421,FLYWIRE,FLYWIRE,4,1,2022,2022,global payments enablement software
+F0422,FM SERVICES,FM SERVICES COMPANY,13,1,2017,2019,
+F0423,FMC,FMC CORPORATION,94,4,2017,2022,Leading global specialty chemical company. Manufacturer of hundreds of essential products.
+F0424,FORD MOTOR,FORD MOTOR COMPANY,207,13,2017,2022,Automotive Manufacturing
+F0425,FORTINET,"FORTINET, INC.",34,5,2020,2022,Network security products and services
+F0426,FORTRESS NORTH AMERICA,FORTRESS NORTH AMERICA,11,1,2020,2022,Manufactures fire retardent
+F0427,FOX,FOX CORPORATION,169,16,2019,2022,Broadcasting Company
+F0428,FRANCO SIGNOR,FRANCO SIGNOR LLC,5,1,2020,2020,Medicare Secondary Payer compliance
+F0429,FRANKLIN ELECTRIC,FRANKLIN ELECTRIC,3,1,2017,2017,Manufacturing of electric motors and pumps.
+F0430,FRANKLIN RESOURCES,"FRANKLIN RESOURCES, INC.",27,2,2017,2022,Financial Services
+F0431,FREQUENCY ELECTRONICS,"FREQUENCY ELECTRONICS, INC.",7,2,2019,2022,Precision Time and Frequency Product Supplier
+F0432,FTI CONSULTING,"FTI CONSULTING, INC. ON BEHALF OF FTI CONSULTING (GOVERNMENT AFFAIRS), LLC",3,1,2021,2021,Business Advisory Firm
+F0433,FULCRUM THERAPEUTICS,"FULCRUM THERAPEUTICS, INC.",2,1,2022,2022,"identify high-value, de-risked targets at speed and scale for rare genetic diseases"
+F0434,FULGENT GENETICS,"MINTZ LEVIN (ON BEHALF OF FULGENT GENETICS, INC.)",2,1,2022,2022,genetic testing manufacturing
+F0435,GARRETT ADVANCING MOTION,GARRETT ADVANCING MOTION,5,1,2022,2022,Company to redefine and further advance motion in the transportation industry.
+F0436,GARTNER,"GARTNER, INC.",15,1,2017,2020,Information technology research and advisory company
+F0437,GATX,GATX CORPORATION,22,1,2017,2022,"Leasing, operating, managing, and remarketing of long-lived, rail and marine assets"
+F0438,GE AEROSPACE,GE AEROSPACE,24,1,2017,2022,"Global infrastructure, healthcare and financial services company"
+F0439,GE VERNOVA POWER CONVERSION AND STORAGE,GENERAL ELECTRIC COMPANY,311,23,2017,2022,producer of jet engines
+F0440,GENERAL BUSINESS CREDIT WORKING,GENERAL BUSINESS CREDIT WORKING GROUP,8,1,2020,2021,Coalition
+F0441,GENERAL DYNAMICS,GENERAL DYNAMICS,478,27,2017,2022,Defense Contractor
+F0442,GENERAL MILLS SERVICES,GENERAL MILLS SERVICES INC. (FKA GENERAL MILLS),35,3,2017,2022,Food manufacturing
+F0443,GENERAL MOTORS,GENERAL MOTORS COMPANY,355,24,2017,2022,Automotive manufacturing
+F0444,GEO,"THE GEO GROUP, INC.",202,10,2017,2022,Correctional and detention management; mental health services to government agencies
+F0445,GEVO,GEVO,34,4,2018,2022,"Advanced biofuels, chemicals and products co."
+F0446,GHOST MANAGEMENT,"GHOST MANAGEMENT GROUP, LLC",21,2,2020,2022,technology company
+F0447,GILEAD,GILEAD,7,1,2017,2018,Biopharmaceutical company
+F0448,GILEAD SCIENCES,"GILEAD SCIENCES, INC.",276,19,2017,2022,Biopharmaceutical Company
+F0449,GITLAB,GITLAB,6,1,2021,2022,GitLab is an open source code repository and collaborative software development platform f
+F0450,GLAUKOS,"GLAUKOS CORPORATION (FKA AVEDRO, INC.)",37,2,2017,2022,Pharmaceutical and medical device company
+F0451,GLOBAL COMPANIES,GLOBAL COMPANIES LLC,6,1,2017,2022,"Storage, distribution and marketing of gasoline, distillates and residual oil."
+F0452,GLOBAL PAYMENTS,GLOBAL PAYMENTS INC,41,3,2017,2022,Electronic payment services
+F0453,GLOBAL WATER RESOURCES,GLOBAL WATER RESOURCES,10,1,2019,2021,Water Utility
+F0454,GLOBALSTAR,GLOBALSTAR,14,2,2017,2019,Telecommunications
+F0455,GLOBE MANUFACTURING A SUBSIDIARY OF MSA SAFETY,"GLOBE MANUFACTURING COMPANY, LLC, A SUBSIDIARY OF MSA SAFETY INC.",10,1,2020,2022,"Developer, manufacturer and supplier of safety products."
+F0456,GLOBUS MEDICAL,"GLOBUS MEDICAL, INC.",20,2,2017,2021,&#226;€‹Musculoskeletal solutions company
+F0457,GODADDY,"GODADDY, INC.",19,1,2018,2022,American Internet domain registrar and web hosting company
+F0458,GOGO,GOGO INC.,10,3,2018,2021,Provider of inflight communications and connectivity services for aircraft
+F0459,GOODYEAR TIRE AND RUBBER,THE GOODYEAR TIRE & RUBBER COMPANY,82,5,2017,2022,Tire manufacturer
+F0460,GOPRO,"GOPRO, INC.",22,2,2017,2022,"Designs, manufactures, and distributes digital still image video cameras and accessories."
+F0461,GRAIL,"GRAIL, INC.",123,11,2020,2022,Biotechnology services
+F0462,GRAPHIC PACKAGING INTERNATIONAL,GRAPHIC PACKAGING INTERNATIONAL,25,1,2017,2022,Manufacturer of 100% recycled paper and paperboard.
+F0463,GREAT LAKES DREDGE AND DOCK,GREAT LAKES DREDGE & DOCK CORPORATION,35,4,2017,2022,Harbor maintenance and dredging contractor
+F0464,GREEN DOT,GREEN DOT CORPORATION,29,3,2017,2022,American financial technology and bank holding company
+F0465,GREEN PLAINS,GREEN PLAINS,21,1,2018,2022,
+F0466,GREENBRIER COMPANIES,THE GREENBRIER COMPANIES,30,1,2017,2022,Supplier of transportation equipment and services to the railroad industry.
+F0467,GREIF,"GREIF, INC.",15,1,2020,2022,Manufacturer or 100% recycled paperboard and containerboard.
+F0468,GRIDLIANCE GP,"GRIDLIANCE GP, LLC (F/K/A GRIDLIANCE HOLDCO, LP)",15,1,2017,2020,Independent Transmission Company
+F0469,GUARDANT HEALTH,GUARDANT HEALTH,53,5,2017,2022,Non-invasive cancer diagnostics company.
+F0470,GULF ISLAND FABRICATION,"GULF ISLAND FABRICATION, INC.",21,2,2017,2021,"Fabrication, maintenance and servicing within the energy sector and beyond"
+F0471,GULFPORT ENERGY,GULFPORT ENERGY CORPORATION,4,1,2017,2018,Independent oil and gas operator.
+F0472,HA SUSTAINABLE INFRASTRUCTURE CAPITAL,"HA SUSTAINABLE INFRASTRUCTURE CAPITAL, INC. (HASI)",9,1,2021,2022,Sustainable infrastructure investment
+F0473,HALOZYME THERAPEUTICS,"HALOZYME THERAPEUTICS, INC.",10,1,2019,2021,U.S. Biotechnology Company
+F0474,HAMILTON BEACH BRANDS,HAMILTON BEACH BRANDS INC (FKA HAMILTON BEACH/PROCTOR-SILEX INC ),12,1,2017,2019,
+F0475,HANESBRANDS,HANESBRANDS INC,65,4,2017,2022,Apparel Importer
+F0476,HANNON ARMSTRONG,HANNON ARMSTRONG,31,2,2017,2022,Hannon Armstrong makes debt and equity investments in sustainable infrastructure projects.
+F0477,HAPPE,HAPPE CORPORATION,3,1,2017,2017,Health care partnerships
+F0478,HARLEY DAVIDSON,HARLEY-DAVIDSON MOTOR COMPANY INC,61,3,2017,2022,Manufacturing motorcycles
+F0479,HASBRO,HASBRO INC,33,3,2017,2022,Manufacturer of toys and board games.
+F0480,HCA,HCA,52,4,2017,2022,Health system.
+F0481,HCA HOSPITAL OF AMERICA,HCA HOSPITAL CORPORATION OF AMERICA,12,1,2017,2019,Healthcare
+F0482,HCA MANAGEMENT SERVICES L P,"HCA MANAGEMENT SERVICES, L.P.",10,1,2020,2022,Healthcare services
+F0483,HEALTH CATALYST,"HEALTH CATALYST, INC.",12,1,2020,2022,Health care technology company providing data and analytics to health care organizations
+F0484,HEALTHEQUITY,HEALTHEQUITY FKA AS WAGE WORKS,36,5,2018,2022,"Provider of consumer directed health, commuter, and employee benefit plans."
+F0485,HECIA MINING,HECLA MINING COMPANY,40,3,2017,2022,Mining.
+F0486,HEICO PARTS,HEICO PARTS GROUP INC,4,1,2022,2022,Engine supply company
+F0487,HELIX ENERGY SOLUTIONS,HELIX ENERGY SOLUTIONS GROUP,4,1,2020,2020,energy services
+F0488,HENRY SCHEIN,HENRY SCHEIN,51,3,2017,2022,Distributor of medical products.
+F0489,HERON THERAPEUTICS,"HERON THERAPEUTICS, INC.",31,2,2017,2022,&#226;€‹Pharmaceutical company
+F0490,HERSHEY,HERSHEY COMPANY,29,3,2017,2022,Food and beverage manufacturer.
+F0491,HESS,HESS CORPORATION,79,8,2017,2022,Energy Company
+F0492,HEWLETT PACKARD ENTERPRISE,HEWLETT PACKARD ENTERPRISE COMPANY,186,11,2017,2022,computer software and services company
+F0493,HEXCEL,HEXCEL CORPORATION,30,3,2017,2022,Adhesive manufacturing company
+F0494,HF SINCLAIR,HF SINCLAIR CORPORATION,49,2,2017,2022,independent energy company
+F0495,HII,HII,24,1,2017,2022,"Shipbuilding, Maritime services"
+F0496,HILLENBRAND,"HILLENBRAND, INC.",29,3,2017,2022,Diversified industrial company with multiple brands that serve a range of industries
+F0497,HILLMAN,THE HILLMAN GROUP,13,1,2019,2022,manufacturing company
+F0498,HILTON GRAND VACATIONS,HILTON GRAND VACATIONS,9,1,2021,2022,Timeshare Resort Operations
+F0499,HIMS,"HIMS, INC.",1,1,2020,2020,"Hims, Inc. is a telemedicine company"
+F0500,HNI,HNI CORPORATION,18,1,2018,2022,Furniture manufacturer
+F0501,HOLOGIC,"HOLOGIC, INC.",63,5,2017,2022,Medical device manufacturer
+F0502,HOME DEPOT,THE HOME DEPOT,97,4,2017,2022,Home Improvement Retailer
+F0503,HONEYWELL,HONEYWELL INTERNATIONAL,188,13,2017,2022,Company offers products and services for energy efficiency and clean energy production.
+F0504,HORMEL FOODS,HORMEL FOODS CORPORATION,48,2,2017,2022,Manufactuer and marketer of food products
+F0505,HOWMET,HOWMET,12,1,2020,2022,Manufacturer of engineered metal products
+F0506,HOWMET AEROSPACE FORMALLY KNOWN AS ARCONIC,HOWMET AEROSPACE INC FORMALLY KNOWN AS ARCONIC INC,44,2,2017,2022,"Arconic, Inc. separated on 4/1/2020 and this account now belongs to Howmet Aerospace, Inc."
+F0507,HP,"HP, INC.",115,9,2017,2022,Computer Industry
+F0508,HRB TAX,H&R BLOCK,158,14,2017,2022,Tax Filing Company
+F0509,HUDSON TECHNOLOGIES,HUDSON TECHNOLOGIES,24,1,2017,2022,Specializes in refrigerant reclamation &amp; optimizing energy efficiency of existing systems
+F0510,HUNTINGTON INGALLS INDUSTRIES,HUNTINGTON INGALLS INCORPORATED,267,15,2017,2022,"Designs, builds and maintains nuclear and non-nuclear ships; provides after-market service"
+F0511,HUNTSMAN,HUNTSMAN CORPORATION,138,10,2017,2022,Manufacture of advanced materials for consumer and industrial applications
+F0512,HURON CONSULTING SERVICES,"HURON CONSULTING SERVICES, LLC.",21,1,2018,2022,Healthcare Information Technology Consultant to private and federal healthcare entities
+F0513,HYDROID,"HYDROID, INC.",14,1,2017,2020,Design and manufacturing
+F0514,HYSTER YALE MATERIALS HANDLING,"HYSTER-YALE MATERIALS HANDLING, INC.",13,1,2019,2022,manufacturing
+F0515,HYZON MOTORS,HYZON MOTORS,1,1,2022,2022,Manufacturing
+F0516,IAC,IAC,43,3,2019,2022,"American holding company of various brands, principally in media and Internet."
+F0517,IBIO,"IBIO, INC.",13,2,2020,2022,"biotechnology & biomanufacturing company,developing therapeutics,vaccines and biomaterials"
+F0518,ICAD,"ICAD, INC.",10,2,2020,2022,"medical-device manufacturer, making cancer detection and radiation therapy devices"
+F0519,ICF,ICF INCORPORATED LLC,3,1,2021,2021,Consulting and Technology Services
+F0520,IDACORP,IDACORP INC,24,1,2017,2022,
+F0521,IDEXX,IDEXX,8,1,2020,2021,Development & sales of testing protocols & kits for use in human & animal disease detect
+F0522,IDT,IDT CORPORATION,33,3,2017,2022,Telecommunications company
+F0523,IFF,IFF,3,1,2022,2022,Community Development Financial Institution
+F0524,IGM BIOSCIENCES,"IGM BIOSCIENCES, INC.",16,2,2021,2022,Development of engineered IgM antibodies
+F0525,IGNITE,IGNITE,5,1,2018,2018,"SDVOSB provider of professional services in educational, federal, & commercial industries"
+F0526,IHEARTMEDIA,IHEARTMEDIA INC,214,12,2017,2022,Global media and entertainment company specializing in mobile and on-demand entertainment
+F0527,ILLINOIS TOOL WORKS,ILLINOIS TOOL WORKS INC,31,3,2017,2022,Manufacturing
+F0528,ILLUMINA,"ILLUMINA, INC.",100,8,2017,2022,sequencing and array-based solutions for genetic research
+F0529,IMARA,"IMARA, INC.",2,1,2017,2017,Pharmaceutical Manufacturing
+F0530,IMMUNITYBIO,"IMMUNITYBIO, INC.",5,1,2021,2022,"Late-stage, cell therapy and immunotherapy co. focused on oncology & infectious disease"
+F0531,IMMUNOME,IMMUNOME INC.,4,2,2021,2022,Biopharmaceutical company
+F0532,INCYTE,INCYTE CORPORATION,49,4,2019,2022,&#226;€‹Biopharmaceutical Company.
+F0533,INDEPENDENT DIRECTORS OF BOARD OF DIRECTORS OF WELLS FARGO AND,INDEPENDENT DIRECTORS OF THE BOARD OF DIRECTORS OF WELLS FARGO &AMP; COMPANY,10,2,2017,2020,Independent investigation
+F0534,INDIE SEMICONDUCTOR,"INDIE SEMICONDUCTOR, INC.",2,1,2022,2022,Semiconductor system solutions company.
+F0535,INGERSOLL RAND,INGERSOLL RAND,18,1,2017,2022,Manufacturing
+F0536,INGEVITY,INGEVITY CORPORATION,30,3,2018,2022,Chemical manufacturing
+F0537,INOTIV,"INOTIV, INC.",6,1,2021,2022,"Biopharmaceutical, academic and government research"
+F0538,INOVIO PHARMACEUTICALS,INOVIO PHARMACEUTICALS,39,3,2017,2022,Pharmaceuticals
+F0539,INSEEGO,INSEEGO CORP.,15,2,2017,2022,SaaS provider
+F0540,INSMED,INSMED INCORPORATED,6,1,2018,2019,Biotechnology manufacturer
+F0541,INSPERITY,INSPERITY,26,1,2017,2022,
+F0542,INSPERITY SERVICES L P,"INSPERITY SERVICES, L.P.",26,1,2017,2022,professional employer organization
+F0543,INSULET,INSULET CORPORATION,26,5,2017,2022,Medical device company
+F0544,INSURANCE SERVICES OFFICE,"INSURANCE SERVICES OFFICE, INC.",9,1,2021,2022,analytics
+F0545,INTELLIA THERAPEUTICS,INTELLIA THERAPEUTICS,21,2,2017,2021,biotechnology company
+F0546,INTELLICHECK,INTELLICHECK INC,15,1,2017,2020,identification authentication solutions
+F0547,INTERCONTINENTAL EXCHANGE,INTERCONTINENTAL EXCHANGE GROUP INC (FORMERLY INTERCONTINENTAL EXCHANGE),77,5,2017,2022,Network of regulated exchanges for financial/commodity markets including NYSE
+F0548,INTERDIGITAL,"INTERDIGITAL, INC.",160,9,2017,2022,develops mobile technologies
+F0549,INTERMEX WIRE TRANSFER,INTERMEX WIRE TRANSFER LLC,5,2,2021,2022,"money wire services to Mexico, Guatemala, Honduras and El Salvador"
+F0550,INTERNATIONAL BANCSHARES,INTERNATIONAL BANCSHARES CORPORATION,27,3,2017,2021,Financial institution
+F0551,INTERNATIONAL BANK OF COMMERCE,INTERNATIONAL BANK OF COMMERCE,3,1,2017,2018,COMMERCIAL AND RETAIL BANKING
+F0552,INTERNATIONAL FLAVORS AND FRAGRANCES,INTERNATIONAL FLAVORS & FRAGRANCES INC.,9,1,2021,2022,
+F0553,INTERNATIONAL PAPER,INTERNATIONAL PAPER,102,7,2017,2022,Paper packaging company
+F0554,INTERNET WORKS,INTERNET WORKS,10,1,2020,2022,Coalition representing a diverse set of internet companies in the content moderation debat
+F0555,INTERPUBLIC,INTERPUBLIC GROUP,4,1,2022,2022,Advertising/Marketing
+F0556,INTUIT,"INTUIT, INC. AND AFFILIATES (FORMERLY INTUIT, INC.)",313,23,2017,2022,Financial and tax preparation software and related services
+F0557,INTUITIVE SURGICAL,"INTUITIVE SURGICAL, INC.",40,2,2017,2022,"Develops and manufactures robotic-assisted surgical systems, tools and technologies."
+F0558,INVITATION HOMES,INVITATION HOMES INC.,4,1,2022,2022,Single-Family Housing Rentals.
+F0559,INVIVYD,"INVIVYD, INC.",13,3,2021,2022,education and awareness related to COVID-19 therapeutics
+F0560,ION MEDIA NETWORKS,"ION MEDIA NETWORKS, INC.",11,2,2018,2020,Network television broadcasting.
+F0561,IONQ,IONQ INC.,7,1,2021,2022,Quantum computing hardware and software company.
+F0562,IOVANCE BIOTHERAPEUTICS,"IOVANCE BIOTHERAPEUTICS, INC.",24,3,2020,2022,Biopharmaceutical company.
+F0563,IPG PHOTONICS,IPG PHOTONICS CORPORATION,8,1,2018,2019,Developer and manufacturer of high-performance fiber lasers/amplifiers
+F0564,IRHYTHM TECHNOLOGIES,IRHYTHM TECHNOLOGIES,6,1,2021,2022,Health technology medical device company.
+F0565,IRIDIUM COMMUNICATIONS,IRIDIUM COMMUNICATIONS,28,2,2017,2022,Mobile voice and data satellite communications network
+F0566,IRIDIUM SATELLITE,"IRIDIUM SATELLITE, LLC",27,2,2019,2022,Satellite Owner/Operator
+F0567,IROBOT,IROBOT,31,4,2018,2022,Manufacturing of consumer robot vacuum cleaning systems.
+F0568,IRON MOUNTAIN,IRON MOUNTAIN,105,6,2017,2022,Real Estate Investment Trust specializing in commercial enterprise secure storage
+F0569,ISLE OF CAPRI CASINOS,ISLE OF CAPRI CASINOS INC,4,1,2017,2017,
+F0570,J A GREEN AND,J.A. GREEN AND COMPANY (FOR PALANTIR TECHNOLOGIES INC.),25,1,2017,2022,Consulting Firm on behalf of their client that is a defense contractor
+F0571,J M SMUCKER,THE J.M. SMUCKER COMPANY,26,2,2017,2022,Manufacturing
+F0572,JABIL,"JABIL, INC.",10,1,2020,2022,electronic manufacturing services
+F0573,JACOBS,"JACOBS SOLUTIONS, INC.",31,2,2017,2022,Global engineering company
+F0574,JACOBS ENGINEERING,JACOBS ENGINEERING GROUP INC.,22,3,2018,2022,Engineering
+F0575,JAMES CUSTODIAL SERVICES,JAMES' CUSTODIAL SERVICES,1,1,2021,2021,Custodial services company
+F0576,JANSSEN PHARMACEUTICALS,"JANSSEN PHARMACEUTICALS, INC. (CARDIOVASCULAR COALILTION)",21,1,2017,2022,Manufacturer of prescription drugs for peripheral artery disease.
+F0577,JB HUNT TRANSPORT,JB HUNT TRANSPORT,9,1,2017,2018,transportation and logistics company
+F0578,JBG FEDERAL CENTER,"JBG FEDERAL CENTER, LLC",6,1,2018,2019,Real estate development and property management
+F0579,JEFFERIES AND,"JEFFERIES & COMPANY, INC.",27,1,2017,2022,Securities and investment banking firm
+F0580,JETBLUE AIRWAYS,JETBLUE AIRWAYS CORPORATION,83,6,2017,2022,"Air cargo, leasing, and charter."
+F0581,JOHN BEAN TECHNOLOGIES,JOHN BEAN TECHNOLOGIES CORPORATION,31,2,2018,2022,Food processing machinery and airport equipment company
+F0582,JOHN DEERE,JOHN DEERE,11,1,2020,2022,Agriculture & Manufacturing
+F0583,JOHN WILEY AND SONS,JOHN WILEY & SONS INC,28,2,2017,2022,"Research, publishing and education services"
+F0584,JOHNSON AND JOHNSON SERVICES,JOHNSON & JOHNSON SERVICES INC,320,19,2017,2022,Healthcare Company
+F0585,JOHNSON OUTDOORS,"JOHNSON OUTDOORS, INC.",4,1,2018,2019,"Manufacturer and marketer of branded seasonal, outdoor recreation products."
+F0586,JUNIPER NETWORKS,JUNIPER NETWORKS,17,1,2019,2022,Multi-national developer of networking products
+F0587,KABBAGE,"KABBAGE, INC.",40,2,2017,2022,Online small business lender
+F0588,KAIVAL BRANDS INNOVATIONS,"KAIVAL BRANDS INNOVATIONS GROUP, INC.",12,1,2020,2022,Consumer products distributor
+F0589,KARYOPHARM THERAPEUTICS,"KARYOPHARM THERAPEUTICS INC.,",8,2,2017,2019,Pharmaceutical company
+F0590,KBR,"KBR, INC. F/K/A SGT, INC.",31,3,2017,2022,"&#226;€‹Engineering, mission operations, scientific, and IT service solutions provider."
+F0591,KCI USA,"KCI USA, INC.",12,2,2017,2019,Producer of wound and wound healing medical technology.
+F0592,KELLANOVA,KELLANOVA,27,2,2017,2022,Food manufacturing company
+F0593,KELLY SERVICES,"KELLY SERVICES, INC.",26,3,2017,2019,Large staffing agency
+F0594,KEURIG DR PEPPER,KEURIG DR PEPPER INC.,17,2,2019,2022,Beverage company
+F0595,KEYBANK,KEYBANK,5,1,2022,2022,Banking
+F0596,KEYBANK NATIONAL ASSOCIATION,KEYBANK NATIONAL ASSOCIATION,5,1,2017,2018,Banking and financial services
+F0597,KEYCORP,KEYCORP,31,2,2017,2022,financial institution
+F0598,KEYSIGHT TECHNOLOGIES,"KEYSIGHT TECHNOLOGIES, INC",25,1,2017,2022,
+F0599,KIMBERLY CLARK,KIMBERLY-CLARK CORPORATION,41,3,2017,2022,"Manufacturer of diapers, consumer personal care products, & PPE."
+F0600,KINDLE ENERGY,"KINDLE ENERGY, LLC",5,1,2018,2018,Kindle energy owns and operates power generation facilities
+F0601,KIRBY,KIRBY CORPORATION,24,1,2017,2022,Government Relations
+F0602,KLA,KLA CORPORATION,30,2,2019,2022,"US tech company-semiconductor process control, inspection & metrology, LED, nanotechnology"
+F0603,KOHL S DEPARTMENT STORES,"KOHL'S DEPARTMENT STORES, INC.",25,1,2017,2022,"Department stores that sell apparel, footwear, home products and housewears."
+F0604,KOHLBERG KRAVIS ROBERTS AND,KOHLBERG KRAVIS ROBERTS & COMPANY,25,1,2017,2022,
+F0605,KONTOOR BRANDS,KONTOOR BRANDS,8,2,2019,2022,Apparel company
+F0606,KOPIN,KOPIN CORPORATION,5,1,2022,2022,Developer and provider of innovative technologies.
+F0607,KOSMOS ENERGY,KOSMOS ENERGY LLC,8,1,2017,2019,Kosmos Energy is an international oil and gas exploration and production company.
+F0608,KRAFT HEINZ,KRAFT HEINZ COMPANY,53,3,2017,2022,Food production company
+F0609,KROGER,KROGER CO,38,2,2017,2022,American retail company
+F0610,LA Z BOY,LA-Z-BOY,10,1,2020,2022,Manufacturing
+F0611,LAM RESEARCH,LAM RESEARCH CORPORATION,22,2,2020,2022,Semiconductor Equipment design and manufacturer
+F0612,LANZATECH,LANZATECH INC.,25,2,2017,2022,Biofuels
+F0613,LAS VEGAS SANDS,LAS VEGAS SANDS CORPORATION,140,8,2017,2022,Entertainment
+F0614,LAUREATE EDUCATION,LAUREATE EDUCATION,36,3,2017,2021,Education Services Company
+F0615,LEAPYEAR TECHNOLOGIES,"LEAPYEAR TECHNOLOGIES, INC.",4,1,2022,2022,Differential Privacy and Privacy Enhancing Technologies
+F0616,LEGGETT AND PLATT,"LEGGETT & PLATT, INC.",25,1,2017,2022,Manufacturer of residential furnishings and industrial materials.
+F0617,LENDING TREE,"LENDING TREE, INC.",2,1,2017,2017,Operator of online loan marketplace.
+F0618,LENNOX INTERNATIONAL,LENNOX INTERNATIONAL INC.,96,4,2017,2022,"Manufacturing and Servicing of Heating, Air Conditioning and Refrigeration Equipment"
+F0619,LEVI STRAUSS AND,LEVI STRAUSS & COMPANY,27,2,2017,2022,Global apparel retail brand.
+F0620,LEXICON PHARMACEUTICALS,"LEXICON PHARMACEUTICALS, INC",2,1,2020,2020,"Research, development and manufacturing of pharmaceuticals"
+F0621,LIBERTY MEDIA,LIBERTY MEDIA CORPORATION,43,3,2017,2022,"Owns interests in video/online commerce, media, communications &amp; entertainment industries"
+F0622,LIFEWAY FOODS,"LIFEWAY FOODS, INC.",24,1,2017,2022,Producer of probiotic and nutritious foods.
+F0623,LIGHTBRIDGE,LIGHTBRIDGE CORPORATION,9,2,2017,2022,Advanced Nuclear Fuel Technology
+F0624,LIGHTNING RENEWABLE ENERGY,LIGHTNING RENEWABLE ENERGY LLC,40,2,2017,2022,Renewable Energy Investments
+F0625,LIMONEIRA LEWIS COMMUNITY BUILDERS,"LIMONEIRA LEWIS COMMUNITY BUILDERS, LLC",15,1,2017,2020,Real Estate Development
+F0626,LINCOLN EDUCATIONAL SERVICES,LINCOLN EDUCATIONAL SERVICES CORPORATION,6,1,2021,2022,Educational Services company
+F0627,LINDSAY,LINDSAY CORP.,26,2,2018,2022,Transportation and Agricultural Equipment Manufacturers
+F0628,LINDSAY MANUFACTURING,LINDSAY MANUFACTURING CO,24,1,2017,2022,
+F0629,LINKEDIN,LINKEDIN,32,2,2017,2022,&#226;€‹Information Tech platform offering professional development and education opportunities
+F0630,LIQUIDITY SERVICES,"LIQUIDITY SERVICES, INC.",3,1,2018,2018,Reverse Supply Chain Company
+F0631,LIVE NATION ENTERTAINMENT,"LIVE NATION ENTERTAINMENT, INC.",99,8,2017,2022,Artist and concert promotion
+F0632,LKQ,LKQ CORPORATION,45,4,2017,2022,Provider of automobile aftermarket and recycled collision replacement parts.
+F0633,LOCKHEED MARTIN,LOCKHEED MARTIN CORPORATION,467,33,2017,2022,DEF
+F0634,LOEWS GOVERNMENT AFFAIRS SERVICES,"LOEWS GOVERNMENT AFFAIRS SERVICES, INC.",24,3,2017,2018,Government Relations
+F0635,LOUISIANA PACIFIC,LOUISIANA PACIFIC CORPORATION,24,1,2017,2022,
+F0636,LOVESAC,THE LOVESAC COMPANY,4,1,2019,2020,furniture retailer
+F0637,LOWE S COMPANIES,LOWE'S COMPANIES INC.,46,5,2017,2022,Retail home improvement company
+F0638,LSB INDUSTRIES,"LSB INDUSTRIES, INC.",4,1,2020,2020,Manufacturing
+F0639,LUCID MOTORS,LUCID MOTORS INC,3,1,2017,2017,electric vehicles manufacturer
+F0640,LUCID USA,"LUCID USA, INC.",27,3,2020,2022,Electric vehicle and electrical stationary storage manufacturer
+F0641,LYFT,"LYFT, INC.",133,12,2017,2022,A mobile phone application company that facilitates peer-to-peer ride sharing.
+F0642,M AND T BANK,M&T BANK CORPORATION,52,2,2017,2022,Banking
+F0643,MACHINE LEARNING INTEGRATION,MACHINE LEARNING INTEGRATION,3,1,2019,2019,Powerline and Energy Services provider
+F0644,MACY S,MACY'S INC.,3,1,2018,2018,Retail
+F0645,MAIN STREET CAPITAL,MAIN STREET CAPITAL CORPORATION,16,2,2017,2019,Invest in lower middle market companies in the US
+F0646,MANITOWOC,"THE MANITOWOC COMPANY, INC.",13,2,2019,2021,manufacturing
+F0647,MANNKIND,MANNKIND CORPORATION,10,1,2020,2022,Glucose management for types 1 and 2 diabetes
+F0648,MARATHON PETROLEUM,MARATHON PETROLEUM COMPANY LP,106,8,2017,2022,"American petroleum refining, marketing, and transportation company"
+F0649,MARATHON PHARMACEUTICALS,"MARATHON PHARMACEUTICALS, LLC",2,1,2017,2017,Pharmaceutical company
+F0650,MARCUS,THE MARCUS CORPORATION,6,1,2020,2021,Lodging and entertainment business
+F0651,MARINEMAX,"MARINEMAX, INC.",2,1,2020,2020,Recreational boat retailer
+F0652,MARKETAXESS,MARKETAXESS,27,2,2017,2022,Trading network for institutional investors
+F0653,MARQETA,"MARQETA, INC.",19,2,2017,2022,Program manager and issuer processor of electronic payment products.
+F0654,MARRIOTT INTERNATIONAL,"MARRIOTT INTERNATIONAL, INC.",70,4,2017,2022,Hospitality company
+F0655,MARSH AND MCLENNAN COMPANIES,"MARSH & MCLENNAN COMPANIES, INC.",51,3,2017,2022,Global professional services firm with business in insurance brokerage and risk management
+F0656,MARSH MCLENNAN,MARSH MCLENNAN,38,2,2017,2022,"global advice and solutions providers in risk, strategy and human capital"
+F0657,MARTIN OPERATING PARTNERSHIP,"MARTIN OPERATING PARTNERSHIP, LP",24,1,2017,2022,transport and delivery of various fuels and lubricants through its various subsidiaries
+F0658,MARVELL TECHNOLOGY,"MARVELL TECHNOLOGY, INC.",9,1,2021,2022,
+F0659,MASCO,MASCO CORPORATION,51,2,2017,2022,Manufacturer of consumer products for the home; contractor services
+F0660,MASIMO,MASIMO CORPORATION,37,5,2017,2022,Medical device manufacturer
+F0661,MATERION,MATERION CORPORATION,17,2,2017,2019,Advanced Materials Producer
+F0662,MATERION BRUSH,MATERION BRUSH INC.,25,1,2017,2022,supplier of engineered materials including beryllium-based products
+F0663,MATSON NAVIGATION,MATSON NAVIGATION,44,2,2017,2022,U.S. transportation services company
+F0664,MATTEL,MATTEL,3,1,2021,2021,Manufacture and sale of children's products
+F0665,MAXLINEAR,MAXLINEAR,3,1,2019,2019,Telecommunications hardware company
+F0666,MCCORMICK AND,"MCCORMICK & COMPANY, INC.",10,2,2017,2020,Global leader in flavor and spice sales.
+F0667,MCDONALD S,MCDONALD'S CORPORATION,120,7,2017,2022,Global foodservice retailer
+F0668,MCI LC,"MCI, LC",12,1,2020,2022,"&#226;€‹Call centers, computing and information platforms, and debt recovery services."
+F0669,MCKESSON,MCKESSON CORPORATION,61,6,2017,2022,American company distributing pharmaceuticals.
+F0670,MCKESSON CORPATION AND ITS AFFILIATE US ONCOLOGY,MCKESSON CORPORATION & ITS AFFILIATE U.S. ONCOLOGY,53,3,2017,2022,Health care services company
+F0671,MCKESSON SPECIALTY HEALTH,MCKESSON SPECIALTY HEALTH,19,1,2017,2022,health consultant
+F0672,MEDNAX,"MEDNAX SERVICES, INC.",12,3,2017,2022,Health solutions provider
+F0673,MELLON FINANCIAL SERVICES CORPORATE 1,THE BANK OF NEW YORK MELLON,55,3,2017,2022,Banking and asset management.
+F0674,MERCURY SYSTEMS,"MERCURY SYSTEMS, INC.",41,4,2017,2022,"Provider of commercially developed, open sensor and big data processing systems/software."
+F0675,MERIT MEDICAL SYSTEMS,"MERIT MEDICAL SYSTEMS, INC.",25,1,2017,2022,
+F0676,MESA AIRLINES,MESA AIRLINES,11,1,2020,2022,Airline.
+F0677,META PLATFORMS,"META PLATFORMS, INC.",207,12,2017,2022,Online social network
+F0678,METRO TRANSIT AUTHORITY OF HARRIS COUNTY,"CLINE STRATEGIC CONSULTING, LLC (OBO METRO TRANSIT AUTHORITY OF HARRIS COUNTY)",15,1,2019,2022,consulting firm
+F0679,METTLER TOLEDO INTERNATIONAL,METTLER-TOLEDO INTERNATIONAL INC.,3,1,2018,2018,"Industrial & retail scales, laboratory balances, and analytical equipment."
+F0680,MGM RESORTS,MGM RESORTS INTERNATIONAL,119,7,2017,2022,"Develops, builds and operates destination resorts."
+F0681,MGP INGREDIENTS,"MGP INGREDIENTS, INC.",8,1,2017,2019,Producer of agricultural-based ingredient products.
+F0682,MICRON,"MICRON TECHNOLOGY, INC.",119,11,2017,2022,Semiconductor Industry
+F0683,MICROPACT,MICROPACT,15,1,2017,2020,Software Development and Applications
+F0684,MICROSOFT,MICROSOFT CORPORATION,550,40,2017,2022,Technology company
+F0685,MIDWAY DENTAL SUPPLY,MIDWAY DENTAL SUPPLY LLC,3,1,2020,2020,Dental supplies
+F0686,MIMEDX,MIMEDX,10,1,2020,2022,Advanced wound care and therapeutic biologics company
+F0687,MINERAL TECHNOLOGIES,MINERAL TECHNOLOGIES INC,14,1,2019,2022,"Specialty mineral, mineral-based and synthetic mineral products"
+F0688,MKS INSTRUMENTS,MKS INSTRUMENTS,5,1,2017,2018,Manufacturers of capital equipment for thin film
+F0689,MODERNA,"MODERNA, INC.",30,3,2019,2022,Biotechnology company
+F0690,MODERNATX,"MODERNATX, INC.",9,1,2021,2022,biotechnology company
+F0691,MODINE MANUFACTURING,MODINE MANUFACTURING,5,1,2022,2022,manufacturing and distribution
+F0692,MODIVCARE SOLUTIONS,MODIVCARE SOLUTIONS (FORMERLY LOGISTICARE SOLUTIONS),52,4,2017,2022,Medicaid Transportation Solutions
+F0693,MOHAWK INDUSTRIES,"MOHAWK INDUSTRIES, INC.",4,1,2018,2021,Floor covering manufacturer and distributor
+F0694,MOLSON COORS BEVERAGE,MOLSON COORS BEVERAGE COMPANY USA LLC,150,8,2017,2022,Brewer of beer and malt beverages
+F0695,MOLSON COORS BREWING,MOLSON COORS BREWING COMPANY,3,1,2017,2017,Brewer of beer and malt beverages
+F0696,MONDELEZ GLOBAL,MONDELEZ GLOBAL LLC,50,3,2017,2022,Consumer packaged goods; nutrition and energy bars and products
+F0697,MONDELEZ INTERNATIONAL,MONDELEZ INTERNATIONAL,24,1,2017,2022,"Global manufacturer of biscuits, cookies, chocolate, gum and beverages."
+F0698,MONTROSE ENVIRONMENTAL,MONTROSE ENVIRONMENTAL INC.,7,1,2022,2022,toxicology
+F0699,MOODY S,MOODY'S CORPORATION,42,6,2017,2022,"Risk assessment, data, and analytical solutions."
+F0700,MOOG,"MOOG, INC.",35,3,2017,2022,"Designer, manufacturer, and integrator of precision motion control products and systems."
+F0701,MORGAN STANLEY AND,MORGAN STANLEY & CO LLC,70,4,2017,2022,global financial services firm
+F0702,MORGAN STANLEY DEAN WITTER AND,MORGAN STANLEY DEAN WITTER & COMPANY,26,1,2017,2022,
+F0703,MORNINGSTAR DBRS,"MORNINGSTAR DBRS, INC.",3,1,2022,2022,Global leader in credit ratings and research
+F0704,MOSAIC,THE MOSAIC COMPANY,97,8,2017,2022,Crop Nutrition and Phosphate Production
+F0705,MOTOROLA SOLUTIONS,"MOTOROLA SOLUTIONS, INC.",111,7,2017,2022,"Mission-critical communications products, services and solutions"
+F0706,MP MATERIALS,MP MATERIALS,28,3,2019,2022,Rare earth mining and processing
+F0707,MP MINE OPERATIONS,MP MINE OPERATIONS LLC DBA MP MATERIAL,6,1,2018,2019,Material supply chain company
+F0708,MSA SAFETY,MSA SAFETY INCORPORATED,2,1,2020,2020,Manufacturer of safety equipment.
+F0709,MSCI,MSCI,6,1,2022,2022,Financial services
+F0710,MSG SPORTS AND ENTERTAINMENT,"MSG SPORTS & ENTERTAINMENT, LLC",7,1,2017,2018,"Operates sports, entertainment, and media businesses in U.S."
+F0711,MUELLER WATER PRODUCTS,MUELLER WATER PRODUCTS,12,2,2019,2022,"Manufacture of water transmission, distribution, measurement products/services"
+F0712,MURPHY OIL,MURPHY OIL CORPORATION,48,2,2017,2022,Oil and gas exploration and production company with refinining and marketing operations.
+F0713,MURPHY USA,"MURPHY USA, INC.",4,1,2019,2019,Retail gas stations.
+F0714,MYRIAD GENETIC LABORATORIES,"MYRIAD GENETIC LABORATORIES, INC.",41,5,2017,2018,Clinical laboratory.
+F0715,MYRIAD GENETICS,"MYRIAD GENETICS, INC.",98,8,2018,2022,Molecular diagnostic company.
+F0716,NACCO INDUSTRIES,"NACCO INDUSTRIES, INC.",20,1,2018,2022,holding company
+F0717,NASDAQ,NASDAQ INC,73,3,2017,2022,Stock market
+F0718,NASDAQ OMX,"NASDAQ OMX GROUP (FORMERLY ""THE NASDAQ STOCK MARKET"")",24,1,2017,2022,
+F0719,NATERA,"NATERA, INC.",35,4,2017,2022,Lab work
+F0720,NATIONAL FUEL GAS,NATIONAL FUEL GAS COMPANY,25,1,2017,2022,
+F0721,NATIONAL OILWELL VARCO,"NATIONAL OILWELL VARCO, INC.",3,1,2018,2018,Provider of oilfield products and services
+F0722,NATURAL RESOURCE PARTNERS OPERATING,"NATURAL RESOURCE PARTNERS (NRP) - OPERATING, LLC",5,1,2020,2020,"Mining and Quarry Ownership, Operations and Leasing; Mine and Quarry Clean-up"
+F0723,NATURE S SUNSHINE PRODUCTS,"NATURE'S SUNSHINE PRODUCTS, INC.",4,1,2020,2020,manufactures and sells dietary supplements
+F0724,NEKTAR THERAPEUTICS,NEKTAR THERAPEUTICS,38,5,2017,2022,Healthcare
+F0725,NELNET,NELNET INC,49,3,2017,2022,Guarantor and servicer of student loans
+F0726,NEOGEN,NEOGEN CORPORATION,23,1,2017,2022,Food and animal safety
+F0727,NERDWALLET,"NERDWALLET, INC.",4,1,2017,2017,Online personal finance for consumers
+F0728,NETAPP,NETAPP INC.,19,2,2017,2022,Data storage and management solutions
+F0729,NETFLIX,"NETFLIX, INC.",69,8,2017,2022,Internet Entertainment service
+F0730,NEUROCRINE BIOSCIENCES,"NEUROCRINE BIOSCIENCES, INC.",69,5,2017,2022,Biotechnology company
+F0731,NEUROSTAR TMS THERAPY,NEUROSTAR TMS THERAPY,2,1,2020,2020,Healthcare and Social Assistance
+F0732,NEW BEGININGS BOWMAN,NEW BEGININGS BOWMAN CORPORATION,1,1,2017,2017,"Veterans Affairs, Second Chance Housing hou, Mentally Ill housing, student rights,"
+F0733,NEW FORTRESS ENERGY,NEW FORTRESS ENERGY INC.,5,1,2022,2022,Development of LNG supply and power generation facilities.
+F0734,NEW JERSEY RESOURCES,NEW JERSEY RESOURCES CORPORATION,23,1,2017,2022,Energy and natural gas provider
+F0735,NEWELL BRANDS,NEWELL BRANDS INC.,33,3,2017,2022,Manufacturer and seller of household products
+F0736,NEWELLRUBBERMAID,NEWELLRUBBERMAID,2,1,2017,2017,"Manufacturer of home &amp; family products, office products, tools, hardware &amp; comm products."
+F0737,NEWMONT,NEWMONT CORPORATION (F/K/A NEWMONT GOLDCORP CORPORATION),31,2,2017,2022,
+F0738,NEWMONT MINING,NEWMONT MINING CORPORATION,55,3,2017,2022,Mining
+F0739,NEWS,NEWS CORPORATION,131,10,2017,2022,Communications
+F0740,NEWTEK BUSINESS SERVICES,NEWTEK BUSINESS SERVICES,5,1,2017,2018,Business Services
+F0741,NEXTDECADE,NEXTDECADE CORPORATION,33,3,2018,2022,LNG development company focused on LNG export projects and associated pipelines in Texas
+F0742,NEXTERA ENERGY CAPITAL,"NEXTERA ENERGY, INC.",336,24,2017,2022,Electric Utility
+F0743,NGL ENERGY PARTNERS,NGL ENERGY PARTNERS,10,2,2018,2022,Energy Company
+F0744,NIKE,"NIKE, INC.",175,9,2017,2022,"Athletic apparel, equipment and footwear"
+F0745,NLIGHT,"NLIGHT, INC.",27,3,2017,2022,Manufacturer of high performance semiconductor and fiber lasers
+F0746,NMI,"NMI HOLDINGS, INC.",24,1,2017,2022,Mortgage insurance firm
+F0747,NORDSON,NORDSON CORPORATION,2,1,2019,2019,Manufacturing
+F0748,NORFOLK SOUTHERN,NORFOLK SOUTHERN CORPORATION,221,13,2017,2022,"&#226;€‹Transportation provider, operating railroad and intermodal transportation network."
+F0749,NORTHERN TECHNOLOGIES INTERNATIONAL,NORTHERN TECHNOLOGIES INTERNATIONAL CORPORATION,25,2,2019,2022,Corrosion prevention
+F0750,NORTHROP GRUMMAN,NORTHROP GRUMMAN CORPORATION,257,18,2017,2022,Defense contracting
+F0751,NORTHRUP GRUMMAN INNOVATION SYSTEMS,NORTHRUP GRUMMAN INNOVATION SYSTEMS,2,1,2018,2018,manufacturing of defense weapons and systems
+F0752,NORTHWEST PIPE,NORTHWEST PIPE COMPANY,31,1,2017,2022,Manufacturer of steel pipe used in water projects.
+F0753,NRG ENERGY,"NRG ENERGY, INC.",74,7,2017,2022,NRG Energy owns and operates a variety of energy related operations worldwide.
+F0754,NU SKIN,NU SKIN,5,1,2017,2018,Develops and sells personal care products and dietary supplements
+F0755,NUCOR,NUCOR CORPORATION,73,4,2017,2022,Producer of steel and steel related products
+F0756,NUTANIX,"NUTANIX, INC. AND ITS AFFILIATES",31,3,2017,2022,Information technology
+F0757,NV5 GEOSPATIAL,NV5 GEOSPATIAL,7,1,2021,2022,"acquisition, analysis, integration, and management of geospatial data"
+F0758,NVIDIA,NVIDIA CORPORATION,2,1,2022,2022,"Computer technology, semiconductor design, telecommunications, and artificial intelligence"
+F0759,NVR,"NVR, INC.",2,1,2019,2019,Homebuilder and mortgage originator
+F0760,NW NATURAL,NW NATURAL HOLDING COMPANY,8,1,2020,2022,Natural Gas Company
+F0761,OASIS,OASIS HOLDINGS LLC,3,1,2017,2017,Real estate development
+F0762,OATH AND VARIOUS SUBSIDIARIES,OATH INC AND VARIOUS SUBSIDIARIES,20,1,2017,2021,
+F0763,OCCIDENTAL PETROLEUM,OCCIDENTAL PETROLEUM CORPORATION,96,6,2017,2022,oil and gas exploration
+F0764,OCEANEERING INTERNATIONAL,OCEANEERING INTERNATIONAL INC,29,4,2017,2022,"Oil and Gas service provider. Defense Contractor, Contractor to NASA. Commercial Robotics"
+F0765,OCUGEN,OCUGEN INC,17,3,2021,2022,biopharmaceutical company
+F0766,ODYSSEY MARINE EXPLORATION,"ODYSSEY MARINE EXPLORATION, INC.",5,1,2020,2021,"Exploration company engaged in the discovery, development and extraction of seabed mineral"
+F0767,OFG BANCORP,OFG BANCORP,8,1,2017,2018,Diversified financial holding company.
+F0768,OGE ENERGY,OGE ENERGY CORP,24,1,2017,2022,
+F0769,OKTA,"OKTA, INC.",14,3,2021,2022,Enterprise and cybersecurity software company
+F0770,OLD DOMINION FREIGHT LINE,"OLD DOMINION FREIGHT LINE, INC.",27,1,2017,2022,Transportation and logistics Company
+F0771,OLIN,OLIN CORPORATION,32,4,2017,2022,Manufacturing
+F0772,OLIN WINCHESTER,OLIN WINCHESTER,4,1,2022,2022,Manufacturer
+F0773,OLYMPIANSRISING,OLYMPIANSRISING,4,1,2018,2019,Non-profit group of Olympians and friends supporting urgent reform to the USOC
+F0774,OMEGA FLEX,OMEGA FLEX,35,2,2017,2022,Manufacturing
+F0775,OMEROS,OMEROS CORPORATION,144,9,2017,2022,Biopharmaceutical company.
+F0776,OMEROS CORPORTATION,OMEROS CORPORTATION,1,1,2018,2018,Healthcare and social assistance
+F0777,ONE GAS,ONE GAS,4,1,2022,2022,Natural Gas Utility
+F0778,ONE MARKETING AND RESEARCH,ONE MARKETING AND RESEARCH,2,1,2018,2018,Consulting
+F0779,ONEOK,"ONEOK, INC.",35,3,2017,2022,Natural gas and NGL supply.
+F0780,ONTO INNOVATION,"ONTO INNOVATION, INC.",8,1,2021,2022,Semiconductor Equipment Manufacturer
+F0781,OPENDOOR LABS,"OPENDOOR LABS, INC.",24,1,2017,2022,online real estate service provider
+F0782,OPTIMUM COMMUNICATIONS,OPTIMUM COMMUNICATIONS,32,2,2017,2022,Broadband communications and video services provider.
+F0783,OPTINOSE,OPTINOSE,4,1,2020,2021,Pharmaceutical/medical device company
+F0784,ORASURE TECHNOLOGIES,ORASURE TECHNOLOGIES INC,25,1,2017,2022,
+F0785,ORBITAL ATK,ORBITAL ATK INC,12,2,2017,2018,"Designs and builds space, defense and aviation-related systems."
+F0786,ORGANON,"ORGANON, LLC",11,2,2021,2022,Pharmaceutical Company.
+F0787,ORGANON AND,ORGANON & CO.,24,3,2021,2022,Women's Health Organization
+F0788,ORION,"ORION GROUP HOLDINGS, INC.",3,1,2019,2019,Construction company
+F0789,ORMAT NEVADA,"ORMAT NEVADA, INC.",30,1,2017,2022,"Geothermal power, recovered energy generation, and remote power technology"
+F0790,ORTHO CLINICAL DIAGNOSTICS,"CHRISTIE LAW FIRM LLC ON BEHALF OF ORTHO CLINICAL DIAGNOSTICS, INC.",3,1,2020,2021,Law Firm
+F0791,ORTHOSENSOR,ORTHOSENSOR INC.,1,1,2017,2017,Medical Device Manufacturer.
+F0792,OSHKOSH,OSHKOSH CORPORATION,99,6,2017,2022,Security Services
+F0793,OTIS ELEVATOR,OTIS ELEVATOR COMPANY,11,1,2020,2022,Manufacturing
+F0794,OUSTER,"OUSTER, INC.",4,1,2022,2022,LIDAR technology company
+F0795,OUTFRONT MEDIA,OUTFRONT MEDIA LLC,12,1,2020,2022,Media & Communications
+F0796,OUTSET MEDICAL,OUTSET MEDICAL,33,5,2019,2022,Medical technology and software company
+F0797,OVID THERAPEUTICS,OVID THERAPEUTICS,10,1,2019,2022,Biopharmaceutical company that develops medicines to treat rare neurological disorders
+F0798,OWENS CORNING,OWENS CORNING,79,4,2017,2022,Building materials
+F0799,OWL ROCK CAPITAL PARTNERS,OWL ROCK CAPITAL PARTNERS,16,2,2017,2022,Alternative Asset Managers
+F0800,PACCAR,PACCAR INC,27,1,2017,2022,
+F0801,PACIFIC BIOSCIENCES OF CALIFORNIA,"PACIFIC BIOSCIENCES OF CALIFORNIA, INC",14,2,2021,2022,Genomic analysis systems
+F0802,PACIFIC DENTAL SERVICES AND HENRY SCHEIN,LIBERTY PARTNERS GROUP ON BEHALF OF PACIFIC DENTAL SERVICES AND HENRY SCHEIN,4,1,2018,2018,lobbying and consulting
+F0803,PACIFIC GAS AND ELECTRIC,PACIFIC GAS AND ELECTRIC COMPANY,100,7,2017,2022,Electric Utility Company
+F0804,PACKAGING OF AMERICA,PACKAGING CORPORATION OF AMERICA,4,1,2017,2018,paper and containerboard manufacturing company
+F0805,PALANTIR,PALANTIR TECHNOLOGIES INC.,155,12,2017,2022,Defense Appropriations
+F0806,PALO ALTO NETWORKS,"PALO ALTO NETWORKS, INC.",63,6,2017,2022,Global internet intelligence platform
+F0807,PARK HOTELS AND RESORTS,"PARK HOTELS & RESORTS, INC.",13,1,2020,2022,Hotels
+F0808,PARSONS,PARSONS CORPORATION,59,7,2017,2022,Engineering firm.
+F0809,PARSONS AND WHITTEMORE ENTERPRISES,PARSONS & WHITTEMORE ENTERPRISES CORP.,8,1,2021,2022,Investment company specializing in private equity and venture capital
+F0810,PARSONS GOVERNMENT SERVICES,PARSONS GOVERNMENT SERVICES INC.,11,1,2020,2022,"Services in engineering analysis, testing and support."
+F0811,PARTNERSOURCE,PARTNERSOURCE,4,1,2020,2020,"Finance, Banking, and Insurance"
+F0812,PAYCHEX,"PAYCHEX, INC.",38,2,2017,2022,"Payroll, HR, Benefits and Insurance"
+F0813,PAYONEER,"PAYONEER, INC.",4,1,2017,2017,Financial services business providing online money transfer & e-commerce payment services
+F0814,PBF,PBF HOLDING COMPANY LLC,78,5,2017,2022,Refining and energy company.
+F0815,PDV WIRELESS,PDV WIRELESS (NOW DBA ANTERIX),25,1,2017,2022,"Known previously as PDV Wireless, the company has rebranded as Anterix."
+F0816,PEABODY ENERGY,PEABODY ENERGY,71,8,2017,2021,Coal company
+F0817,PEABODY INVESTMENTS,PEABODY INVESTMENTS CORP,24,1,2017,2022,
+F0818,PEAK RESORTS,PEAK RESORTS,5,1,2017,2018,Immigrant Investor Program
+F0819,PEDIATRIX MEDICAL,"PEDIATRIX MEDICAL GROUP, INC.",74,3,2017,2022,"National medical provider of neonatal, pediatric, and anesthesiology physician services."
+F0820,PELOTON INTERACTIVE,"PELOTON INTERACTIVE, INC.",28,3,2021,2022,American exercise equipment and media company.
+F0821,PENN NATIONAL GAMING,PENN NATIONAL GAMING,3,1,2020,2020,Owns and operates gaming and racing facilities and slot machine entertainment.
+F0822,PERDOCEO EDUCATION,PERDOCEO EDUCATION CORPORATION,42,2,2017,2022,Provider of higher education
+F0823,PERFORMANCE FOOD,PERFORMANCE FOOD GROUP COMPANY,5,1,2020,2021,American foodservice distributor.
+F0824,PERFORMANT,PERFORMANT CORPORATION,11,1,2017,2019,Education and State and Federal Debt Collection
+F0825,PERMA FIX ENVIRONMENTAL SERVICES,PERMA-FIX ENVIRONMENTAL SERVICES,24,1,2017,2022,Perma-Fix is a professional waste management company and offers consulting services.
+F0826,PERMIAN RESOURCES,PERMIAN RESOURCES CORPORATION,5,1,2022,2022,Oil and natural gas exploration & production company in NM & TX
+F0827,PERSONALIS,PERSONALIS,7,1,2021,2022,Provider of advance genomic sequencing and analytics for cancer therapies.
+F0828,PHATHOM PHARMACEUTICALS,PHATHOM PHARMACEUTICALS,4,1,2021,2021,Biopharmaceutical company
+F0829,PHIBRO ANIMAL HEALTH,PHIBRO ANIMAL HEALTH CORPORATION,11,2,2018,2022,animal health and nutrition products
+F0830,PHILLIPS 66,PHILLIPS 66,60,5,2017,2022,Refining Oil and Gas Company.
+F0831,PHOTONICS,SA PHOTONICS,27,1,2018,2022,Research & low level production of photonics based technologies
+F0832,PHOTRONICS,"GOLD STANDARD PUBLISHING LLC ON BEHALF OF PHOTRONICS, INC",3,1,2022,2022,photomask products and services for integrated circuits and flat panel displays.
+F0833,PHREESIA,"PHREESIA, INC.",8,2,2021,2022,healthcare software company
+F0834,PHYSICAL OPTICS,PHYSICAL OPTICS CORPORATION,19,2,2017,2021,"High Technology Research & Development, and Production"
+F0835,PIEDMONT LITHIUM,PIEDMONT LITHIUM LIMITED,9,1,2021,2022,Lithium chemicals company focused on supply of battery-grade lithium hydroxide and other c
+F0836,PINNACLE WEST CAPITAL,PINNACLE WEST CAPITAL CORPORATION,78,4,2017,2022,utility holding company that owns Arizona Public Service and Bright Canyon Energy.
+F0837,PINTEREST,"PINTEREST, INC.",27,2,2018,2022,Social media website
+F0838,PITNEY BOWES,PITNEY BOWES INC.,60,3,2017,2022,Global shipping and mailing company
+F0839,PLAINS ALL AMERICAN GP,PLAINS ALL AMERICAN GP LLC,7,1,2021,2022,
+F0840,PLAINS ALL AMERICAN PIPELINE L P,"PLAINS ALL AMERICAN PIPELINE, L.P.",29,1,2017,2022,midstream energy company
+F0841,PLANCK AEROSYSTEMS,"PLANCK AEROSYSTEMS, INC.",3,1,2018,2018,Technology
+F0842,PLANET FITNESS,"PLANET FITNESS HOLDINGS, INC.",23,3,2020,2022,Franchisor and operator of fitness centers.
+F0843,PLANET LABS,PLANET LABS PBC (FORMERLY PLANET LABS FEDERAL INC.),45,7,2017,2022,"Subsidiary of Planet Labs, which builds and operates imaging satellites"
+F0844,PLANTRONICS,"PLANTRONICS, INC. (""POLY"")",2,1,2020,2020,"Designer, manufacturer, marketer of integrated communications and collaboration solutions"
+F0845,PLAYBOY ENTERPRISES INTERNATIONAL,"PLAYBOY ENTERPRISES INTERNATIONAL, INC.",3,1,2019,2020,Media and lifestyle company
+F0846,PLUG POWER,PLUG POWER,81,6,2017,2022,hydrogen fuel cell manufacturing
+F0847,POLARIS,POLARIS INDUSTRIES,146,11,2017,2022,Manufacturing
+F0848,PORTLAND GENERAL ELECTRIC,PORTLAND GENERAL ELECTRIC,52,3,2017,2022,electric utility
+F0849,POST,"POST HOLDINGS, INC.",3,1,2021,2021,American consumer packaged goods holding company.
+F0850,PPG INDUSTRIES,"PPG INDUSTRIES, INC",115,6,2017,2022,"Industrial, transportation, consumer products, and construction markets"
+F0851,PRA,"PRA GROUP, INC.",25,3,2018,2022,Third Party Debt Collectors
+F0852,PREMIER,"PREMIER, INC.",65,4,2017,2022,Group Purchasing Organization
+F0853,PRICESMART,"PRICESMART, INC",24,1,2017,2022,Operator of membership warehouse clubs in Central America and the Caribbean
+F0854,PRIMORIS SERVICES,PRIMORIS SERVICES CORPORATION,14,1,2020,2022,Specialty construction for infrastructure related projects
+F0855,PRIVIA MEDICAL NORTH TEXAS,PRIVIA MEDICAL GROUP - NORTH TEXAS,12,1,2020,2022,North Texas physicians medical group.
+F0856,PRN SOFTWARE,PRN SOFTWARE,5,1,2021,2022,e-Prescribing Integration Service
+F0857,PROCEPT BIOROBOTICS,PROCEPT BIOROBOTICS,20,2,2018,2022,Surgical robotics medical device company that develops transformative solutions in urology
+F0858,PROCTER AND GAMBLE,THE PROCTER AND GAMBLE COMPANY,150,9,2017,2022,Consumer products manufacturer.
+F0859,PROJECT FIREFLY,PROJECT FIREFLY,3,1,2017,2017,Investment Group
+F0860,PROJECT RIGHT SIDE,PROJECT RIGHT SIDE,12,2,2017,2019,Provides research and analysis to improve the political climate for LGBTQ issues.
+F0861,PROLOGIS,PROLOGIS,4,1,2021,2021,Real estate logistics
+F0862,PROLOGIS L P,"PROLOGIS, L.P.",16,2,2021,2022,"Real Estate, Warehousing and Logistics"
+F0863,PROSPECT CAPITAL,PROSPECT CAPITAL CORPORATION,3,1,2017,2017,Security law changes impacting business development companies
+F0864,PROTAGONIST,"PROTAGONIST, INC.",4,1,2018,2019,Brand strategy and marketing company
+F0865,PSEG,PSEG SERVICES CORPORATION,45,3,2017,2022,Power Generation and Transmission - Private Utility
+F0866,PTC,PTC INC.,25,1,2017,2022,PTC Inc. is a global software company that delivers technology solutions
+F0867,PTC THERAPEUTICS,PTC THERAPEUTICS,73,9,2017,2022,Biopharmaceutical
+F0868,PUBLIC SERVICE ENTERPRISE,PUBLIC SERVICE ENTERPRISE GROUP,57,3,2017,2022,Diversified energy generator.
+F0869,PUBLIC SERVICE OF NEW MEXICO,PUBLIC SERVICE COMPANY OF NEW MEXICO,24,1,2017,2022,Energy holding company
+F0870,PURE STORAGE,"PURE STORAGE, INC.",18,2,2018,2021,"Flash storage, cloud, hybrid cloud, data protection and recovery solutions"
+F0871,PURPLE INNOVATION,"PURPLE INNOVATION, LLC",6,1,2020,2021,Mattresses and other sleep technology
+F0872,PVH,PVH CORP.,13,1,2017,2021,Apparel
+F0873,QEP RESOURCES,QEP RESOURCES,19,1,2017,2021,Oil and gas exploration and production company
+F0874,QORVO,QORVO,24,2,2018,2022,Semiconductor company
+F0875,QUAD GRAPHICS,QUAD GRAPHICS,25,1,2017,2022,Printing
+F0876,QUALCOMM,QUALCOMM INCORPORATED,172,11,2017,2022,"Wireless technology and services, semiconducters"
+F0877,QUANEX BUILDING PRODUCTS,QUANEX BUILDING PRODUCTS CORPORATION,9,1,2017,2019,
+F0878,QUANTA SERVICES,"QUANTA SERVICES, INC.",44,4,2017,2022,"Specialty contractor for electric power, pipeline, industrial and communications industrie"
+F0879,QUANTUM COMPUTING,"QUANTUM COMPUTING, INC.",17,1,2019,2022,Quantum computing and application services firm
+F0880,QUANTUM SPATIAL,QUANTUM SPATIAL,25,1,2017,2021,"the acquisition, analysis, integration, and management of geospatial data"
+F0881,QUEST DIAGNOSTICS,QUEST DIAGNOSTICS INCORPORATED,65,6,2017,2022,Developing and administering laboratory-based tests.
+F0882,QVC,"QVC GROUP, INC.",30,2,2017,2022,Consumer product sales via television shopping programs and the internet.
+F0883,RADIUS RECYCLING,"RADIUS RECYCLING (FORMERLY KNOWN AS SCHNITZER STEEL INDUSTRIES, INC.)",5,1,2022,2022,"Collects, processes, and recycles metals."
+F0884,RADNET,"RADNET, INC.",16,2,2019,2022,Radiology provider.
+F0885,RAINBOW MEDIA,"RAINBOW MEDIA HOLDINGS, LLC (AMC NETWORKS INC.)",25,1,2017,2022,Owns and operated several brands in cable television.
+F0886,RAMBUS,RAMBUS,6,1,2021,2022,"Technology company that designs, develops and licenses chip interface technologies."
+F0887,RANGE RESOURCES,RANGE RESOURCES CORPORATION,25,2,2017,2022,Natural gas drilling company
+F0888,RAPID MICRO BIOSYSTEMS,"RAPID MICRO BIOSYSTEMS, INC.",9,1,2019,2021,"Identifying microbial contaminants in manufacture of drugs, medical devices, etc."
+F0889,RAPID7,"RAPID7, INC.",26,1,2017,2022,Cybersecurity risk assessment and management firm
+F0890,RAYONIER,"RAYONIER, INC.",24,1,2017,2022,Forest products
+F0891,READING INTERNATIONAL,"READING INTERNATIONAL, INC.",6,2,2022,2022,Movie Theater Operator
+F0892,REALREAL,"THE REALREAL, INC.",11,1,2020,2022,Online consignment retailer
+F0893,RED ROCK RESORTS,"RED ROCK RESORTS, INC.",20,1,2018,2022,Hospitality company
+F0894,REGAL BELOIT AMERICA,"REGAL BELOIT AMERICA, INC.",15,1,2019,2022,Electric motor; motion control; and power generation and transmission product manufacturer
+F0895,REGENERON PHARMACEUTICALS,"REGENERON PHARMACEUTICALS, INC.",86,5,2017,2022,Pharmaceutical development and research company
+F0896,REGENXBIO,REGENXBIO,26,2,2018,2022,Develop innovative therapies to treat patients with rare or otherwise debilitating disease
+F0897,REGIONS BANK,REGIONS BANK,6,1,2021,2022,Financial institution (Bank)
+F0898,REGIONS FINANCIAL,REGIONS FINANCIAL CORP.,144,9,2017,2022,Regional community banking.
+F0899,REH,REH COMPANY (FORMERLY THE SINCLAIR COMPANIES),26,1,2017,2022,
+F0900,REKOR SYSTEMS,"REKOR SYSTEMS, INC.",10,2,2021,2022,Intelligence platform
+F0901,RELIANCE AEROSPACE PRODUCTS AND,RELIANCE AEROSPACE PRODUCTS & HOLDINGS,12,1,2020,2022,manufacturing
+F0902,RELMADA THERAPEUTICS,"RELMADA THERAPEUTICS, INC.",1,1,2021,2021,Late-stage biotech company focused on central nervous system (CNS) diseases
+F0903,REMITLY,"REMITLY, INC.",24,1,2017,2022,online remittance provider
+F0904,REPRO MED SYSTEMS,"DAN BURTON INT. LLC ON BEHALF OF REPRO-MED SYSTEMS,INC.,DBA RMS MEDICAL PRODUCTS",6,1,2017,2017,Medical device manufacturer.
+F0905,REPUBLIC SERVICES,"REPUBLIC SERVICES, INC.",60,4,2017,2022,radioactive and hazardous waste service company
+F0906,RESIDEO TECHNOLOGIES,RESIDEO TECHNOLOGIES INC.,5,1,2019,2019,Provider of control and security technologies
+F0907,RESMED,RESMED CORP.,34,3,2017,2022,Global manufacturer of medical technologies.
+F0908,RETROPHIN,"RETROPHIN, INC.",8,1,2019,2020,Biopharmaceutical Company
+F0909,REV,REV GROUP,10,2,2020,2022,manufacturing
+F0910,REV REV AMBULANCE,"REV GROUP, INC. (REV AMBULANCE GROUP""",3,1,2020,2020,Manufacturing of specialty ambulances.
+F0911,REVVITY,"REVVITY, INC.",10,1,2021,2022,
+F0912,RIGEL PHARMACEUTICALS,RIGEL PHARMACEUTICALS INC.,5,1,2020,2021,Biotechnology company focused on novel small molecule drugs for rare diseases
+F0913,RIOT PLATFORMS,"RIOT PLATFORMS, INC. (F/K/A RIOT BLOCKCHAIN, INC.)",5,1,2022,2022,Bitcoin mining company
+F0914,RIVIAN,RIVIAN,3,1,2021,2021,Rivian is a manufacturer of electric vehicles.
+F0915,RIVIAN AUTOMOTIVE,RIVIAN AUTOMOTIVE LLC,18,2,2018,2022,Electric automotive development and manufacturing
+F0916,ROBINHOOD,ROBINHOOD,32,4,2020,2022,Broker Dealer
+F0917,ROBINHOOD MARKETS,"ROBINHOOD MARKETS, INC.",32,3,2020,2022,Broker-Dealer
+F0918,ROBLOX,ROBLOX CORPORATION,6,1,2021,2022,An online platform for interactive experiences.
+F0919,ROCKET PHARMACEUTICALS,ROCKET PHARMACEUTICALS INC.,12,2,2019,2022,pharmaceuticals
+F0920,ROCKWELL AUTOMATION,ROCKWELL AUTOMATION,4,2,2017,2022,Industrial automation and digital transformation
+F0921,ROKU,"ROKU, INC.",28,5,2017,2022,TV streaming platform company
+F0922,ROYAL GOLD,"ROYAL GOLD, INC.",5,1,2021,2022,Financial services
+F0923,RPM INTERNATIONAL,RPM INTERNATIONAL INC,28,2,2017,2022,"Consumer, Industrial, and Specialty Coatings and Products"
+F0924,RUSH STREET INTERACTIVE L P,"RUSH STREET INTERACTIVE, L.P.",8,1,2021,2022,Gaming company
+F0925,RYDER SYSTEM,"RYDER SYSTEM, INC",9,1,2017,2019,
+F0926,RYMAN HOSPITALITY PROPERTIES,RYMAN HOSPITALITY PROPERTIES,3,1,2017,2017,real estate investment trust
+F0927,SABRE,SABRE CORPORATION,9,2,2018,2020,Travel technology company
+F0928,SABRE GLBL,SABRE GLBL INC,26,3,2017,2020,Technology
+F0929,SAMSARA,SAMSARA INC.,7,1,2021,2022,"Roadway safety, fleet management, efficiency, and sustainability technology."
+F0930,SANGAMO THERAPEUTICS,"SANGAMO THERAPEUTICS, INC",2,1,2020,2021,GLOBAL GENOMIC MEDICINE COMPANY
+F0931,SANMINA,SANMINA CORPORATION,14,2,2021,2022,Electronics components manufacturing
+F0932,SAREPTA THERAPEUTICS,SAREPTA THERAPEUTICS,75,4,2017,2022,A biopharmaceutical company focused on innovative RNA-based therapeutics
+F0933,SCANA,SCANA CORP,8,1,2017,2018,
+F0934,SCHNEIDER NATIONAL,SCHNEIDER NATIONAL INC.,25,2,2017,2022,"&#226;€‹A premier provider of truckload, logistics and intermodal services."
+F0935,SCHOLASTIC,SCHOLASTIC INC,43,3,2017,2022,"publisher of children's books, children's media, literacy, professional dev for teachers"
+F0936,SCIENCE APPLICATION INTERNATIONAL,SCIENCE APPLICATIONS INTERNATIONAL CORPORATION,107,6,2017,2022,"Provider of scientific, engineering, systems integration &amp; technical services &amp; solutions."
+F0937,SCOTTS MIRACLE GRO,SCOTTS MIRACLE-GRO COMPANY,49,5,2017,2022,&#226;€‹Manufacturer and supplier of consumer products for lawn care
+F0938,SECURE COMMUNICATION SYSTEMS,SECURE COMMUNICATION SYSTEMS DBA BENCHMARK SECURE TECHNOLOGY,6,1,2021,2022,Manufacturing
+F0939,SECURE IDENTITY,SECURE IDENTITY LLC (D-B-A CLEAR),56,5,2019,2022,Biometrics Identifications Company
+F0940,SECURE SYSTEM,SECURE SYSTEM,2,1,2017,2017,Container tracking technology for cargo shipments
+F0941,SEDIVER USA,FTI CONSULTING ON BEHALF OF SEDIVER USA,3,1,2019,2020,Consulting and global business advisory firm
+F0942,SELF CHECK,SELF CHECK CORP.,17,2,2021,2022,Software
+F0943,SEMPRA,SEMPRA,24,1,2017,2022,
+F0944,SEMPRA ENERGY,SEMPRA ENERGY,110,10,2017,2022,Natural gas utilities holding company
+F0945,SENSITY SYSTEMS,"SENSITY SYSTEMS, INC.",2,1,2017,2017,Sensity Systems specializes on conversions to LED lighting.
+F0946,SENSUS HEALTHCARE,SENSUS HEALTHCARE,8,1,2019,2020,Radiation therapy technology manufacturer
+F0947,SENTINELONE,"SENTINELONE, INC.",9,1,2021,2022,Cybersecurity provider
+F0948,SERVICE NOW,"SERVICENOW, INC.",81,9,2017,2022,Cloud computing and enterprise service management.
+F0949,SES AI,SES AI CORPORATION,2,1,2022,2022,EV Battery Developer
+F0950,SHARPS TECHNOLOGY,"SHARPS TECHNOLOGY, INC.",6,1,2021,2022,Manufacturer of smart safety syringes
+F0951,SHERWIN WILLIAMS,THE SHERWIN-WILLIAMS COMPANY,24,2,2020,2022,"manufacture, development, distribution, & sale of paints, coatings & related products"
+F0952,SHUTTERSTOCK,SHUTTERSTOCK,3,1,2021,2021,Electronics and Technology
+F0953,SHYFT,THE SHYFT GROUP,4,1,2022,2022,Engineering and manufacturing
+F0954,SI BONE,SI-BONE,10,2,2017,2018,Diagnostic and minimally invasive surgery for certain causes of SI joint disorders
+F0955,SIGA TECHNOLOGIES,SIGA TECHNOLOGIES,50,3,2017,2022,Pharmaceutical
+F0956,SIGHT SCIENCES,SIGHT SCIENCES,11,3,2020,2022,Ophthalmology surgical services
+F0957,SILICON LABS,SILICON LABS,11,1,2019,2021,"semiconductors, software and solutions"
+F0958,SIMPLY GOOD FOODS,THE SIMPLY GOOD FOODS COMPANY,22,1,2017,2022,weight control nutrition
+F0959,SKYWATER TECHNOLOGY FOUNDRY,SKYWATER TECHNOLOGY FOUNDRY,42,3,2018,2022,A technology foundry providing semiconductor manufacturing solutions.
+F0960,SKYWORKS SOLUTIONS,"SKYWORKS SOLUTIONS, INC.",7,1,2021,2022,Semiconductor manufacturing company
+F0961,SLEEP,"SLEEP, INC.",18,1,2017,2022,Sleep health advocacy
+F0962,SMITH AND WESSON,SMITH & WESSON HOLDING CORPORATION,25,3,2017,2022,Firearms manufacturer
+F0963,SNAP,SNAP INC.,35,4,2017,2022,Camera Company
+F0964,SOCIAL FINANCE,"FORA ON BEHALF OF SOCIAL FINANCE, INC. (SOFI)",8,2,2017,2022,Consulting Firm / Finance Company
+F0965,SOLAREDGE TECHNOLOGIES,"SOLAREDGE TECHNOLOGIES, INC.",1,1,2022,2022,Solaredge develops and manufactures DC optimized inverter systems for solar panel projects
+F0966,SOLID POWER,SOLID POWER,21,1,2017,2022,Developer of solid-state rechargeable batteries
+F0967,SOLVENTUM,SOLVENTUM CORPORATION,25,1,2017,2022,
+F0968,SONOS,SONOS INC.,8,2,2019,2020,Consumer electronics.
+F0969,SOUNDTHINKING,SOUNDTHINKING INC. ( FORMERLY KNOWN AS SHOTSPOTTER INC. ),45,2,2017,2022,"The company is the world leader in gunshot location, alert, and analysis."
+F0970,SOUTHERN,SOUTHERN COMPANY,362,22,2017,2022,producer of electricity
+F0971,SOUTHWEST AIRLINES,SOUTHWEST AIRLINES,118,5,2017,2022,Aviation Industry
+F0972,SPARTAN MOTORS,SPARTAN MOTORS,8,1,2017,2018,Manufacturing
+F0973,SPERO THERAPEUTICS,"SPERO THERAPEUTICS, INC.",4,1,2021,2022,Biopharmaceutical developer/manufacturer.
+F0974,SPRINKLR,SPRINKLR,5,1,2022,2022,Communications
+F0975,ST JOE,THE ST. JOE COMPANY,21,1,2018,2022,Residential and Commercial Real Estate Development Company
+F0976,ST JUDE MEDICAL,"ST. JUDE MEDICAL, INC.",1,1,2017,2017,medical device manufacturer
+F0977,STANLEY BLACK AND DECKER,STANLEY BLACK & DECKER INC,69,4,2017,2022,Manufacturing
+F0978,STARBUCKS,STARBUCKS CORPORATION,124,8,2017,2022,Coffee shops and retailing
+F0979,STARBUCKS COFFEE,STARBUCKS COFFEE CORP,25,1,2017,2022,
+F0980,STARWOOD HOTELS AND RESORTS WORLDWIDE,STARWOOD HOTELS AND RESORTS WORLDWIDE INC,1,1,2017,2017,
+F0981,STEELCASE,"STEELCASE, INC.",24,1,2017,2022,Furniture manufacturer.
+F0982,STEM,"STEM, INC.",33,2,2017,2022,Energy storage aggregator
+F0983,STINGER GHAFFARIAN TECHNOLOGIES,"STINGER GHAFFARIAN TECHNOLOGIES, INC.",9,1,2017,2018,Technology Company
+F0984,STOKE THERAPEUTICS,STOKE THERAPEUTICS,5,1,2022,2022,Biotechnology company.
+F0985,STRATEGIC EDUCATION,STRATEGIC EDUCATION INC (FKA CAPELLA EDUCATION COMPANY),35,2,2017,2022,University
+F0986,STRIDE,STRIDE INC,44,4,2018,2022,Education
+F0987,STRYKER,STRYKER CORPORATION,38,3,2017,2022,Medical technologies corporation
+F0988,SUMMIT PUBLIC AFFAIRS,"SUMMIT PUBLIC AFFAIRS (FOR VANDA PHARMACEUTICALS, INC.)",2,1,2020,2020,"Consulting firm, on behalf of its client, a biopharmaceutical company."
+F0989,SUMMIT THERAPEUTICS,SUMMIT THERAPEUTICS PLC,2,1,2020,2020,Biopharmaceutical company; develops medicines to treat infectious diseases
+F0990,SUNCOKE ENERGY,"SUNCOKE ENERGY, INC.",5,2,2020,2021,raw material processing and handling.
+F0991,SUNNOVA ENERGY,SUNNOVA ENERGY CORPORATION,25,2,2017,2022,Energy and energy services provider
+F0992,SUNRUN,"SUNRUN, INC.",94,7,2017,2022,&#226;€‹Rooftop solar & energy storage
+F0993,SUPERNUS PHARMACEUTICALS,SUPERNUS PHARMACEUTICALS FKA SAGE THERAPEUTICS,61,4,2018,2022,A clinical-stage biopharmaceutical company.
+F0994,SYLVAMO NORTH AMERICA,SYLVAMO NORTH AMERICA LLC,6,1,2021,2022,
+F0995,SYNCHRONY FINANCIAL,SYNCHRONY FINANCIAL,77,3,2017,2022,Consumer financial services company
+F0996,SYNDAX PHARMACEUTICALS,SYNDAX PHARMACEUTICALS,3,1,2020,2020,Pharmaceutical company
+F0997,SYNOPSYS,"SYNOPSYS, INC.",9,2,2021,2022,Engineering simulation software company
+F0998,SYSCO,SYSCO CORPORATION,48,2,2017,2022,Government Relations
+F0999,TALOS ENERGY,TALOS ENERGY,17,1,2019,2022,oil and gas
+F1000,TAPESTRY,"TAPESTRY, INC.",29,2,2018,2022,Retail
+F1001,TARGET,TARGET CORPORATION,64,5,2017,2022,Retail store company.
+F1002,TARGET HOSPITALITY,TARGET HOSPITALITY CORPORATION,17,3,2019,2022,"A leading housing, hospitality, transportation and logistics corporation."
+F1003,TARGET LOGISTICS MANAGEMENT,TARGET LOGISTICS MANAGEMENT LLC D/B/A TARGET LODGING,11,1,2017,2019,"&#226;€‹Housing, catering, transportation, security, and logistics"
+F1004,TAYSHA GENE THERAPIES,TAYSHA GENE THERAPIES,10,1,2020,2022,"discovering, developing and commercializing gene therapies for the CNS"
+F1005,TEJON RANCH,TEJON RANCH COMPANY,5,2,2017,2017,Diversified real estate development and agribusiness company
+F1006,TELADOC HEALTH,TELADOC HEALTH INC,42,2,2017,2022,Provider of telehealth services
+F1007,TELEDYNE TECHNOLGIES,TELEDYNE TECHNOLOGIES,28,3,2017,2022,"Defense Research, Development, and Manufacturing"
+F1008,TEMPTIME,TEMPTIME CORPORATION,5,1,2021,2021,Technologies to monitor safety and distribution of vaccines
+F1009,TENET BUSINESS SERVICES,TENET BUSINESS SERVICES CORPORATION,13,1,2020,2022,Healthcare
+F1010,TENET HEALTHCARE,TENET HEALTHCARE CORPORATION,61,3,2017,2022,"Through its subsidiaries, owns and operates hospitals and health care services."
+F1011,TERADATA,TERADATA,4,1,2019,2019,Software company that provides pervasive data intelligence
+F1012,TERADATA GOVERNMENT SYSTEMS,TERADATA GOVERNMENT SYSTEMS LLC,7,1,2021,2022,Software company
+F1013,TERADYNE,"TERADYNE, INC.",4,1,2018,2018,Leading developer and supplier of automated testing equipment
+F1014,TESLA,"TESLA, INC.",127,12,2017,2022,Auto manufacturer and energy company
+F1015,TESLA MOTORS,"TESLA MOTORS, INC.",5,2,2017,2017,Auto Manufacturer
+F1016,TETRA TECH,"TETRA TECH, INC.",14,2,2018,2021,Engineering services firm
+F1017,TETRA TECHNOLOGIES,"TETRA TECHNOLOGIES, INC.",4,1,2022,2022,Industrial Chemicals and Minerals supporting Low-Carbon Energy Systems
+F1018,TEXAS INSTRUMENTS,TEXAS INSTRUMENTS INCORPORATED,89,4,2017,2022,Microchips and electronic data instruments manufacturer.
+F1019,TEXTRON,TEXTRON INC.,122,10,2017,2022,"Global aerospace, defense, security and advanced technologies."
+F1020,THERAPEUTICSMD,"THERAPEUTICSMD, INC.",18,3,2017,2022,TherapeuticsMD is a women's health company focused on the development and commercializati
+F1021,TILRAY BRANDS,TILRAY BRANDS INC.,3,1,2022,2022,Cannabis consumer packaged goods company
+F1022,TIMKEN,TIMKEN COMPANY,28,2,2017,2022,
+F1023,TIMKENSTEEL,TIMKENSTEEL CORPORATION,6,1,2017,2018,
+F1024,TITAN PHARMACEUTICALS,TITAN PHARMACEUTICALS INC,28,3,2018,2020,Pharmaceutical company
+F1025,TOPBUILD,TOPBUILD CORP.,24,1,2017,2022,Installer and Distributor of insulation and other building products
+F1026,TOTAL SYSTEM SERVICES,TOTAL SYSTEM SERVICES LLC FORMERLY REPORTED AS TOTAL SYSTEM SERVICES INC,15,1,2017,2020,
+F1027,TPB SERVICES,TPB SERVICES LLC,4,1,2022,2022,Consumer products company
+F1028,TPI COMPOSITES,"TPI COMPOSITES, INC.",25,1,2017,2022,Manufacturer of composite wind blades.
+F1029,TRACTOR SUPPLY,TRACTOR SUPPLY COMPANY,4,1,2022,2022,Retail
+F1030,TRANS UNION,TRANSUNION,127,14,2017,2022,Consumer credit reporting
+F1031,TRANSDIGM,TRANSDIGM GROUP INCORPORATED,21,2,2019,2022,Aerospace Manufacturing
+F1032,TRANSMEDICS,"TRANSMEDICS, INC.",7,1,2021,2022,Medical device company
+F1033,TRAVERE THERAPEUTICS,TRAVERE THERAPEUTICS,80,6,2017,2022,Biopharmaceuticals
+F1034,TREEHOUSE FOODS,"TREEHOUSE FOODS, INC.",11,1,2017,2019,Food industry
+F1035,TRIMBLE,TRIMBLE INC,47,2,2017,2022,Provider of advanced positioning equipment
+F1036,TRIMBLE NAVIGATION,TRIMBLE NAVIGATION LTD,52,2,2017,2022,Provider of advanced positioning equipment
+F1037,TRINET,TRINET GROUP INC.,79,6,2017,2022,Professional Employment Organization
+F1038,TRINET HR,TRINET HR CORPORATION,4,1,2017,2017,Clarification of ERISA law for PEO's
+F1039,TRINITY INDUSTRIES,TRINITY INDUSTRIES INC,50,2,2017,2022,Steel manufacturer
+F1040,TRIPADVISOR,TRIPADVISOR INC.,2,1,2017,2017,Travel website providing reviews of travel content
+F1041,TRIUMPH,"TRIUMPH GROUP, INC",21,1,2017,2021,
+F1042,TRUEBLUE,"TRUEBLUE, INC.",49,2,2017,2022,
+F1043,TTM TECHNOLOGIES,"TTM TECHNOLOGIES, INC.",23,2,2020,2022,Manufacturing services for printed circuit boards.
+F1044,TURNING POINT BRANDS,TURNING POINT BRANDS,31,2,2017,2022,Tobacco products manufacturer
+F1045,TUTOR PERINI,TUTOR PERINI CORPORATION,4,1,2021,2021,Construction and Civil Contractor
+F1046,TVIDIA,TVIDIA,4,1,2017,2017,A Mobile device security company
+F1047,TWILIO,"TWILIO, INC.",64,7,2017,2022,Cloud communications technology company.
+F1048,TWIN RIVER MANAGEMENT,TWIN RIVER MANAGEMENT GROUP INC,8,1,2019,2020,Gaming
+F1049,TWIST BIOSCIENCE,TWIST BIOSCIENCE CORPORATION,20,2,2019,2022,Manufactures synthetic DNA for clients in the biotechnology industry.
+F1050,TYSON SHARED SERVICES,"TYSON SHARED SERVICES, INC.",12,1,2020,2022,"Producer, distributor, and marketer of animal protein products."
+F1051,UBER TECHNOLOGIES,"UBER TECHNOLOGIES, INC.",202,15,2017,2022,Technology company connecting passengers and drivers using innovative mobile application.
+F1052,UHS OF DELAWARE,UHS OF DELAWARE INC,5,1,2017,2018,Management of mental health facilities
+F1053,ULTRAGENYX PHARMACEUTICAL,ULTRAGENYX PHARMACEUTICAL,30,3,2019,2022,Clinical-state biopharmaceutical company
+F1054,ULTRALIFE,ULTRALIFE CORPORATION,15,1,2017,2020,Defense communications
+F1055,UMH PROPERTIES,"UMH PROPERTIES, INC.",5,2,2017,2022,"UMH Properties, Inc. owns and operates manufactured housing communities nationwide."
+F1056,UNDER ARMOUR,UNDER ARMOUR,37,4,2017,2021,Apparel Manufacturing
+F1057,UNION PACIFIC,UNION PACIFIC,113,6,2017,2022,Railroad Company
+F1058,UNISYS,UNISYS CORPORATION,81,5,2017,2022,Computer systems integration and government services
+F1059,UNITED NATURAL FOODS,UNITED NATURAL FOODS INC.,8,1,2020,2021,food distribution
+F1060,UNITED PARCEL SERVICE,UNITED PARCEL SERVICE,134,9,2017,2022,Global package delivery company
+F1061,UNITED RENTALS,"UNITED RENTALS, INC.",16,1,2017,2021,Equipment Rental Company
+F1062,UNITED STATES STEEL,UNITED STATES STEEL CORPORATION,71,6,2017,2022,Steel manufacturing.
+F1063,UNITI,UNITI GROUP LLC,19,2,2017,2022,Telecommunications
+F1064,UNITIL,UNITIL CORPORATION,17,1,2017,2021,Utility Company.
+F1065,UNITY SOFTWARE,"UNITY SOFTWARE, INC.",5,1,2022,2022,Software and online services
+F1066,UNITY TECHNOLOGIES SF,UNITY TECHNOLOGIES SF,4,1,2022,2022,Software development company
+F1067,UNIVERSAL,UNIVERSAL CORPORATION,30,2,2017,2022,"Provides agronomy support, research and financing to tobacco farmers"
+F1068,UNIVERSAL ELECTRONICS,UNIVERSAL ELECTRONICS INC.,4,1,2021,2022,electronics & Technology
+F1069,UNIVERSAL FOREST PRODUCTS,UNIVERSAL FOREST PRODUCTS,11,1,2017,2019,"Design, manufacture and market wood and wood-alternative products"
+F1070,UNIVERSAL HEALTH SERVICES UHS,"UNIVERSAL HEALTH SERVICES, INC.: UHS",19,1,2018,2022,Health Care
+F1071,UNIVERSAL TECHNICAL INSTITUTE,UNIVERSAL TECHNICAL INSTITUTE,31,2,2017,2022,Higher Education
+F1072,UPS,UPS (UNITED PARCEL SERVICE),63,3,2017,2022,Domestic and Global Shipping Company
+F1073,UPWORK,UPWORK INC.,5,1,2021,2021,Website Provider
+F1074,URBAN ONE,"URBAN ONE, INC. (FORMERLY KNOWN AS RADIO ONE, INC.)",23,1,2017,2022,Radio broadcasting and telecommunications company
+F1075,USANA HEALTH SCIENCES,USANA HEALTH SCIENCES INC.,24,1,2017,2022,health science and nutritional supplement company
+F1076,VALERO,"VALERO SERVICES, INC.",14,3,2017,2022,"Manufacturer and marketer of transportation fuels, other petrochemical products and power"
+F1077,VALERO ENERGY,VALERO ENERGY CORPORATION,149,7,2017,2022,"manufacturer and marketer of transportation fuels, other petrochemical products and power"
+F1078,VALMONT INDUSTRIES,"VALMONT INDUSTRIES, INC.",1,1,2018,2018,"Manufacturer of irrigation equipment, windmill support structures, and steel utility poles"
+F1079,VANDA PHARMACEUTICALS,VANDA PHARMACEUTICALS INC.,9,1,2019,2021,Global biopharmaceutical company focused on innovative therapies.
+F1080,VAREX IMAGING,VAREX IMAGING CORPORATION,21,2,2017,2022,"""Supplier of medical X-ray tubes and image processing solutions."""
+F1081,VEECO INSTRUMENTS,VEECO INSTRUMENTS INCORPORATED,5,1,2020,2021,High tech microelectronics processing systems manufacturer/supplier.
+F1082,VEEVA SYSTEMS,"VEEVA SYSTEMS, INC.",9,1,2020,2022,"&#226;€‹Business providing data, software and cloud services for life sciences companies"
+F1083,VENTAS,"VENTAS, INC.",19,2,2020,2022,Real estate investment trust - healthcare facilities mgmt
+F1084,VERACYTE,"VERACYTE, INC.",26,1,2017,2022,Diagnostics company pioneering the field of molecular cytology.
+F1085,VERISIGN,"VERISIGN, INC.",51,5,2017,2022,Internet registry operator and manager of Internet root servers.
+F1086,VERIZON,VERIZON,118,6,2017,2022,Telecommunications company
+F1087,VERIZON COMMUNICATIONS,VERIZON COMMUNICATIONS INC AND VARIOUS SUBSIDIARIES,518,32,2017,2022,Telecommunications
+F1088,VERIZON GOVERNMENT RELATIONS,VERIZON GOVERNMENT RELATIONS,7,1,2017,2018,
+F1089,VERTEX PHARMACEUTICALS,VERTEX PHARMACEUTICALS INCORPORATED,150,7,2017,2022,Global biotechnology company
+F1090,VERU,"VERU, INC.",12,3,2022,2022,Health care
+F1091,VF,VF CORPORATION,51,4,2017,2022,Apparel and footwear company
+F1092,VIASAT,"VIASAT, INC.",100,8,2017,2022,Satellite broadband and secure communications and cybersecurity solutions provider.
+F1093,VIATRIS,VIATRIS INC,133,7,2017,2022,Pharmaceutical company
+F1094,VICTORIA S SECRET AND,VICTORIA'S SECRET & CO.,7,1,2021,2022,Fashion retailer
+F1095,VIGIL NEURO,VIGIL NEURO,3,1,2022,2022,treat rare and common neurodegenerative diseases by restoring the vigilance of microglia
+F1096,VIR BIOTECHNOLOGY,"VIR BIOTECHNOLOGY, INC.",29,3,2020,2022,Clinical Stage immunology company
+F1097,VIRGIN GALACTIC,"VIRGIN GALACTIC HOLDINGS, INC.",46,7,2017,2022,Commercial spacecraft company
+F1098,VIRTRA,VIRTRA INC,8,1,2021,2022,Training technology
+F1099,VISTRA CORPORATE SERVICES,VISTRA CORPORATE SERVICES COMPANY (FKA VISTRA CORP.),107,5,2017,2022,Work on Energy and Environmental Issues
+F1100,VIVID SEATS,VIVID SEATS LLC,38,4,2018,2022,Independently owned and operated online ticket reseller.
+F1101,VMWARE,"VMWARE LLC (FORMERLY KNOWN AS VMWARE, INC.)",28,1,2017,2022,Software company
+F1102,VOCERA COMMUNICATIONS,VOCERA COMMUNICATIONS,9,1,2020,2022,Provides instant voice communications solutions to enhance industry efficiency
+F1103,VSE,VSE CORPORATION,12,1,2017,2019,"Engineering, Technical Support, Maintenance and Supply Chain Management"
+F1104,VULCAN MATERIALS,VULCAN MATERIALS COMPANY,103,8,2017,2022,Construction Materials
+F1105,VUZIX,VUZIX CORPORATION,2,1,2022,2022,Manufacturing of AR technology and equipment
+F1106,W W GRAINGER,"W.W. GRAINGER, INC.",25,2,2017,2022,Industrial supply company
+F1107,WABASH NATIONAL,WABASH NATIONAL CORPORATION,16,2,2017,2022,Diversified Industrial Manufacturing
+F1108,WABTEC,WABTEC CORPORATION,16,3,2017,2022,rail tech company building equipment & associated products; services in freight & transit
+F1109,WAL MART,WALMART INC,273,14,2017,2022,Retail Merchandising
+F1110,WALT DISNEY,THE WALT DISNEY COMPANY,75,6,2017,2022,Media Corporation
+F1111,WARBY PARKER,WARBY PARKER,4,1,2017,2017,Eyewear provider.
+F1112,WARRIOR MET,"WARRIOR MET COAL, INC.",20,2,2019,2022,Coal mining
+F1113,WASTE MANAGEMENT,"WASTE MANAGEMENT, INC.",87,6,2017,2022,"Waste management, comprehensive waste, and environmental services company"
+F1114,WAYFAIR,WAYFAIR LLC,24,1,2017,2022,"Online seller of home goods, furniture, and decor."
+F1115,WEC ENERGY,WEC ENERGY GROUP,33,3,2017,2022,Electric and natural gas delivery company
+F1116,WEEDMAPS,WEEDMAPS,20,3,2017,2019,Technology
+F1117,WEIS MARKETS,WEIS MARKETS INC.,6,1,2021,2022,Food Retailer
+F1118,WELLS FARGO,WELLS FARGO & COMPANY,194,14,2017,2022,Banking
+F1119,WELLTOWER,"WELLTOWER, INC.",10,2,2020,2022,Real estate investment trust primarily invested in health care properties.
+F1120,WENDY S,WENDY'S COMPANY (FORMERLY FILED AS WENDY'S/ARBY'S GROUP INC ),10,1,2017,2019,
+F1121,WERNER ENTERPRISES,WERNER ENTERPRISES,27,1,2017,2022,Transportation and Logistics Company
+F1122,WESCO INTERNATIONAL,"WESCO INTERNATIONAL, INC.",8,1,2017,2019,Supply chain solutions company
+F1123,WEST PHARMACEUTICAL SERVICES,"WEST PHARMACEUTICAL SERVICES, INC.",4,1,2020,2020,Pharmaceuticals
+F1124,WESTAR ENERGY,WESTAR ENERGY,8,1,2017,2018,
+F1125,WESTERN DIGITAL,WESTERN DIGITAL CORPORATION,35,4,2017,2022,Tech manufacturer
+F1126,WESTERN UNION,WESTERN UNION,150,9,2017,2022,Money transfer service.
+F1127,WESTINGHOUSE AIR BRAKE TECHNOLOGIES,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORPORATION,12,1,2018,2020,
+F1128,WESTLAKE CHEMICAL PARTNERS,WESTLAKE CHEMICAL PARTNERS LP,57,3,2017,2022,"Operate, acquire and develop ethylene production facilities."
+F1129,WEYERHAEUSER,WEYERHAEUSER COMPANY,71,4,2017,2022,Timberland ownership and management and timber processing.
+F1130,WHIRLPOOL,WHIRLPOOL CORPORATION,55,4,2017,2022,Manufacturer of Home Appliances
+F1131,WILLIAM CARTER,"WILLIAM CARTER COMPANY, INC.",3,1,2020,2022,American designer and marketer of children's apparel.
+F1132,WILLIAMS COMPANIES,"THE WILLIAMS COMPANIES, INC.",103,8,2017,2022,Natural gas pipeline and midstream production company
+F1133,WILLIS LEASE FINANCE,WILLIS LEASE FINANCE CORPORATION,7,1,2020,2021,Aviation financing company
+F1134,WINCHESTER AMMUNITION DIVISION OLIN,"WINCHESTER AMMUNITION DIVISION, OLIN CORP",24,1,2017,2022,Ammunition Production
+F1135,WM,"WM HOLDINGS COMPANY, LLC",5,1,2019,2020,Technology
+F1136,WOLFSPEED,"WOLFSPEED, INC. (FORMERLY KNOWN AS CREE, INC.)",30,3,2017,2022,Manufacturing
+F1137,WOLVERINE WORLDWIDE,WOLVERINE WORLDWIDE,30,2,2018,2022,Global marketer of branded footwear
+F1138,WORKDAY,"WORKDAY, INC.",57,3,2017,2022,Enterprise Cloud applications for Finance and Human Resources
+F1139,WORKIVA,WORKIVA,27,2,2017,2022,"Provider of cloud-based connected data, reporting and compliance solutions"
+F1140,WORTHINGTON INDUSTRIES,"WORTHINGTON INDUSTRIES, INC.",8,1,2021,2022,Manufacturing
+F1141,WPX ENERGY,WPX ENERGY,33,2,2017,2021,oil and gas exploration and production
+F1142,WYNDHAM HOTELS AND RESORTS,"WYNDHAM HOTELS & RESORTS, INC.",8,1,2018,2022,Hotel and Resorts
+F1143,WYNN RESORTS,"WYNN RESORTS, LIMITED",24,2,2017,2022,Casino resorts
+F1144,XCALIBUR AEROSPACE,XCALIBUR AEROSPACE LTD,4,1,2019,2020,Defense Aerospace.
+F1145,XCEL BRANDS,"XCEL BRANDS, INC.",2,1,2020,2020,Consumer products
+F1146,XCEL ENERGY,XCEL ENERGY INC,106,8,2017,2022,Investor-owned utility
+F1147,XPO LOGISTICS,XPO LOGISTICS,17,2,2020,2022,Logistics company
+F1148,XYLEM,XYLEM INC,29,2,2017,2022,Water resources
+F1149,YELP,YELP INC,11,4,2017,2022,Internet platform that connects people to local businesses.
+F1150,YUM BRANDS,YUM! BRANDS,99,4,2017,2022,Yum! Brands is one of the world's largest restaurant companies.
+F1151,YUM CHINA,"YUM CHINA HOLDINGS, INC.",12,1,2020,2022,Fast food restaurant company
+F1152,YUM RESTAURANT SERVICES,"YUM RESTAURANT SERVICES GROUP, LLC",9,1,2021,2022,"Fast Food business operating under KFC, Taco Bell, Pizza Hut brands."
+F1153,ZEBRA TECHNOLOGIES,ZEBRA TECHNOLOGIES CORPORATION,128,8,2017,2022,Manufacturer of barcode and location systems technology.
+F1154,ZILLOW,"ZILLOW GROUP, INC.",32,2,2019,2022,&#226;€‹Operates real estate and home-related brands focused on all stages of the home lifecycle.
+F1155,ZOETIS,ZOETIS,100,4,2017,2022,Issues related to animal health including livestock and companion drugs and vaccines
+F1156,ZSCALER,"ZSCALER, INC. AND AFFILIATES",36,5,2017,2022,Cybersecurity software
