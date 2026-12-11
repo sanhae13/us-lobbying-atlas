@@ -1,0 +1,172 @@
+{"set": "A_bill_number", "q": "What is H.R. 2420 (2021) about?", "rel": ["bill:hr2420-117"]}
+{"set": "A_bill_number", "q": "What is H.R. 3028 (2017) about?", "rel": ["bill:hr3028-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 3690 (2017) about?", "rel": ["bill:hr3690-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 7957 (2020) about?", "rel": ["bill:hr7957-116"]}
+{"set": "A_bill_number", "q": "What is H.R. 5773 (2021) about?", "rel": ["bill:hr5773-117"]}
+{"set": "A_bill_number", "q": "What is S. 2850 (2018) about?", "rel": ["bill:s2850-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 7384 (2018) about?", "rel": ["bill:hr7384-115"]}
+{"set": "A_bill_number", "q": "What is S. 1272 (2019) about?", "rel": ["bill:s1272-116"]}
+{"set": "A_bill_number", "q": "What is H.R. 3632 (2017) about?", "rel": ["bill:hr3632-115"]}
+{"set": "A_bill_number", "q": "What is H.Res. 473 (2019) about?", "rel": ["bill:hres473-116"]}
+{"set": "A_bill_number", "q": "What is H.R. 7386 (2020) about?", "rel": ["bill:hr7386-116"]}
+{"set": "A_bill_number", "q": "What is H.R. 292 (2021) about?", "rel": ["bill:hr292-117"]}
+{"set": "A_bill_number", "q": "What is H.Res. 804 (2018) about?", "rel": ["bill:hres804-115"]}
+{"set": "A_bill_number", "q": "What is S. 2938 (2021) about?", "rel": ["bill:s2938-117"]}
+{"set": "A_bill_number", "q": "What is H.R. 9330 (2022) about?", "rel": ["bill:hr9330-117"]}
+{"set": "A_bill_number", "q": "What is H.R. 246 (2017) about?", "rel": ["bill:hr246-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 2579 (2017) about?", "rel": ["bill:hr2579-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 9674 (2022) about?", "rel": ["bill:hr9674-117"]}
+{"set": "A_bill_number", "q": "What is S. 3783 (2018) about?", "rel": ["bill:s3783-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 4186 (2019) about?", "rel": ["bill:hr4186-116"]}
+{"set": "A_bill_number", "q": "What is S. 4127 (2022) about?", "rel": ["bill:s4127-117"]}
+{"set": "A_bill_number", "q": "What is S. 158 (2017) about?", "rel": ["bill:s158-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 6532 (2018) about?", "rel": ["bill:hr6532-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 6571 (2018) about?", "rel": ["bill:hr6571-115"]}
+{"set": "A_bill_number", "q": "What is H.Res. 619 (2021) about?", "rel": ["bill:hres619-117"]}
+{"set": "A_bill_number", "q": "What is H.R. 2469 (2019) about?", "rel": ["bill:hr2469-116"]}
+{"set": "A_bill_number", "q": "What is H.R. 2798 (2019) about?", "rel": ["bill:hr2798-116"]}
+{"set": "A_bill_number", "q": "What is H.R. 3970 (2017) about?", "rel": ["bill:hr3970-115"]}
+{"set": "A_bill_number", "q": "What is S. 4526 (2022) about?", "rel": ["bill:s4526-117"]}
+{"set": "A_bill_number", "q": "What is H.R. 3483 (2019) about?", "rel": ["bill:hr3483-116"]}
+{"set": "A_bill_number", "q": "What is H.Res. 475 (2019) about?", "rel": ["bill:hres475-116"]}
+{"set": "A_bill_number", "q": "What is H.R. 1500 (2019) about?", "rel": ["bill:hr1500-116"]}
+{"set": "A_bill_number", "q": "What is S. 316 (2021) about?", "rel": ["bill:s316-117"]}
+{"set": "A_bill_number", "q": "What is S. 3609 (2022) about?", "rel": ["bill:s3609-117"]}
+{"set": "A_bill_number", "q": "What is H.R. 503 (2017) about?", "rel": ["bill:hr503-115"]}
+{"set": "A_bill_number", "q": "What is S. 2347 (2018) about?", "rel": ["bill:s2347-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 7362 (2022) about?", "rel": ["bill:hr7362-117"]}
+{"set": "A_bill_number", "q": "What is H.Res. 790 (2018) about?", "rel": ["bill:hres790-115"]}
+{"set": "A_bill_number", "q": "What is H.R. 5594 (2020) about?", "rel": ["bill:hr5594-116"]}
+{"set": "A_bill_number", "q": "What is S.Res. 285 (2021) about?", "rel": ["bill:sres285-117"]}
+{"set": "B_bill_paraphrase", "q": "Would career training programs lose federal student aid if graduates can't meet licensing requirements in their state?", "rel": ["bill:hr4658-115", "bill:hr5241-116", "bill:hr9440-117", "bill:s2925-116", "bill:s3371-115", "bill:s5188-117"]}
+{"set": "B_bill_paraphrase", "q": "House resolution honoring religious parochial elementary and secondary education week", "rel": ["bill:hres51-116", "bill:hres57-115", "bill:hres66-117", "bill:hres692-115", "bill:hres792-116", "bill:hres889-117"]}
+{"set": "B_bill_paraphrase", "q": "posthumous congressional honor for the Queen of Soul singer", "rel": ["bill:hr1003-116", "bill:hr2233-117", "bill:hr6681-115", "bill:s3359-115", "bill:s409-116"]}
+{"set": "B_bill_paraphrase", "q": "resolution opposing the president pardoning himself or his relatives", "rel": ["bill:hres523-115"]}
+{"set": "B_bill_paraphrase", "q": "military must pay to ship a dead soldier's belongings to family", "rel": ["bill:hr3363-117"]}
+{"set": "B_bill_paraphrase", "q": "grants for planting vegetation on school roofs", "rel": ["bill:hr1863-117", "bill:hr7693-116"]}
+{"set": "B_bill_paraphrase", "q": "advisory board to build training pipeline for energy industry jobs and apprenticeships", "rel": ["bill:hr1837-115", "bill:hr398-116", "bill:hr579-117", "bill:s2334-116", "bill:s2449-115"]}
+{"set": "B_bill_paraphrase", "q": "reauthorize EPA small grants for communities burdened by pollution", "rel": ["bill:s1347-117"]}
+{"set": "B_bill_paraphrase", "q": "study how federal highway money is divided among states", "rel": ["bill:s2229-117"]}
+{"set": "B_bill_paraphrase", "q": "recapture unused green cards for foreign nurses and doctors during the coronavirus emergency", "rel": ["bill:hr2255-117", "bill:hr6788-116", "bill:s1024-117", "bill:s3599-116"]}
+{"set": "B_bill_paraphrase", "q": "Senate resolution committing to protect and expand retirement benefits funded by mandatory spending", "rel": ["bill:sres819-117"]}
+{"set": "B_bill_paraphrase", "q": "HUD grants to preserve mobile home parks", "rel": ["bill:hr3332-117", "bill:hr5547-116"]}
+{"set": "B_bill_paraphrase", "q": "resolution backing an international day promoting nonviolence", "rel": ["bill:hres551-115", "bill:hres607-116"]}
+{"set": "B_bill_paraphrase", "q": "treat World War II student nurse training service as active duty for veterans benefits", "rel": ["bill:hr1168-115", "bill:hr3746-116"]}
+{"set": "B_bill_paraphrase", "q": "claw back bonuses from federal employees who spend most of their time on union official time", "rel": ["bill:hr1385-115"]}
+{"set": "B_bill_paraphrase", "q": "codify SBA entrepreneurship training for veterans leaving the military", "rel": ["bill:hr3469-117", "bill:hr3537-116", "bill:hr5193-115", "bill:s3564-117"]}
+{"set": "B_bill_paraphrase", "q": "tax deduction for labor union dues and unreimbursed employee expenses", "rel": ["bill:hr2103-116", "bill:hr2549-117", "bill:hr7086-115", "bill:s1026-116", "bill:s1157-117", "bill:s2718-115"]}
+{"set": "B_bill_paraphrase", "q": "assigning majority senators to the ethics committee", "rel": ["bill:sres12-116", "bill:sres459-116", "bill:sres464-116", "bill:sres584-116"]}
+{"set": "B_bill_paraphrase", "q": "speed up visas for foreign medical residents coming for graduate medical training", "rel": ["bill:hr4477-117"]}
+{"set": "B_bill_paraphrase", "q": "tax credit for blending jet fuel made from biomass or waste", "rel": ["bill:hr3440-117", "bill:s2263-117"]}
+{"set": "B_bill_paraphrase", "q": "DOE grants helping small manufacturers cut energy use and emissions", "rel": ["bill:s1956-117"]}
+{"set": "B_bill_paraphrase", "q": "emergency homelessness grants during the COVID pandemic", "rel": ["bill:hr6362-116", "bill:hr6724-116", "bill:s3856-116"]}
+{"set": "B_bill_paraphrase", "q": "pilot program for non-opioid pain treatment in hospital emergency rooms", "rel": ["bill:hr5197-115"]}
+{"set": "B_bill_paraphrase", "q": "nursing home residents' right to phone and internet access to contact family", "rel": ["bill:hr6855-116", "bill:hr727-117"]}
+{"set": "B_bill_paraphrase", "q": "exempt bank affiliates from brokered deposit restrictions", "rel": ["bill:hr6158-115", "bill:s3111-116", "bill:s5346-117"]}
+{"set": "B_bill_paraphrase", "q": "GAO report on police response to missing and murdered Native Americans", "rel": ["bill:hr2029-116", "bill:s336-116"]}
+{"set": "B_bill_paraphrase", "q": "remove Section 230 liability shield from platforms that use targeted advertising", "rel": ["bill:s4337-116"]}
+{"set": "B_bill_paraphrase", "q": "reporting requirements when a migrant dies in DHS custody", "rel": ["bill:hr458-117", "bill:hr5346-116"]}
+{"set": "B_bill_paraphrase", "q": "bar foreigners from borrowing through the Farm Credit System", "rel": ["bill:s4954-117"]}
+{"set": "B_bill_paraphrase", "q": "increase vaccination against human papillomavirus to prevent cervical cancer", "rel": ["bill:hr1550-117"]}
+{"set": "B_bill_paraphrase", "q": "pilot marketplace letting states trade toll credits", "rel": ["bill:hr2340-117", "bill:hr5032-115", "bill:hr6780-116", "bill:s1808-117", "bill:s2439-115", "bill:s2954-116"]}
+{"set": "B_bill_paraphrase", "q": "where lawsuits challenging NEPA environmental reviews can be filed", "rel": ["bill:hr692-117", "bill:hr8256-116"]}
+{"set": "B_bill_paraphrase", "q": "awareness month for kids in foster care", "rel": ["bill:hres314-115", "bill:hres340-116", "bill:hres381-117", "bill:hres914-115", "bill:hres966-116"]}
+{"set": "B_bill_paraphrase", "q": "ban on buying or selling shark fins", "rel": ["bill:hr1456-115", "bill:hr2811-117", "bill:hr737-116", "bill:s1106-117", "bill:s877-116"]}
+{"set": "B_bill_paraphrase", "q": "Senate resolution defending religious freedom", "rel": ["bill:sres806-116"]}
+{"set": "B_bill_paraphrase", "q": "allow Peace Corps name and emblem on gravestones of former volunteers", "rel": ["bill:hr1295-115", "bill:hr1411-116", "bill:hr4188-117"]}
+{"set": "B_bill_paraphrase", "q": "military aid and arms sales to Taiwan to deter China", "rel": ["bill:s4129-117"]}
+{"set": "B_bill_paraphrase", "q": "moratorium on big agribusiness and food mergers and a commission on market concentration", "rel": ["bill:hr2933-116", "bill:hr6800-115", "bill:hr7827-117", "bill:s1596-116", "bill:s3404-115", "bill:s4245-117"]}
+{"set": "B_bill_paraphrase", "q": "exempt broadband towers on contaminated brownfield sites from environmental review", "rel": ["bill:hr7378-116"]}
+{"set": "B_bill_paraphrase", "q": "require federal appeals courts to allow cameras and livestreaming of hearings", "rel": ["bill:hr1025-115", "bill:hr5645-116"]}
+{"set": "B_bill_paraphrase", "q": "let sexual assault survivors in the military challenge their discharge status", "rel": ["bill:hr3209-115", "bill:s1543-115"]}
+{"set": "B_bill_paraphrase", "q": "extra Violence Against Women grant money for states that drop statutes of limitations on child sex abuse", "rel": ["bill:hr5049-117", "bill:s3107-117"]}
+{"set": "B_bill_paraphrase", "q": "add sesame to major food allergen labeling", "rel": ["bill:hr1202-117"]}
+{"set": "B_bill_paraphrase", "q": "expand presumptive service connection for Vietnam veterans exposed to herbicides, including peripheral neuropathy", "rel": ["bill:hr566-116", "bill:hr6566-115", "bill:hr6941-115", "bill:s332-116", "bill:s3355-115"]}
+{"set": "B_bill_paraphrase", "q": "Commerce Department center to track Chinese economic data and financial risks", "rel": ["bill:s1822-117"]}
+{"set": "C_lobby_paraphrase", "q": "Which medical supply distributor lobbied on producing personal protective equipment domestically?", "rel": ["lobby:F0019:2021:HOM:0", "lobby:F0019:2021:HOM:1", "lobby:F0019:2021:HOM:2"]}
+{"set": "C_lobby_paraphrase", "q": "online craft marketplace lobbying on counterfeit goods and seller verification rules for e-commerce", "rel": ["lobby:F0384:2022:CSP:0", "lobby:F0384:2022:CSP:1", "lobby:F0384:2022:CSP:2", "lobby:F0384:2022:CSP:3", "lobby:F0384:2022:CSP:4"]}
+{"set": "C_lobby_paraphrase", "q": "utility lobbying on gas pipeline safety reauthorization and electric car legislation in 2019", "rel": ["lobby:F0324:2019:TRA:0", "lobby:F0324:2019:TRA:1", "lobby:F0324:2019:TRA:2"]}
+{"set": "C_lobby_paraphrase", "q": "hydrogen fuel cell company seeking defense funding for zero-emission combat vehicles", "rel": ["lobby:F0846:2021:BUD:0", "lobby:F0846:2021:BUD:1", "lobby:F0846:2021:BUD:2", "lobby:F0846:2021:BUD:3", "lobby:F0846:2021:BUD:4", "lobby:F0846:2021:BUD:5", "lobby:F0846:2021:BUD:6", "lobby:F0846:2021:BUD:7"]}
+{"set": "C_lobby_paraphrase", "q": "telecom company lobbying on government-wide network contracts and communications for the 2020 census", "rel": ["lobby:F0125:2018:TEC:0", "lobby:F0125:2018:TEC:1", "lobby:F0125:2018:TEC:10", "lobby:F0125:2018:TEC:11", "lobby:F0125:2018:TEC:12", "lobby:F0125:2018:TEC:13", "lobby:F0125:2018:TEC:14", "lobby:F0125:2018:TEC:15", "lobby:F0125:2018:TEC:16", "lobby:F0125:2018:TEC:17", "lobby:F0125:2018:TEC:18", "lobby:F0125:2018:TEC:19", "lobby:F0125:2018:TEC:2", "lobby:F0125:2018:TEC:20", "lobby:F0125:2018:TEC:21", "lobby:F0125:2018:TEC:22", "lobby:F0125:2018:TEC:23", "lobby:F0125:2018:TEC:24", "lobby:F0125:2018:TEC:25", "lobby:F0125:2018:TEC:26", "lobby:F0125:2018:TEC:27", "lobby:F0125:2018:TEC:28", "lobby:F0125:2018:TEC:29", "lobby:F0125:2018:TEC:3", "lobby:F0125:2018:TEC:30", "lobby:F0125:2018:TEC:31", "lobby:F0125:2018:TEC:32", "lobby:F0125:2018:TEC:33", "lobby:F0125:2018:TEC:34", "lobby:F0125:2018:TEC:35", "lobby:F0125:2018:TEC:36", "lobby:F0125:2018:TEC:37", "lobby:F0125:2018:TEC:38", "lobby:F0125:2018:TEC:39", "lobby:F0125:2018:TEC:4", "lobby:F0125:2018:TEC:40", "lobby:F0125:2018:TEC:41", "lobby:F0125:2018:TEC:42", "lobby:F0125:2018:TEC:43", "lobby:F0125:2018:TEC:44", "lobby:F0125:2018:TEC:45", "lobby:F0125:2018:TEC:46", "lobby:F0125:2018:TEC:47", "lobby:F0125:2018:TEC:48", "lobby:F0125:2018:TEC:49", "lobby:F0125:2018:TEC:5", "lobby:F0125:2018:TEC:50", "lobby:F0125:2018:TEC:51", "lobby:F0125:2018:TEC:52", "lobby:F0125:2018:TEC:53", "lobby:F0125:2018:TEC:54", "lobby:F0125:2018:TEC:55", "lobby:F0125:2018:TEC:56", "lobby:F0125:2018:TEC:57", "lobby:F0125:2018:TEC:58", "lobby:F0125:2018:TEC:59", "lobby:F0125:2018:TEC:6", "lobby:F0125:2018:TEC:60", "lobby:F0125:2018:TEC:61", "lobby:F0125:2018:TEC:62", "lobby:F0125:2018:TEC:7", "lobby:F0125:2018:TEC:8", "lobby:F0125:2018:TEC:9"]}
+{"set": "C_lobby_paraphrase", "q": "utility lobbying on nuclear power production credit and clean hydrogen tax incentives", "rel": ["lobby:F0373:2022:TAX:0", "lobby:F0373:2022:TAX:1", "lobby:F0373:2022:TAX:2", "lobby:F0373:2022:TAX:3", "lobby:F0373:2022:TAX:4", "lobby:F0373:2022:TAX:5"]}
+{"set": "C_lobby_paraphrase", "q": "airline lobbying on alliance competition, COVID travel testing and sustainable aviation fuel", "rel": ["lobby:F0070:2021:AVI:0", "lobby:F0070:2021:AVI:1", "lobby:F0070:2021:AVI:10", "lobby:F0070:2021:AVI:11", "lobby:F0070:2021:AVI:12", "lobby:F0070:2021:AVI:13", "lobby:F0070:2021:AVI:14", "lobby:F0070:2021:AVI:15", "lobby:F0070:2021:AVI:16", "lobby:F0070:2021:AVI:17", "lobby:F0070:2021:AVI:18", "lobby:F0070:2021:AVI:19", "lobby:F0070:2021:AVI:2", "lobby:F0070:2021:AVI:20", "lobby:F0070:2021:AVI:21", "lobby:F0070:2021:AVI:22", "lobby:F0070:2021:AVI:23", "lobby:F0070:2021:AVI:24", "lobby:F0070:2021:AVI:25", "lobby:F0070:2021:AVI:26", "lobby:F0070:2021:AVI:27", "lobby:F0070:2021:AVI:28", "lobby:F0070:2021:AVI:29", "lobby:F0070:2021:AVI:3", "lobby:F0070:2021:AVI:4", "lobby:F0070:2021:AVI:5", "lobby:F0070:2021:AVI:6", "lobby:F0070:2021:AVI:7", "lobby:F0070:2021:AVI:8", "lobby:F0070:2021:AVI:9"]}
+{"set": "C_lobby_paraphrase", "q": "chipmaker lobbying on CHIPS and Science Act and semiconductor manufacturing", "rel": ["lobby:F0035:2022:TEC:0", "lobby:F0035:2022:TEC:1", "lobby:F0035:2022:TEC:2"]}
+{"set": "C_lobby_paraphrase", "q": "casino resort company lobbying on the coronavirus relief law and tourism", "rel": ["lobby:F0680:2020:TOU:0", "lobby:F0680:2020:TOU:1", "lobby:F0680:2020:TOU:2", "lobby:F0680:2020:TOU:3", "lobby:F0680:2020:TOU:4", "lobby:F0680:2020:TOU:5"]}
+{"set": "C_lobby_paraphrase", "q": "renewable diesel made from animal fats tax credit extension lobbying", "rel": ["lobby:F0301:2019:TAX:0", "lobby:F0301:2019:TAX:1", "lobby:F0301:2019:TAX:2", "lobby:F0301:2019:TAX:3"]}
+{"set": "C_lobby_paraphrase", "q": "barcode company lobbying on tracking vaccinations and federal supply chains", "rel": ["lobby:F1153:2022:BUD:0", "lobby:F1153:2022:BUD:1", "lobby:F1153:2022:BUD:2"]}
+{"set": "C_lobby_paraphrase", "q": "package delivery company lobbying on USMCA, tariffs and Open Skies agreements", "rel": ["lobby:F0403:2018:TRD:0", "lobby:F0403:2018:TRD:1", "lobby:F0403:2018:TRD:2", "lobby:F0403:2018:TRD:3", "lobby:F0403:2018:TRD:4", "lobby:F0403:2018:TRD:5", "lobby:F0403:2018:TRD:6", "lobby:F0403:2018:TRD:7"]}
+{"set": "C_lobby_paraphrase", "q": "printer and PC maker lobbying on Section 301 tariffs on China and COVID exclusions", "rel": ["lobby:F0507:2021:TRD:0", "lobby:F0507:2021:TRD:1", "lobby:F0507:2021:TRD:2", "lobby:F0507:2021:TRD:3", "lobby:F0507:2021:TRD:4", "lobby:F0507:2021:TRD:5"]}
+{"set": "C_lobby_paraphrase", "q": "defense contractor lobbying FAA reauthorization on helicopter fuel safety and supersonic jets", "rel": ["lobby:F0633:2018:TRA:0", "lobby:F0633:2018:TRA:1", "lobby:F0633:2018:TRA:2"]}
+{"set": "C_lobby_paraphrase", "q": "soft drink company lobbying on GILTI, global minimum tax and OECD negotiations", "rel": ["lobby:F0258:2021:TAX:0", "lobby:F0258:2021:TAX:1", "lobby:F0258:2021:TAX:2", "lobby:F0258:2021:TAX:3", "lobby:F0258:2021:TAX:4", "lobby:F0258:2021:TAX:5", "lobby:F0258:2021:TAX:6", "lobby:F0258:2021:TAX:7", "lobby:F0258:2021:TAX:8"]}
+{"set": "C_lobby_paraphrase", "q": "sportswear company lobbying on Uyghur forced labor legislation", "rel": ["lobby:F0744:2020:TRD:0", "lobby:F0744:2020:TRD:1", "lobby:F0744:2020:TRD:10", "lobby:F0744:2020:TRD:11", "lobby:F0744:2020:TRD:12", "lobby:F0744:2020:TRD:13", "lobby:F0744:2020:TRD:2", "lobby:F0744:2020:TRD:3", "lobby:F0744:2020:TRD:4", "lobby:F0744:2020:TRD:5", "lobby:F0744:2020:TRD:6", "lobby:F0744:2020:TRD:7", "lobby:F0744:2020:TRD:8", "lobby:F0744:2020:TRD:9"]}
+{"set": "C_lobby_paraphrase", "q": "meat processor lobbying on GMO food disclosure standard and McGovern-Dole food aid", "rel": ["lobby:F0504:2017:AGR:0", "lobby:F0504:2017:AGR:1", "lobby:F0504:2017:AGR:2", "lobby:F0504:2017:AGR:3", "lobby:F0504:2017:AGR:4"]}
+{"set": "C_lobby_paraphrase", "q": "oilfield services company lobbying on Russia sanctions and European energy security bills", "rel": ["lobby:F0151:2020:TRD:0", "lobby:F0151:2020:TRD:1", "lobby:F0151:2020:TRD:2", "lobby:F0151:2020:TRD:3", "lobby:F0151:2020:TRD:4", "lobby:F0151:2020:TRD:5", "lobby:F0151:2020:TRD:6"]}
+{"set": "C_lobby_paraphrase", "q": "utility lobbying on implementing the 2017 tax law and normalization of the solar investment credit", "rel": ["lobby:F0333:2018:TAX:0", "lobby:F0333:2018:TAX:1", "lobby:F0333:2018:TAX:10", "lobby:F0333:2018:TAX:11", "lobby:F0333:2018:TAX:12", "lobby:F0333:2018:TAX:13", "lobby:F0333:2018:TAX:14", "lobby:F0333:2018:TAX:15", "lobby:F0333:2018:TAX:2", "lobby:F0333:2018:TAX:3", "lobby:F0333:2018:TAX:4", "lobby:F0333:2018:TAX:5", "lobby:F0333:2018:TAX:6", "lobby:F0333:2018:TAX:7", "lobby:F0333:2018:TAX:8", "lobby:F0333:2018:TAX:9"]}
+{"set": "C_lobby_paraphrase", "q": "automaker lobbying on electric vehicle credit 30D and the Inflation Reduction Act tax sections", "rel": ["lobby:F0443:2022:TAX:0", "lobby:F0443:2022:TAX:1", "lobby:F0443:2022:TAX:10", "lobby:F0443:2022:TAX:11", "lobby:F0443:2022:TAX:12", "lobby:F0443:2022:TAX:13", "lobby:F0443:2022:TAX:14", "lobby:F0443:2022:TAX:2", "lobby:F0443:2022:TAX:3", "lobby:F0443:2022:TAX:4", "lobby:F0443:2022:TAX:5", "lobby:F0443:2022:TAX:6", "lobby:F0443:2022:TAX:7", "lobby:F0443:2022:TAX:8", "lobby:F0443:2022:TAX:9"]}
+{"set": "C_lobby_paraphrase", "q": "software firm seeking NDAA funding for Marine Corps digital manufacturing data vault", "rel": ["lobby:F0866:2021:DEF:0", "lobby:F0866:2021:DEF:1", "lobby:F0866:2021:DEF:2", "lobby:F0866:2021:DEF:3"]}
+{"set": "C_lobby_paraphrase", "q": "utility lobbying on grid security, cybersecurity and coal programs in 2018", "rel": ["lobby:F0418:2018:ENG:0", "lobby:F0418:2018:ENG:1", "lobby:F0418:2018:ENG:2", "lobby:F0418:2018:ENG:3", "lobby:F0418:2018:ENG:4", "lobby:F0418:2018:ENG:5", "lobby:F0418:2018:ENG:6", "lobby:F0418:2018:ENG:7", "lobby:F0418:2018:ENG:8"]}
+{"set": "C_lobby_paraphrase", "q": "coal company lobbying on 45Q carbon capture tax credit", "rel": ["lobby:F0110:2017:TAX:0", "lobby:F0110:2017:TAX:1", "lobby:F0110:2017:TAX:2", "lobby:F0110:2017:TAX:3"]}
+{"set": "C_lobby_paraphrase", "q": "wireless patent licensing company lobbying on patent reform and 5G", "rel": ["lobby:F0548:2020:CPT:0", "lobby:F0548:2020:CPT:1", "lobby:F0548:2020:CPT:10", "lobby:F0548:2020:CPT:11", "lobby:F0548:2020:CPT:12", "lobby:F0548:2020:CPT:2", "lobby:F0548:2020:CPT:3", "lobby:F0548:2020:CPT:4", "lobby:F0548:2020:CPT:5", "lobby:F0548:2020:CPT:6", "lobby:F0548:2020:CPT:7", "lobby:F0548:2020:CPT:8", "lobby:F0548:2020:CPT:9"]}
+{"set": "C_lobby_paraphrase", "q": "drug wholesaler lobbying on prescription drug abuse and drug pricing", "rel": ["lobby:F0228:2019:TAX:0", "lobby:F0228:2019:TAX:1", "lobby:F0228:2019:TAX:2"]}
+{"set": "D_firm_year_issue", "q": "What did Skywater Technology Foundry lobby on about manufacturing in 2019?", "rel": ["lobby:F0959:2019:MAN:0"]}
+{"set": "D_firm_year_issue", "q": "What did Hewlett Packard Enterprise lobby on about labor issues/antitrust/workplace in 2019?", "rel": ["lobby:F0492:2019:LBR:0"]}
+{"set": "D_firm_year_issue", "q": "What did Adp Totalsource lobby on about retirement in 2020?", "rel": ["lobby:F0031:2020:RET:0"]}
+{"set": "D_firm_year_issue", "q": "What did 3M lobby on about tariff (miscellaneous tariff bills in 2018?", "rel": ["lobby:F0004:2018:TAR:0"]}
+{"set": "D_firm_year_issue", "q": "What did Exelon Business Services lobby on about energy/nuclear in 2019?", "rel": ["lobby:F0393:2019:ENG:0", "lobby:F0393:2019:ENG:1", "lobby:F0393:2019:ENG:2", "lobby:F0393:2019:ENG:3", "lobby:F0393:2019:ENG:4"]}
+{"set": "D_firm_year_issue", "q": "What did Hewlett Packard Enterprise lobby on about trade (domestic/foreign in 2017?", "rel": ["lobby:F0492:2017:TRD:0", "lobby:F0492:2017:TRD:1", "lobby:F0492:2017:TRD:2", "lobby:F0492:2017:TRD:3", "lobby:F0492:2017:TRD:4", "lobby:F0492:2017:TRD:5", "lobby:F0492:2017:TRD:6"]}
+{"set": "D_firm_year_issue", "q": "What did Iheartmedia lobby on about consumer issues/safety/products in 2020?", "rel": ["lobby:F0526:2020:CSP:0"]}
+{"set": "D_firm_year_issue", "q": "What did Zebra Technologies lobby on about health issues in 2022?", "rel": ["lobby:F1153:2022:HCR:0", "lobby:F1153:2022:HCR:1", "lobby:F1153:2022:HCR:2", "lobby:F1153:2022:HCR:3", "lobby:F1153:2022:HCR:4", "lobby:F1153:2022:HCR:5", "lobby:F1153:2022:HCR:6", "lobby:F1153:2022:HCR:7", "lobby:F1153:2022:HCR:8", "lobby:F1153:2022:HCR:9"]}
+{"set": "D_firm_year_issue", "q": "What did Snap. lobby on about consumer issues/safety/products in 2019?", "rel": ["lobby:F0963:2019:CSP:0"]}
+{"set": "D_firm_year_issue", "q": "What did Eog Resources lobby on about energy/nuclear in 2021?", "rel": ["lobby:F0379:2021:ENG:0"]}
+{"set": "D_firm_year_issue", "q": "What did Ford Motor lobby on about financial institutions/investments/securities in 2017?", "rel": ["lobby:F0424:2017:FIN:0", "lobby:F0424:2017:FIN:1", "lobby:F0424:2017:FIN:2", "lobby:F0424:2017:FIN:3"]}
+{"set": "D_firm_year_issue", "q": "What did Live Nation Entertainment. lobby on about arts/entertainment in 2020?", "rel": ["lobby:F0631:2020:ART:0", "lobby:F0631:2020:ART:1", "lobby:F0631:2020:ART:2"]}
+{"set": "D_firm_year_issue", "q": "What did Sunrun. lobby on about energy/nuclear in 2021?", "rel": ["lobby:F0992:2021:ENG:0", "lobby:F0992:2021:ENG:1", "lobby:F0992:2021:ENG:10", "lobby:F0992:2021:ENG:2", "lobby:F0992:2021:ENG:3", "lobby:F0992:2021:ENG:4", "lobby:F0992:2021:ENG:5", "lobby:F0992:2021:ENG:6", "lobby:F0992:2021:ENG:7", "lobby:F0992:2021:ENG:8", "lobby:F0992:2021:ENG:9"]}
+{"set": "D_firm_year_issue", "q": "What did Materion lobby on about natural resources in 2017?", "rel": ["lobby:F0661:2017:NAT:0"]}
+{"set": "D_firm_year_issue", "q": "What did Enersys Energy Products. lobby on about defense in 2018?", "rel": ["lobby:F0363:2018:DEF:0", "lobby:F0363:2018:DEF:1"]}
+{"set": "D_firm_year_issue", "q": "What did Performance Food lobby on about food industry (safety, labeling, etc. in 2020?", "rel": ["lobby:F0823:2020:FOO:0", "lobby:F0823:2020:FOO:1"]}
+{"set": "D_firm_year_issue", "q": "What did Exxon Mobil lobby on about marine/maritime/boating/fisheries in 2017?", "rel": ["lobby:F0397:2017:MAR:0", "lobby:F0397:2017:MAR:1"]}
+{"set": "D_firm_year_issue", "q": "What did Union Pacific lobby on about labor issues/antitrust/workplace in 2022?", "rel": ["lobby:F1057:2022:LBR:0", "lobby:F1057:2022:LBR:1", "lobby:F1057:2022:LBR:2", "lobby:F1057:2022:LBR:3", "lobby:F1057:2022:LBR:4", "lobby:F1057:2022:LBR:5", "lobby:F1057:2022:LBR:6"]}
+{"set": "D_firm_year_issue", "q": "What did Micron Technology. lobby on about trade (domestic/foreign in 2017?", "rel": ["lobby:F0682:2017:TRD:0", "lobby:F0682:2017:TRD:1"]}
+{"set": "D_firm_year_issue", "q": "What did Micron Technology. lobby on about science/technology in 2017?", "rel": ["lobby:F0682:2017:SCI:0", "lobby:F0682:2017:SCI:1"]}
+{"set": "D_firm_year_issue", "q": "What did Eli Lilly And lobby on about taxation/internal revenue code in 2017?", "rel": ["lobby:F0353:2017:TAX:0", "lobby:F0353:2017:TAX:1", "lobby:F0353:2017:TAX:2", "lobby:F0353:2017:TAX:3", "lobby:F0353:2017:TAX:4", "lobby:F0353:2017:TAX:5", "lobby:F0353:2017:TAX:6", "lobby:F0353:2017:TAX:7", "lobby:F0353:2017:TAX:8"]}
+{"set": "D_firm_year_issue", "q": "What did Fluor lobby on about disaster planning/emergencies in 2018?", "rel": ["lobby:F0420:2018:DIS:0", "lobby:F0420:2018:DIS:1", "lobby:F0420:2018:DIS:2"]}
+{"set": "D_firm_year_issue", "q": "What did Entergy Services lobby on about environment/superfund in 2017?", "rel": ["lobby:F0373:2017:ENV:0", "lobby:F0373:2017:ENV:1", "lobby:F0373:2017:ENV:2", "lobby:F0373:2017:ENV:3", "lobby:F0373:2017:ENV:4"]}
+{"set": "D_firm_year_issue", "q": "What did Howmet Aerospace Formally Known As Arconic lobby on about defense in 2020?", "rel": ["lobby:F0506:2020:DEF:0", "lobby:F0506:2020:DEF:1", "lobby:F0506:2020:DEF:2", "lobby:F0506:2020:DEF:3", "lobby:F0506:2020:DEF:4", "lobby:F0506:2020:DEF:5"]}
+{"set": "D_firm_year_issue", "q": "What did Chspsc lobby on about health issues in 2019?", "rel": ["lobby:F0241:2019:HCR:0", "lobby:F0241:2019:HCR:1", "lobby:F0241:2019:HCR:2"]}
+{"set": "D_firm_year_issue", "q": "What did Altice Usa. lobby on about telecommunications in 2019?", "rel": ["lobby:F0062:2019:TEC:0", "lobby:F0062:2019:TEC:1", "lobby:F0062:2019:TEC:2", "lobby:F0062:2019:TEC:3"]}
+{"set": "D_firm_year_issue", "q": "What did Cloudflare lobby on about homeland security in 2021?", "rel": ["lobby:F0254:2021:HOM:0"]}
+{"set": "D_firm_year_issue", "q": "What did Crown Castle lobby on about telecommunications in 2019?", "rel": ["lobby:F0292:2019:TEC:0", "lobby:F0292:2019:TEC:1"]}
+{"set": "D_firm_year_issue", "q": "What did The Coca Cola lobby on about beverage industry in 2021?", "rel": ["lobby:F0258:2021:BEV:0", "lobby:F0258:2021:BEV:1", "lobby:F0258:2021:BEV:2", "lobby:F0258:2021:BEV:3", "lobby:F0258:2021:BEV:4"]}
+{"set": "D_firm_year_issue", "q": "What did Orbital Atk lobby on about budget/appropriations in 2017?", "rel": ["lobby:F0785:2017:BUD:0", "lobby:F0785:2017:BUD:1", "lobby:F0785:2017:BUD:2", "lobby:F0785:2017:BUD:3"]}
+{"set": "D_firm_year_issue", "q": "What did Yum! Brands lobby on about small business in 2019?", "rel": ["lobby:F1150:2019:SMB:0", "lobby:F1150:2019:SMB:1"]}
+{"set": "D_firm_year_issue", "q": "What did Hormel Foods lobby on about trade (domestic/foreign in 2020?", "rel": ["lobby:F0504:2020:TRD:0", "lobby:F0504:2020:TRD:1", "lobby:F0504:2020:TRD:2"]}
+{"set": "D_firm_year_issue", "q": "What did Aecom Technical Services. lobby on about budget/appropriations in 2021?", "rel": ["lobby:F0038:2021:BUD:0", "lobby:F0038:2021:BUD:1"]}
+{"set": "D_firm_year_issue", "q": "What did Plains All American Gp lobby on about environment/superfund in 2021?", "rel": ["lobby:F0839:2021:ENV:0", "lobby:F0839:2021:ENV:1"]}
+{"set": "D_firm_year_issue", "q": "What did Pacific Gas And Electric lobby on about financial institutions/investments/securities in 2022?", "rel": ["lobby:F0803:2022:FIN:0"]}
+{"set": "D_firm_year_issue", "q": "What did Penn National Gaming lobby on about medical/disease research/clinical labs in 2020?", "rel": ["lobby:F0821:2020:MED:0"]}
+{"set": "D_firm_year_issue", "q": "What did Ptc. lobby on about defense in 2021?", "rel": ["lobby:F0866:2021:DEF:0", "lobby:F0866:2021:DEF:1", "lobby:F0866:2021:DEF:2", "lobby:F0866:2021:DEF:3"]}
+{"set": "D_firm_year_issue", "q": "What did Wayfair lobby on about consumer issues/safety/products in 2018?", "rel": ["lobby:F1114:2018:CSP:0"]}
+{"set": "D_firm_year_issue", "q": "What did Tetra Technologies. lobby on about government issues in 2022?", "rel": ["lobby:F1017:2022:GOV:0", "lobby:F1017:2022:GOV:1"]}
+{"set": "D_firm_year_issue", "q": "What did Delta Air Lines lobby on about banking in 2018?", "rel": ["lobby:F0309:2018:BAN:0", "lobby:F0309:2018:BAN:1"]}
+{"set": "E_topic", "q": "painkiller addiction epidemic and overdose deaths", "pattern": "opioid|fentanyl|heroin|substance use disorder"}
+{"set": "E_topic", "q": "rules stopping broadband providers from blocking or throttling websites", "pattern": "net neutrality|open internet"}
+{"set": "E_topic", "q": "self-driving cars safety rules", "pattern": "autonomous vehicle|automated vehicle|self-driving|highly automated"}
+{"set": "E_topic", "q": "lowering what Medicare patients pay for medicines", "pattern": "drug pric|prescription drug cost|insulin"}
+{"set": "E_topic", "q": "protecting consumers' personal data collected online", "pattern": "privacy|personal data|personal information"}
+{"set": "E_topic", "q": "raising the federal hourly pay floor", "pattern": "minimum wage"}
+{"set": "E_topic", "q": "regulating bitcoin and other digital money", "pattern": "crypto|digital asset|blockchain|virtual currenc|bitcoin"}
+{"set": "E_topic", "q": "forgivable small business loans during the pandemic", "pattern": "paycheck protection|\\bppp\\b"}
+{"set": "E_topic", "q": "storing CO2 underground", "pattern": "carbon capture|45q|sequestration"}
+{"set": "E_topic", "q": "charging stations for battery-powered cars", "pattern": "electric vehicle charg|ev charg|charging station|charging infrastructure"}
+{"set": "E_topic", "q": "liability protection for online platforms over user posts", "pattern": "section 230|communications decency"}
+{"set": "E_topic", "q": "banning Chinese telecom equipment from US networks", "pattern": "huawei|\\bzte\\b|secure and trusted|rip and replace"}
+{"set": "E_topic", "q": "forgiving college debt", "pattern": "student loan|student debt"}
+{"set": "E_topic", "q": "remote doctor visits by video for Medicare patients", "pattern": "telehealth|telemedicine"}
+{"set": "E_topic", "q": "Section 232 duties on imported metals", "pattern": "steel|aluminum"}
+{"set": "E_topic", "q": "unexpected out-of-network hospital bills", "pattern": "surprise (medical )?bill|balance bill|no surprises"}
+{"set": "E_topic", "q": "forever chemicals contaminating drinking water", "pattern": "pfas|perfluoro|polyfluoro"}
+{"set": "E_topic", "q": "visas for foreign skilled tech workers", "pattern": "h-?1b|high-skilled|highly skilled|highly-skilled"}
+{"set": "E_topic", "q": "legal wagering on games", "pattern": "sports (betting|wagering|gaming)|sports book|sportsbook"}
+{"set": "E_topic", "q": "forest fire prevention and utility liability", "pattern": "wildfire"}
+{"set": "E_topic", "q": "rules for small remotely piloted aircraft", "pattern": "unmanned aircraft|drone|\\buas\\b"}
+{"set": "E_topic", "q": "subsidies to build chip factories in the United States", "pattern": "semiconductor|chips act|chips for america"}
