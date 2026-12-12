@@ -9,6 +9,7 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from ask_tab import render_ask  # noqa: E402
+from eval_section import render_eval  # noqa: E402
 from graph_tab import render_graph  # noqa: E402
 from legmap import graph, issue_map, load, vecs  # noqa: E402
 from map_tab import render_map  # noqa: E402
@@ -119,3 +120,5 @@ with tab_data:
         "SEC SIC codes. Bill texts and bill records come from govinfo.gov. A firm and a legislator are "
         "linked in a year when the firm lobbied on a bill the legislator sponsored or cosponsored. "
         "See `DATA_SOURCES.md`.")
+    st.divider()
+    render_eval()

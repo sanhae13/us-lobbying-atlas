@@ -96,7 +96,7 @@ questions per group, differences under about 0.05 are within noise.
 | RRF k=20 + bill-number routing | 1.00 | 0.76 | 0.56 | 0.98 | 0.82 / 0.90 / 0.74 | 0.63 |
 
 How many documents to pass on (current settings, known-item hit@k):
-k=5 0.73, k=10 0.81, **k=20 0.86**, k=30 0.86, k=50 0.86. Past 20 nothing more is found.
+k=5 0.73, k=10 0.81, **k=20 0.86**, k=30 0.89, k=50 0.94. Recall keeps rising past 20.
 
 What this shows
 
@@ -116,8 +116,10 @@ What this shows
 4. **Shifting weight to either side trades one group for another.** 2:1 toward dense wins topical
    precision (E 0.64) but loses bill numbers entirely; 1:2 toward BM25 does the reverse. Equal
    weights stay.
-5. **k = 20 is right.** Recall stops growing after 20, and each extra 10 documents add about
-   1,000 prompt tokens (below).
+5. **k is a recall/cost trade-off, and 30 is a reasonable step up.** Going from 20 to 30 documents
+   finds the answer for 3% more questions (0.86 → 0.89) for about 1,000 more prompt tokens; 50
+   reaches 0.94 for about 3,000 more. Longer prompts also give the model more to sift through,
+   which this test does not measure.
 6. **Lobbying paraphrases (C) are hardest** for every setting (hit@20 ≈ 0.7). Lobbying text is
    mostly lists of bill numbers and program names; when the question names the industry rather
    than the firm, there is little to match. Filtering by firm or issue code in the app helps here.
@@ -162,7 +164,7 @@ over the 172 questions:
 
 Graph expansion adds 9 facts per question on average at the current cap (about +1,000 tokens).
 Prompts stay around 3,000 tokens, which is small for a single question, so cutting k or the
-expansion to save cost would give up recall for little saving.
+expansion to save cost would give up recall for little saving; raising k to 30 costs about a third more.
 
 ## 5. Knowledge graph checks
 
@@ -194,7 +196,8 @@ The 8-firm cap in RAG expansion only bites on 8% of bills, and the total count i
 | Add "Congress 117 (2021-22)" to bill document text | Same goal as routing, but needs an index rebuild | Optional |
 | Switch to e5-small-v2 | Known-item hit@5 0.83 → 0.88 on the subset, all from lobbying questions | Optional; needs a custom fastembed (ONNX) model and an index rebuild |
 | Switch to bge-base / MiniLM | no gain / worse | Keep bge-small |
-| RRF k, weights, pool, per_ref, k, query prefix | within noise | Keep |
+| Raise k from 20 to 30 | Known-item recall 0.86 → 0.89, about +1,000 prompt tokens | Optional |
+| RRF k, weights, pool, per_ref, query prefix | within noise | Keep |
 
 ## 7. Limits
 

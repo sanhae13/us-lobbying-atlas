@@ -59,7 +59,7 @@ def fusion(a):
     }
     res = {n: h.summary(r) for n, r in runs.items()}
     # how the answer budget k changes recall (current settings)
-    res["_recall_by_k"] = {k: h.summary(h.run(D, B, k=k))["known_item_avg"] for k in (5, 10, 20, 30, 50)}
+    res["_recall_by_k"] = {k: h.recall_at_k(h.run(D, B, k=k)) for k in (5, 10, 20, 30, 50)}
     save("fusion", res)
 
 

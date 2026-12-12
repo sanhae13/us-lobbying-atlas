@@ -119,3 +119,9 @@ def summary(res, relmasks=None):
     known = m.drop(index="E_topic")
     s["known_item_avg"] = {c: round(float(known[c].mean()), 3) for c in ("hit@5", "hit@20", "MRR")}
     return s
+
+
+def recall_at_k(res):
+    """Share of known-item questions (A-D, averaged over groups) with a relevant doc anywhere in res."""
+    rows = [(q["set"], float(q["relmask"][r].any())) for q, r in zip(Q, res) if q["set"] != "E_topic"]
+    return round(float(pd.DataFrame(rows, columns=["set", "hit"]).groupby("set").hit.mean().mean()), 3)
