@@ -29,8 +29,8 @@ SETTINGS = [
     ("Max docs per bill / firm-year", "no cap", "per_ref off"),
     ("bge query prefix", "on (current)", CURRENT),
     ("bge query prefix", "off", "no bge query prefix"),
-    ("Bill-number routing (tested fix)", "off (current)", CURRENT),
-    ("Bill-number routing (tested fix)", "on", "current + bill-number routing"),
+    ("Bill-number routing", "off (baseline)", CURRENT),
+    ("Bill-number routing", "on (current app)", "current + bill-number routing"),
 ]
 
 GROUPS = pd.DataFrame([
@@ -63,14 +63,14 @@ def settings_table(fusion: dict) -> pd.DataFrame:
         k = _known(s)
         rows.append({"Parameter": param, "Value tested": value, "Found in top 5": k["hit@5"],
                      "Found in top 20": k["hit@20"], "MRR": k["MRR"], "Topic precision@10": s["E_topic"]["P@10"],
-                     "Top 5 vs current": round(k["hit@5"] - base, 3)})
+                     "Top 5 vs baseline": round(k["hit@5"] - base, 3)})
     return pd.DataFrame(rows)
 
 
 def groups_table(fusion: dict) -> pd.DataFrame:
     rows = []
-    for label, key in [("hybrid (current)", CURRENT), ("dense only", "dense only"), ("BM25 only", "BM25 only"),
-                       ("hybrid + bill-number routing", "current + bill-number routing")]:
+    for label, key in [("hybrid (baseline)", CURRENT), ("dense only", "dense only"), ("BM25 only", "BM25 only"),
+                       ("hybrid + bill-number routing (current app)", "current + bill-number routing")]:
         s = fusion[key]
         rows.append({"Search": label, "A. Bill number": s["A_bill_number"]["hit@5"],
                      "B. Bill, paraphrased": s["B_bill_paraphrase"]["hit@5"],
@@ -123,7 +123,9 @@ def render_eval():
         "differences under about 0.05 are noise.")
     st.dataframe(GROUPS, hide_index=True, use_container_width=True)
 
-    st.markdown("**Search settings** (full index, 110,070 documents; each row changes one setting)")
+    st.markdown("**Search settings** (full index, 110,070 documents). The baseline is hybrid search with "
+                "RRF k=60, equal weights, 200 candidates, 2 docs per source and k=20, without bill-number "
+                "routing; each row changes one setting. The app now runs the baseline plus routing.")
     st.dataframe(settings_table(fusion), hide_index=True, use_container_width=True)
     st.markdown(
         "Hybrid search is the only setting that works for every question group. The RRF constant, the "
@@ -135,7 +137,8 @@ def render_eval():
     st.markdown(
         "Dense search never finds a bill by its number. Bill numbers repeat in every Congress and the "
         "documents do not carry the year, so the right bill ranks first for only 13% of number questions. "
-        "Sending a named bill straight to the top fixes this without changing any other group.")
+        "The app now sends a named bill straight to the top (a year, \"117th Congress\" or \"-117\" picks "
+        "the Congress), which fixes this without changing any other group.")
 
     st.markdown("**How many documents to pass to Claude**")
     st.dataframe(k_table(fusion), hide_index=True)
@@ -164,6 +167,6 @@ def render_eval():
             ("Bills lobbied by more than 8 sample firms", f"{graph['share_bills_with_more_than_8_firms']:.1%}"),
         ], columns=["Measure", "Value"]), hide_index=True)
         st.markdown(
-            "The Graph tab shows the 10 strongest legislators per firm, but most firms have many legislators "
-            "tied at the cut-off, so which ones appear depends on row order. Full write-up: "
-            "`docs/retrieval_eval.md`.")
+            "The Graph tab shows the strongest legislators per firm, and most firms have many legislators "
+            "tied at the cut-off. Ties are now broken by the cosine similarity of the two vectors, then by "
+            "id, so the same firm always shows the same legislators. Full write-up: `docs/retrieval_eval.md`.")

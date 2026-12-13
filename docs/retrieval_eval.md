@@ -109,7 +109,7 @@ What this shows
    Dense search also dilutes the exact match. A small rule (if the question names a bill,
    put that bill first, using a year or "117th" in the question to choose the Congress) moves
    A from 0.68 to 1.00 hit@5 and the known-item average from 0.73 to 0.81 without touching any
-   other group. This is the one change we recommend making.
+   other group. The app now does this (`legmap.rag.route`); the eval harness calls the same function.
 3. **RRF k, pool size, per-source cap and the query prefix barely matter.** All changes are
    within ±0.03, i.e. noise at this sample size. RRF k=20 is marginally better on most groups;
    not worth changing alone.
@@ -180,8 +180,8 @@ expansion to save cost would give up recall for little saving; raising k to 30 c
 The useful finding is the tie. The Graph tab keeps "the strongest 10 legislators" per firm, but
 for 88% of firms many legislators share the same weight at the cut-off, so which of them appear
 is decided by row order, not by anything meaningful. Breaking ties by the cosine similarity
-already stored on the edge (`detail`), then by name, would make the picture deterministic and
-favour members whose bill portfolio is closest to the firm's lobbying. A minimum-weight
+already stored on the edge (`detail`), then by id, makes the picture deterministic and
+favours members whose bill portfolio is closest to the firm's lobbying. A minimum-weight
 threshold is not needed for drawing (the top-10 cap already hides weak links), but a weight ≥2
 filter would remove a third of the pairs if the edges are ever used for statistics.
 
@@ -191,8 +191,8 @@ The 8-firm cap in RAG expansion only bites on 8% of bills, and the total count i
 
 | Change | Effect measured | Status |
 | --- | --- | --- |
-| Route questions that name a bill straight to that bill (year/Congress picks the version) | Known-item hit@5 0.73 → 0.81, bill numbers 0.68 → 1.00 | Recommended; small change in `rag.search` |
-| Tie-break graph neighbours by cosine, then name | Deterministic top-10 for 88% of firms | Recommended; one line in `graph.neighborhood` |
+| Route questions that name a bill straight to that bill (year/Congress picks the version) | Known-item hit@5 0.73 → 0.81, bill numbers 0.68 → 1.00 | **Done**: `rag.route`, used by `rag.search` |
+| Tie-break graph neighbours by cosine, then id | Deterministic top-10 for 88% of firms | **Done**: `graph._strongest`, used by `graph.neighborhood` |
 | Add "Congress 117 (2021-22)" to bill document text | Same goal as routing, but needs an index rebuild | Optional |
 | Switch to e5-small-v2 | Known-item hit@5 0.83 → 0.88 on the subset, all from lobbying questions | Optional; needs a custom fastembed (ONNX) model and an index rebuild |
 | Switch to bge-base / MiniLM | no gain / worse | Keep bge-small |

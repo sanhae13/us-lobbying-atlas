@@ -9,7 +9,6 @@ search settings (defaults = the app, legmap.rag.search)
   k=20        documents passed on to the answer step
 """
 import json
-import re
 import sys
 from pathlib import Path
 
@@ -18,7 +17,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from legmap.rag import _BILL_REF, _bill_token, tokenize  # noqa: E402  same tokenizer as the app
+from legmap.rag import tokenize  # noqa: E402  same tokenizer as the app
 
 CACHE = ROOT / "build" / "rag" / "eval_cache"   # gitignored with build/rag
 docs = pd.read_parquet(ROOT / "build" / "rag" / "docs.parquet")
@@ -71,23 +70,17 @@ def run(D, B, rrf_k=60, wd=1.0, wb=1.0, pool=200, per_ref=2, k=20, group=None):
     return out
 
 
-# ---- tested improvement: a bill number in the question goes straight to that bill
-BILLNUM = docs.ref.where(docs.kind == "bill", "").str.split("-").str[0].to_numpy()
-CONG = pd.to_numeric(docs.ref.where(docs.kind == "bill", "").str.split("-").str[1], errors="coerce").to_numpy()
+# ---- bill-number routing, as shipped in legmap.rag.route (run on this index)
+from legmap import rag  # noqa: E402
+
+rag.index = lambda: rag.Index(docs, None, None)  # route() only needs the documents
+rag._bill_keys.cache_clear()
+ALL = np.ones(len(docs), bool)
 
 
 def route_bills(text):
-    """Documents of bills named in the question; a year (2021) or Congress (117th) narrows the match."""
-    toks = [_bill_token(m) for m in _BILL_REF.finditer(text)]
-    if not toks:
-        return []
-    idx = np.flatnonzero(np.isin(BILLNUM, toks))
-    cong = {(int(y) - 1789) // 2 + 1 for y in re.findall(r"\b(20[12]\d)\b", text)}
-    cong |= {int(c) for c in re.findall(r"\b(11[0-9])(?:th)?\b", text)}
-    if cong:
-        sel = idx[np.isin(CONG[idx], list(cong))]
-        idx = sel if len(sel) else idx
-    return list(idx[np.argsort(-CONG[idx])])
+    """Documents of bills named in the question; a year, "117th Congress" or "-117" narrows the match."""
+    return rag.route(text, ALL)
 
 
 def run_routed(D, B, k=20, **kw):
