@@ -1,7 +1,9 @@
 """Step 3: legislator-year vectors + legislator list.
 
 (Firm vectors are built from LDA filings in step 16.)
-Legislator vector = mean word vector of bills the member sponsored that year.
+Legislator vector = mean word vector of bills the member sponsored or cosponsored that year
+(the 2025 project's definition). These 2025 vectors were replaced by scripts/28 (congress-aware
+bill lookup); this step is kept to document where the originals came from.
 Token lists, raw text and the "general" (1B-word) variant are dropped.
 All-zero vectors (no usable text) are dropped.
 """

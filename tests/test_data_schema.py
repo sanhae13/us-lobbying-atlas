@@ -47,7 +47,7 @@ def test_edges_join():
     assert set(fb.firm_id) <= firms
     assert set(lb.bill_id) <= set(load.bills().bill_id)
     assert set(fl.firm_id) <= firms
-    # bills and sponsors are 115th-117th Congress only (govinfo BILLSTATUS)
+    # bills and sponsors are 115th-118th Congress only (govinfo BILLSTATUS)
     assert set(fl.bioguide_id) <= legs | set(load.edges("legislator_bill_cosponsor").bioguide_id)
     assert fb.bill_id.str.match(BILL_ID).all()
     assert set(fb.bill_id) <= set(load.bills().bill_id)

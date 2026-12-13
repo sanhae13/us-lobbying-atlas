@@ -3,7 +3,7 @@
 Bill numbers. Lobbying descriptions name bills in free text ("H.R. 3266",
 "HR 1644; S 682", "S.J.Res. 10"). extract_bills() turns those into bill ids
 like "hr3266-115", using the Congress in session in the filing year
-(2017-18 -> 115th, 2019-20 -> 116th, 2021-22 -> 117th). A number written
+(2017-18 -> 115th, 2019-20 -> 116th, 2021-22 -> 117th, 2023-24 -> 118th). A number written
 for an earlier Congress is assigned to the current one, so callers should
 keep only ids that exist in the bill list.
 

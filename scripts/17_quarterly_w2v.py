@@ -1,4 +1,4 @@
-"""Step 17: quarterly word embeddings (24 models, 2017Q1-2022Q4).
+"""Step 17: quarterly word embeddings (24 models, 2017Q1-2022Q4; 2023Q1-2024Q4 are trained by scripts/26_models_118.py).
 
   python scripts/17_quarterly_w2v.py --src <original folder> --out .
 
