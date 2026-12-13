@@ -1,4 +1,5 @@
 """Checks for the knowledge-graph tables and legmap.graph."""
+import pandas as pd
 import pytest
 
 from legmap import graph, load
@@ -47,3 +48,9 @@ def test_path():
     p = graph.shortest_path(firm, leg)
     assert p[0] == firm and p[-1] == leg and len(p) >= 3
     assert all(x.startswith("bill:") for x in p[1::2])
+
+
+def test_strongest_breaks_ties_by_cosine():
+    d = pd.DataFrame(dict(other=["leg:B", "leg:A", "leg:C", "bill:x"], weight=[2.0, 2.0, 3.0, 2.0],
+                          detail=["0.10", "0.40", "0.05", "TAX"]))
+    assert list(graph._strongest(d).other) == ["leg:C", "leg:A", "leg:B", "bill:x"]

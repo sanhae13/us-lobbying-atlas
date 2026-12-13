@@ -137,11 +137,61 @@ def _ranks(scores: np.ndarray, mask: np.ndarray, pool: int) -> dict[int, int]:
     return {int(i): r for r, i in enumerate(top, 1)}
 
 
+# ---- bill-number routing: a bill named in the question goes straight to the top.
+# The same number exists in every Congress (H.R. 2420 of the 115th, 116th, 117th) and the documents do not
+# carry the year, so hybrid search alone ranked the right bill first for 13% of such questions
+# (docs/retrieval_eval.md). A year (2021), "117th Congress" or a "-117" suffix picks the Congress.
+_YEAR = re.compile(r"\b(20[0-3]\d)\b")
+_CONGRESS = re.compile(r"\b(1[01]\d)(?:st|nd|rd|th)?\s+congress\b|\bcongress\s+(1[01]\d)\b", re.I)
+_SUFFIX = re.compile(r"\s*-\s*(1[01]\d)\b")
+ROUTE_MAX = 6  # at most this many routed documents, so ordinary results keep most of the k slots
+
+
+def congress_of_year(year: int) -> int:
+    return (year - 1789) // 2 + 1
+
+
+def bill_mentions(q: str) -> tuple[list[str], set[int]]:
+    """Bill-number tokens in q (hr41, s2543) and the Congresses q points to (empty = any)."""
+    toks, cong = [], set()
+    for m in _BILL_REF.finditer(q):
+        toks.append(_bill_token(m))
+        suf = _SUFFIX.match(q, m.end())
+        if suf:
+            cong.add(int(suf.group(1)))
+    cong |= {congress_of_year(int(y)) for y in _YEAR.findall(q)}
+    cong |= {int(a or b) for a, b in _CONGRESS.findall(q)}
+    return list(dict.fromkeys(toks)), cong
+
+
+@lru_cache(maxsize=1)
+def _bill_keys() -> tuple[np.ndarray, np.ndarray]:
+    """Per document: bill-number token ("hr41") and Congress (115), empty / 0 for lobbying docs."""
+    ref = index().docs.ref.where(index().docs.kind == "bill", "")
+    parts = ref.str.rsplit("-", n=1)
+    return parts.str[0].fillna("").to_numpy(), pd.to_numeric(parts.str[1], errors="coerce").fillna(0).astype(int).to_numpy()
+
+
+def route(q: str, mask: np.ndarray) -> list[int]:
+    """Indices of documents of the bills named in q, newest Congress first. A Congress named in q narrows
+    the match when one of the bills exists in it; otherwise every Congress is kept."""
+    toks, cong = bill_mentions(q)
+    if not toks:
+        return []
+    num, cg = _bill_keys()
+    idx = np.flatnonzero(np.isin(num, toks) & mask)
+    if cong and np.isin(cg[idx], list(cong)).any():
+        idx = idx[np.isin(cg[idx], list(cong))]
+    idx = idx[np.argsort(-cg[idx], kind="stable")]
+    return [int(i) for i in idx[:ROUTE_MAX]]
+
+
 def search(q: str, k: int = 20, years: tuple[int, int] | None = None,
            kinds: tuple[str, ...] = ("bill", "lobby"), issue: str | None = None,
            per_ref: int = 2) -> pd.DataFrame:
     """Top-k documents for question q (hybrid dense + BM25, fused by RRF).
-    per_ref caps how many chunks of the same bill or firm come back."""
+    Bills named by number come first (route()); per_ref caps how many chunks of the same
+    bill or firm come back."""
     ix = index()
     docs = ix.docs
     mask = docs.kind.isin(kinds).to_numpy().copy()
@@ -150,15 +200,19 @@ def search(q: str, k: int = 20, years: tuple[int, int] | None = None,
     if issue:
         mask &= ((docs.issue == issue) | (docs.kind == "bill")).to_numpy()
     if not mask.any():
-        return docs.iloc[0:0].assign(score=[], dense_rank=[], bm25_rank=[])
+        return docs.iloc[0:0].assign(score=[], dense_rank=[], bm25_rank=[], routed=[])
     dr = _ranks(ix.dense @ embed_query(q), mask, POOL)
     toks = tokenize(q)
     br = _ranks(np.asarray(ix.bm25.get_scores(toks)), mask, POOL) if toks else {}
     fused = {i: 1 / (RRF_K + dr.get(i, 10**9)) + 1 / (RRF_K + br.get(i, 10**9)) for i in set(dr) | set(br)}
-    order = sorted(fused, key=fused.get, reverse=True)
+    routed = route(q, mask)
+    for i in routed:  # above any fused score (at most 2 / (RRF_K + 1))
+        fused[i] = 1.0
+    order = routed + [i for i in sorted(fused, key=fused.get, reverse=True) if i not in set(routed)]
     out = docs.iloc[order].assign(score=[fused[i] for i in order],
                                   dense_rank=[dr.get(i) for i in order],
-                                  bm25_rank=[br.get(i) for i in order])
+                                  bm25_rank=[br.get(i) for i in order],
+                                  routed=[i in set(routed) for i in order])
     out = out[out.groupby(["kind", "ref", "year"]).cumcount() < per_ref]
     return out.head(k).reset_index(drop=True)
 

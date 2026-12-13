@@ -58,3 +58,27 @@ def test_index_source_from_env(monkeypatch):
     assert rag.index_source() == ("https://example.org/i.zip", "abc")
     with pytest.raises(ValueError):
         rag.download_index("http://example.org/i.zip")
+
+
+def test_bill_mentions_reads_congress():
+    assert rag.bill_mentions("What is H.R. 2420 (2021) about?") == (["hr2420"], {117})
+    assert rag.bill_mentions("hr41-115 and S. 2543 in the 116th Congress") == (["hr41", "s2543"], {115, 116})
+    assert rag.bill_mentions("H.Res. 607") == (["hres607"], set())
+    assert rag.bill_mentions("telehealth in 2020") == ([], {116})
+    assert rag.congress_of_year(2023) == 118
+
+
+def test_route_picks_the_congress(monkeypatch):
+    docs = pd.DataFrame(dict(kind=["bill", "bill", "bill", "lobby"],
+                             ref=["hr2420-115", "hr2420-117", "hr24-117", "F0001"]))
+    monkeypatch.setattr(rag, "index", lambda: rag.Index(docs, None, None))
+    rag._bill_keys.cache_clear()
+    try:
+        mask = docs.kind.eq("bill").to_numpy() | True
+        assert rag.route("What is H.R. 2420 (2021) about?", mask) == [1]
+        assert rag.route("What is H.R. 2420?", mask) == [1, 0]          # every Congress, newest first
+        assert rag.route("H.R. 2420 in 2019", mask) == [1, 0]           # 116th has none: keep all
+        assert rag.route("no bill here", mask) == []
+        assert rag.route("H.R. 2420 (2021)", ~docs.ref.eq("hr2420-117").to_numpy()) == [0]  # filters apply
+    finally:
+        rag._bill_keys.cache_clear()

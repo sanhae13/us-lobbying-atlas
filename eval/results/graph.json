@@ -1,0 +1,24 @@
+{
+ "firm_legislator_pairs": 190929,
+ "share_pairs_weight_ge": {
+  "2": 0.649,
+  "3": 0.441,
+  "5": 0.245
+ },
+ "firms_with_more_than_10_legislators": 594,
+ "share_where_10th_slot_ties_with_5_or_more": 0.882,
+ "median_legislators_tied_at_10th_slot": 13.0,
+ "firm_bill_pairs": 20494,
+ "firms_per_bill": {
+  "count": 5502.0,
+  "mean": 3.7,
+  "std": 10.8,
+  "min": 1.0,
+  "25%": 1.0,
+  "50%": 1.0,
+  "75%": 3.0,
+  "max": 272.0
+ },
+ "share_bills_with_more_than_8_firms": 0.078,
+ "corr_linked_weight_vs_cosine": 0.267
+}

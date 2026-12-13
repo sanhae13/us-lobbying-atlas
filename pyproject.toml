@@ -17,7 +17,7 @@ line-length = 110
 extend-exclude = ["source", "raw", ".venv", "notebooks"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["legmap", "map_tab", "graph_tab", "ask_tab", "analysis_tab"]
+known-first-party = ["legmap", "map_tab", "graph_tab", "ask_tab", "analysis_tab", "eval_section"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I"]
