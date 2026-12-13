@@ -62,7 +62,7 @@ def render_ask():
                        "prebuilt index zip.")
             return
         try:
-            with st.spinner("Downloading the search index (about 90 MB, first visit only)..."):
+            with st.spinner("Downloading the search index (about 125 MB, first visit only)..."):
                 rag.download_index(url, sha)
         except Exception as e:  # noqa: BLE001
             st.error(f"Could not download the search index: {e}")
