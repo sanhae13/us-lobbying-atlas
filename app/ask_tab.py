@@ -69,14 +69,14 @@ def render_ask():
             return
     codes = _issue_codes()
 
-    st.subheader("Ask about bills and lobbying, 2017-2022")
+    st.subheader("Ask about bills and lobbying, 2017-2024")
     st.caption("Answers use only the retrieved bill summaries, lobbying descriptions and graph links, "
                "and cite them as [S#]. The firm sample is about 1,150 companies, not all lobbying.")
 
     with st.form("ask"):
         q = st.text_area("Question", value=st.session_state.get("ask_q", EXAMPLES[0]), height=80)
         c1, c2, c3, c4 = st.columns([2, 2, 2, 2])
-        years = c1.slider("Years", 2017, 2022, (2017, 2022))
+        years = c1.slider("Years", 2017, 2024, (2017, 2024))
         kinds = c2.multiselect("Search in", ["bill", "lobby"], default=["bill", "lobby"],
                                format_func={"bill": "Bill summaries", "lobby": "Lobbying reports"}.get)
         issue = c3.selectbox("Lobbying issue code", [None, *codes], index=None,

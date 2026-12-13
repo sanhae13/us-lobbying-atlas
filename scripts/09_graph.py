@@ -6,8 +6,9 @@
 --legislators points at the public-domain congress-legislators CSVs
 (https://unitedstates.github.io/congress-legislators/, legislators-historical.csv
 and legislators-current.csv). They fill in members who are linked to the
-sample but are not in data/meta/legislators.csv (115th-117th only): mostly
-sponsors of 111th-114th Congress bills that 2017-2022 lobbying reports name.
+sample but are not in data/meta/legislators.csv (115th-118th, voting members only): mostly
+sponsors of 111th-114th Congress bills that 2017-2024 lobbying reports name, and the
+non-voting delegates (left out of the member lists, as in the 2025 project).
 The filled rows are written to data/meta/legislators_other.csv, so later runs
 and CI do not need the download.
 

@@ -27,7 +27,7 @@ NOTE = ("Descriptive analysis. Cosine similarity measures how close two texts ar
 
 NOTEBOOKS = {
     "01_word_shift.ipynb": [
-        ("md", "# 1. How the context of event words changes, 2017-2022\n\n"
+        ("md", "# 1. How the context of event words changes, 2017-2024\n\n"
                "Each year and each quarter has its own Word2Vec space trained on that period's bill texts. "
                "`scripts/18_align.py` rotates every space onto the 2022 space (orthogonal Procrustes on the "
                "5,000 most frequent shared words), so a word's vector can be compared across periods. "
@@ -44,7 +44,7 @@ NOTEBOOKS = {
         ("md", "Nearest words per year (in that year's own space):"),
         ("code", "for w in analysis.WORDS:\n    print('\\n##', w)\n"
                  "    display(analysis.word_shift(w)[['period', 'count', 'cos_prev', 'neighbors']].round(2))"),
-        ("md", "Quarterly spaces show when the change happened. They are trained on 663-3,300 bills each and "
+        ("md", "Quarterly spaces show when the change happened. They are trained on 663-3,601 bills each and "
                "keep only words used 30+ times in the quarter, so rare words (huawei, semiconductor) are mostly "
                "missing there."),
         ("code", "for w in ['pandemic', 'ukraine']:\n    t = analysis.word_shift(w, quarterly=True, k=6)\n"
@@ -73,7 +73,7 @@ NOTEBOOKS = {
                "and the bills named by the most firms each year. The sample is about 1,150 mostly large listed "
                "companies, not all lobbying clients."),
         ("code", SETUP),
-        ("code", "for y0, y1 in [(2017, 2018), (2019, 2020), (2021, 2022)]:\n"
+        ("code", "for y0, y1 in [(2017, 2018), (2019, 2020), (2021, 2022), (2023, 2024)]:\n"
                  "    print(f'\\n## {y0} -> {y1}')\n    display(analysis.issue_change(y0, y1, n=6))"),
         ("code", "for y in load.YEARS:\n    print('\\n##', y)\n"
                  "    display(analysis.top_bills(y, 5)[['bill_id', 'firms', 'mentions', 'title']])"),
@@ -86,7 +86,7 @@ NOTEBOOKS = {
         ("md", "# 4. Party of the linked legislators\n\nMean cosine of firm-legislator links by the legislator's "
                "party, and whether firms whose linked legislators are mostly Republican (or Democratic) have "
                "closer texts. Link counts follow which party sponsors the bills firms name, so they move with "
-               "the House and Senate majority (Republican 2017-2018, split 2019-2020, Democratic 2021-2022).\n\n"
+               "the House and Senate majority (Republican 2017-2018, split 2019-2020, Democratic 2021-2022, split 2023-2024).\n\n"
                + NOTE),
         ("code", SETUP),
         ("code", "par = analysis.proximity_by_party()\ndisplay(par)"),

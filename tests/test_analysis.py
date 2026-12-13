@@ -2,7 +2,7 @@
 import numpy as np
 import pytest
 
-from legmap import align, analysis
+from legmap import align, analysis, load
 
 
 def test_procrustes_recovers_rotation():
@@ -36,7 +36,7 @@ def test_trajectory():
 @pytest.mark.skipif(not align.quarterly_dir().exists(), reason="quarterly embeddings not built")
 def test_quarterly_trajectory():
     t = align.trajectory("pandemic", quarterly=True)
-    assert len(t) == 24 and t["count"].sum() > 0
+    assert len(t) == 4 * len(load.YEARS) and t["count"].sum() > 0
 
 
 def test_analysis_tables():
@@ -49,3 +49,21 @@ def test_analysis_tables():
     par = analysis.proximity_by_party()
     assert {"Democrat", "Republican"} <= set(par.party)
     assert par.mean_cos.between(-1, 1).all()
+
+
+def test_new_years_present():
+    """2023-24 (118th Congress) are in every per-year table and aligned to 2022."""
+    for y in (2023, 2024):
+        assert y in load.YEARS
+        assert (load.firm_vectors()[0].year == y).sum() > 500
+        assert (load.legislator_vectors()[0].year == y).sum() > 500
+        assert (load.connectedness().year == y).sum() > 300
+    rot = align.rotations()
+    assert {"2023", "2024", "2023q1", "2024q4"} <= set(rot)
+    assert np.allclose(rot["2024"].T @ rot["2024"], np.eye(300), atol=1e-4)
+
+
+def test_no_delegates_in_legislator_vectors():
+    """The 2025 member lists left out non-voting delegates; the rebuilt vectors keep that rule."""
+    lv = load.legislator_vectors()[0]
+    assert not {"N000147", "G000582", "P000610"} & set(lv.bioguide_id)

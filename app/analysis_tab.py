@@ -46,7 +46,7 @@ def _word_section():
                  column_config={"cos_prev": st.column_config.NumberColumn(format="%.2f"),
                                 "cos_first": st.column_config.NumberColumn(format="%.2f")})
     if quarterly:
-        st.caption("Quarterly spaces are trained on 663-3,300 bills each; rare words have noisy neighbors.")
+        st.caption("Quarterly spaces are trained on 663-3,601 bills each; rare words have noisy neighbors.")
 
 
 def _industry_section(ind):
@@ -100,7 +100,7 @@ def _party_section(par, share):
 
 
 def render_analysis():
-    st.subheader("Analyses, 2017-2022")
+    st.subheader("Analyses, 2017-2024")
     st.caption("Descriptive only. Cosine similarity measures how close texts are, not contact or influence.")
     ind, iss, par, share = _tables()
     _word_section()

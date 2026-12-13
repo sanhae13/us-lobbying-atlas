@@ -15,7 +15,7 @@ import numpy as np
 import pandas as pd
 import pyarrow.parquet as pq
 
-YEARS = tuple(range(2017, 2023))
+YEARS = tuple(range(2017, 2025))
 DIM = 300
 
 
