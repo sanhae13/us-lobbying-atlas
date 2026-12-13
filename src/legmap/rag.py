@@ -16,7 +16,12 @@ shows steps 1-2 only.
 """
 from __future__ import annotations
 
+import hashlib
+import io
+import os
 import re
+import urllib.request
+import zipfile
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
@@ -30,6 +35,10 @@ EMBED_MODEL = "BAAI/bge-small-en-v1.5"
 QUERY_PREFIX = "Represent this sentence for searching relevant passages: "  # bge retrieval prompt
 RRF_K = 60
 POOL = 200  # candidates taken from each ranking before fusion
+# Prebuilt index (docs.parquet, dense.npy, meta.json) zipped by `scripts/10_rag_index.py --pack`
+# and attached to a GitHub release, so a deployed app does not have to build it. The download
+# URL and its sha256 come from the environment (or Streamlit secrets): LEGMAP_INDEX_URL, LEGMAP_INDEX_SHA256.
+INDEX_ENV = ("LEGMAP_INDEX_URL", "LEGMAP_INDEX_SHA256")
 MODELS = {"Claude Sonnet 5.5": "claude-sonnet-5-5", "Claude Haiku 5.5 (cheaper)": "claude-haiku-5-5"}
 
 
@@ -42,6 +51,28 @@ def rag_dir(root: Path | None = None) -> Path:
 def available() -> bool:
     d = rag_dir()
     return (d / "docs.parquet").exists() and (d / "dense.npy").exists()
+
+
+def index_source() -> tuple[str, str]:
+    """(url, sha256) of the prebuilt index from environment variables; empty strings if not set."""
+    return os.environ.get(INDEX_ENV[0], "").strip(), os.environ.get(INDEX_ENV[1], "").strip().lower()
+
+
+def download_index(url: str, sha256: str = "") -> Path:
+    """Fetch the prebuilt index zip (about 92 MB) into build/rag/."""
+    if not url.startswith("https://"):
+        raise ValueError("index URL must be https")
+    with urllib.request.urlopen(url, timeout=120) as r:  # noqa: S310 (fixed https URL)
+        blob = r.read()
+    if sha256 and hashlib.sha256(blob).hexdigest() != sha256:
+        raise ValueError("downloaded index does not match its checksum")
+    d = rag_dir()
+    d.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(io.BytesIO(blob)) as z:
+        for name in ("docs.parquet", "dense.npy", "meta.json"):
+            (d / name).write_bytes(z.read(name))
+    index.cache_clear()
+    return d
 
 
 # ---- keyword normalisation: "H.R. 41" and "hr41-115" both become the token hr41
@@ -81,12 +112,21 @@ def index() -> Index:
 
 @lru_cache(maxsize=1)
 def _encoder():
-    from sentence_transformers import SentenceTransformer
-    return SentenceTransformer(EMBED_MODEL, device="cpu")
+    """fastembed (ONNX, no torch) when installed, as in the deployed app; else sentence-transformers.
+    Both run the same bge-small weights: query vectors agree to cosine 0.99999."""
+    try:
+        from fastembed import TextEmbedding
+        m = TextEmbedding(EMBED_MODEL)
+        return lambda text: np.asarray(next(iter(m.embed([text]))), dtype=np.float32)
+    except ImportError:
+        from sentence_transformers import SentenceTransformer
+        m = SentenceTransformer(EMBED_MODEL, device="cpu")
+        return lambda text: m.encode([text])[0].astype(np.float32)
 
 
 def embed_query(q: str) -> np.ndarray:
-    return _encoder().encode([QUERY_PREFIX + q], normalize_embeddings=True)[0].astype(np.float32)
+    v = _encoder()(QUERY_PREFIX + q)
+    return v / np.linalg.norm(v)
 
 
 def _ranks(scores: np.ndarray, mask: np.ndarray, pool: int) -> dict[int, int]:

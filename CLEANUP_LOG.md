@@ -57,6 +57,13 @@ LobbyView에서 가져온 기업 목록, 로비 설명문, 기업–법안·기�
 - 결과물: `build/rag/` (gitignore, 101.1MB). 법안 47,985개를 48,795개 조각으로(제목+정책분야+CRS 요약, 1,800자 단위), 로비 설명문 61,275개. `BAAI/bge-small-en-v1.5` 384차원, CPU 32.2분
 - 07_verify는 `build/rag/`를 검사에서 제외(커밋하지 않음)
 
+## M4 분석 (2026-12-11)
+
+- `17_quarterly_w2v`: 원본 분기별 모델 대신 `Data/bill_text`의 분기별 법안(663~3,300개)으로 Word2Vec 24개를 새로 학습. 연도 모델과 같은 설정(skip-gram, 300d, window 10, min_count 5, epochs 5, negative 5, sample 1e-3), seed 42. 분기에 30번 이상 나온 단어만 저장(2,458~5,998개). 합계 약 53MB
+- `18_align`: 연도 6개와 분기 24개를 2022년 연도 공간으로 직교 Procrustes 회전. 공통 빈도 상위 5,000개 단어 기준. 정렬 전 앵커 평균 코사인 약 0.05, 정렬 후 연도 0.61~0.63, 분기 0.58~0.72
+- `19_notebooks`: 분석 4개 노트북 실행(`notebooks/`), 요약은 `docs/analysis.md`, 앱 Analysis 탭
+- 분석 단어: semiconductor, huawei, fentanyl, tariff, ukraine, pandemic. climate, opioid는 맥락이 넓어 뺌. ppp는 2020~21년에만 있어 뺌
+
 ## 검증 (07_verify, LDA 교체 후)
 
 - 공개 대상 83개 파일, 합계 159.7MB. 모든 파일 50MB 미만
@@ -67,7 +74,7 @@ LobbyView에서 가져온 기업 목록, 로비 설명문, 기업–법안·기�
 ## 원본에서 일부러 뺀 것
 
 - `Data/orbis/`, `[Final] IV-zscore_*`, `zscore_*`, `[Final] controls.csv`, `[Final] Analyzing.csv`
-- `[general]` 모델(1B Word 기반, 연도당 약 1.3GB), GoogleNews 벡터, 분기별 모델 24개 (필요하면 추가)
+- `[general]` 모델(1B Word 기반, 연도당 약 1.3GB), GoogleNews 벡터, 원본 분기별 모델 24개 (M4에서 같은 설정으로 새로 학습, 아래 참고)
 - 토큰 목록이 든 대용량 CSV, `[Final] DV-Cosine_firm_politician_year.*`
 - 원본 노트북과 R 코드 (API 키·로컬 경로가 있어 새 스크립트로 대체), GMM 회귀 코드와 결과
 - 논문, 발표자료, 작업 로그, 참고문헌 PDF

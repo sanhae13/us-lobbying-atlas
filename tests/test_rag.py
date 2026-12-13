@@ -50,3 +50,11 @@ def test_search_finds_known_bill():
     assert len(hits) and hits.year.eq(2020).all()
     facts = rag.expand(hits)
     assert {"bill_id", "sponsor", "firms"} <= set(facts.columns)
+
+
+def test_index_source_from_env(monkeypatch):
+    monkeypatch.setenv("LEGMAP_INDEX_URL", " https://example.org/i.zip ")
+    monkeypatch.setenv("LEGMAP_INDEX_SHA256", "ABC")
+    assert rag.index_source() == ("https://example.org/i.zip", "abc")
+    with pytest.raises(ValueError):
+        rag.download_index("http://example.org/i.zip")
