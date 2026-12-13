@@ -62,7 +62,7 @@ def render_ask():
                        "prebuilt index zip.")
             return
         try:
-            with st.spinner("Downloading the search index (about 90 MB, first visit only)..."):
+            with st.spinner("Downloading the search index (about 126 MB, first visit only)..."):
                 rag.download_index(url, sha)
         except Exception as e:  # noqa: BLE001
             st.error(f"Could not download the search index: {e}")
@@ -74,7 +74,8 @@ def render_ask():
                "and cite them as [S#]. The firm sample is about 1,150 companies, not all lobbying.")
 
     with st.form("ask"):
-        q = st.text_area("Question", value=st.session_state.get("ask_q", EXAMPLES[0]), height=80)
+        q = st.text_area("Question", value=st.session_state.get("ask_q", ""), height=80,
+                         placeholder=f"e.g. {EXAMPLES[0]}")
         c1, c2, c3, c4 = st.columns([2, 2, 2, 2])
         years = c1.slider("Years", 2017, 2024, (2017, 2024))
         kinds = c2.multiselect("Search in", ["bill", "lobby"], default=["bill", "lobby"],
