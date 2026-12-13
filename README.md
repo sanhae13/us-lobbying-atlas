@@ -15,6 +15,8 @@ embedded outputs are published here; see `DATA_SOURCES.md`.
 | Path | Rows | What it is |
 | --- | --- | --- |
 | `data/embeddings/w2v_bill_{2017..2022}.parquet` | 13-19k words each | Word2Vec (skip-gram, 300d, window 10, min_count 5) trained on that year's bill texts. `word`, `count`, `vector` |
+| `data/embeddings/quarterly/w2v_bill_{year}q{1..4}.parquet` | 2.5-6k words each | 24 quarterly Word2Vec models trained here with the same settings (`scripts/17`); words used 30+ times in the quarter |
+| `data/embeddings/alignment.npz` | 30 | Orthogonal 300x300 rotations mapping each year and quarter onto the 2022 space (`scripts/18`, `legmap.align`) |
 | `data/vectors/firm_year.parquet` | 4,593 | Firm-year vector: mean word vector (that year's bill model) of the firm's LDA lobbying descriptions and issue-code names |
 | `data/vectors/legislator_year.parquet` | 3,261 | Legislator-year vector: mean word vector of bills they sponsored |
 | `data/vectors/bill.parquet` | 40,071 | Bill vector: mean word vector of the bill text (H.R. and S. bills) |
@@ -56,14 +58,16 @@ pip install -r requirements.txt
 streamlit run app/streamlit_app.py
 ```
 
-Status (M3): the **Issue map** tab shows each year's bills, firms and legislators on one 2D map
+the **Issue map** tab shows each year's bills, firms and legislators on one 2D map
 (colour by type, policy area, industry or party; click or search an item to list its nearest
 bills, firms and legislators by 300-d cosine). The **Graph** tab draws the links around any
 firm, legislator, bill, issue code or policy area (one or two steps, filtered by year and link
 type; click a node to re-center), lists the most similar items by text, and finds the shortest
 chain between two firms or legislators through lobbied and sponsored bills. The **Ask** tab
 answers questions from bill summaries, lobbying descriptions and graph links, citing each
-source as [S#] (see below). The **Words** and **Data** tabs also work.
+source as [S#] (see below). The **Words** tab lists a word's nearest words in a year or quarter.
+The **Analysis** tab shows four descriptive analyses (event words over time, proximity by
+industry, issues lobbied on, party of linked legislators); see `docs/analysis.md` and `notebooks/`.
 
 Map coordinates are prebuilt in `build/map_coords.parquet`. To rebuild them:
 `pip install umap-learn` then `python scripts/08_map_coords.py --out .`. Bills are laid out with
@@ -91,6 +95,10 @@ reads a key from `.env`, environment variables or a local login, and the key is 
 Without a key the tab shows the sources only. A question costs roughly $0.03 with
 Claude Sonnet 5.5 or $0.002 with Claude Haiku 5.5.
 
+Instead of building it, you can point the app at a prebuilt index zip with the environment
+variables `LEGMAP_INDEX_URL` and `LEGMAP_INDEX_SHA256`; it is downloaded on first use. With
+`fastembed` installed the app embeds queries without PyTorch. See `docs/DEPLOY.md`.
+
 Tests: `pip install -r requirements-dev.txt; pytest`.
 
 ## Rebuild
@@ -106,6 +114,9 @@ python scripts/15_bills_govinfo.py --out .            # bills, sponsors, cospons
 python scripts/13_lda_links.py --out .                # bill numbers in lobbying text, firm-bill links
 python scripts/14_sec_sic.py --out .                  # SEC CIK/SIC; needs SEC_USER_AGENT="name email" in .env
 python scripts/16_lda_vectors.py --src <original folder> --out .   # firm vectors, firm-legislator links, cosine
+python scripts/17_quarterly_w2v.py --src <original folder> --out .   # 24 quarterly models (about 4 min)
+python scripts/18_align.py --out .                    # Procrustes rotations
+python scripts/19_notebooks.py                        # run notebooks/ (requirements-dev.txt)
 python scripts/07_verify.py --src <original folder> --out .
 ```
 

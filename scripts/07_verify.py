@@ -28,7 +28,7 @@ orbis_cols = {"zscore", "altscore", "ebit", "total_asset", "bvdid", "gvkey", "wo
 
 skip = {"private_patterns.txt", "PRIVATE_NOTES.md", ".env"}
 files = [p for p in out.rglob("*") if p.is_file() and ".git" not in p.parts
-         and not {"source", ".venv", "raw", ".ruff_cache", ".pytest_cache", "__pycache__", "rag"} & set(p.relative_to(out).parts) and p.name not in skip]
+         and not {"source", ".venv", "raw", ".ruff_cache", ".pytest_cache", "__pycache__", "rag", "dist"} & set(p.relative_to(out).parts) and p.name not in skip]
 total = 0
 for p in files:
     mb = size_mb(p); total += mb
@@ -40,7 +40,7 @@ for p in files:
             if str(t.schema.field(c).type) in ("string", "large_string"):
                 for v in t.column(c).to_pylist():
                     if v and rx.search(v): fail.append(f"pattern in {p}:{c}: {rx.search(v).group(0)}"); break
-    elif p.suffix in (".csv", ".md", ".py", ".txt", ".json", ".jsonl", ".gitignore", ""):
+    elif p.suffix in (".csv", ".md", ".py", ".txt", ".json", ".jsonl", ".ipynb", ".toml", ".yml", ".gitignore", ""):
         txt = p.read_text(encoding="utf-8", errors="ignore")
         if p.suffix == ".csv" and orbis_cols & set(txt.split("\n", 1)[0].split(",")):
             fail.append(f"orbis column in {p}")

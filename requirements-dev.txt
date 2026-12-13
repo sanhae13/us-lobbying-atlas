@@ -5,3 +5,8 @@ ruff>=0.6
 gensim>=4.3
 openpyxl
 umap-learn>=0.6   # step 08 only (map coordinates)
+# step 19 only (analysis notebooks)
+nbformat
+nbclient
+ipykernel
+matplotlib
