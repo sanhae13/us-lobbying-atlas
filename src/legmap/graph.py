@@ -79,13 +79,23 @@ def _aggregate(d: pd.DataFrame) -> pd.DataFrame:
     return g.drop(columns=["y0", "y1"])
 
 
+def _strongest(d: pd.DataFrame) -> pd.DataFrame:
+    """Strongest first: weight, then the cosine stored on firm-legislator links, then node id.
+    Most firms have many legislators tied on weight at the per_kind cut-off (88% tie among 5+ at the
+    10th place), so without the tie-break row order decided who was shown."""
+    cos = pd.to_numeric(d.detail, errors="coerce").fillna(-2.0)
+    return (d.assign(_cos=cos).sort_values(["weight", "_cos", "other"], ascending=[False, False, True],
+                                           kind="stable").drop(columns="_cos"))
+
+
 def neighborhood(center: str, depth: int = 1, years: tuple[int, int] | None = None,
                  per_kind: int = 12, max_nodes: int = 150, rels: tuple[str, ...] | None = None):
     """Nodes and edges within `depth` steps of `center`.
 
     At each step every frontier node keeps at most `per_kind` neighbors of each kind,
-    strongest first. The second step only expands firms, legislators and bills, so a
-    policy area or issue code never pulls in thousands of bills.
+    strongest first (ties broken by vector cosine, then id, so the result is deterministic).
+    The second step only expands firms, legislators and bills, so a policy area or issue code
+    never pulls in thousands of bills.
     Returns (nodes frame with a `hop` column, edges frame src/dst/rel/weight/years/detail).
     """
     seen = {center: 0}
@@ -99,7 +109,7 @@ def neighborhood(center: str, depth: int = 1, years: tuple[int, int] | None = No
             d = _aggregate(incident(n, years, rels))
             if d.empty:
                 continue
-            d = d.sort_values("weight", ascending=False).groupby("other_kind", group_keys=False).head(per_kind)
+            d = _strongest(d).groupby("other_kind", group_keys=False).head(per_kind)
             for r in d.itertuples(index=False):
                 if r.other not in seen:
                     if len(seen) >= max_nodes:
