@@ -101,7 +101,7 @@ def render_graph(year: int):
 
     o1, o2, o3, o4 = st.columns([1, 2, 1, 3])
     depth = o1.radio("Steps", [1, 2], horizontal=True, key="graph_depth")
-    years = o2.slider("Years", 2017, 2022, (2017, 2022), key="graph_years")
+    years = o2.slider("Years", 2017, 2024, (2017, 2024), key="graph_years")
     per_kind = o3.number_input("Per type", 3, 30, 10, key="graph_per_kind",
                                help="Strongest links kept per type at each step")
     rels = tuple(o4.multiselect("Links", list(graph.REL_LABEL), default=["lobbied", "sponsored", "issue", "linked"],

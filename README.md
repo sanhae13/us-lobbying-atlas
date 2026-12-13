@@ -1,9 +1,9 @@
-# US Lobbying Atlas (2017-2022)
+# US Lobbying Atlas (2017-2024)
 
 [한국어](README.ko.md)
 
 Word-embedding issue map, knowledge graph and retrieval data built from U.S. bill texts
-(115th-117th Congress) and corporate lobbying disclosures. Firms, legislators and bills
+(115th-118th Congress) and corporate lobbying disclosures. Firms, legislators and bills
 are placed in the same yearly word-vector space, so you can see which policy issues a
 firm's lobbying sits close to, and which legislators it is tied to.
 
@@ -14,28 +14,28 @@ embedded outputs are published here; see `DATA_SOURCES.md`.
 
 | Path | Rows | What it is |
 | --- | --- | --- |
-| `data/embeddings/w2v_bill_{2017..2022}.parquet` | 13-19k words each | Word2Vec (skip-gram, 300d, window 10, min_count 5) trained on that year's bill texts. `word`, `count`, `vector` |
-| `data/embeddings/quarterly/w2v_bill_{year}q{1..4}.parquet` | 2.5-6k words each | 24 quarterly Word2Vec models trained here with the same settings (`scripts/17`); words used 30+ times in the quarter |
-| `data/embeddings/alignment.npz` | 30 | Orthogonal 300x300 rotations mapping each year and quarter onto the 2022 space (`scripts/18`, `legmap.align`) |
-| `data/vectors/firm_year.parquet` | 4,593 | Firm-year vector: mean word vector (that year's bill model) of the firm's LDA lobbying descriptions and issue-code names |
-| `data/vectors/legislator_year.parquet` | 3,261 | Legislator-year vector: mean word vector of bills they sponsored |
-| `data/vectors/bill.parquet` | 40,071 | Bill vector: mean word vector of the bill text (H.R. and S. bills) |
+| `data/embeddings/w2v_bill_{2017..2024}.parquet` | 13-19k words each | Word2Vec (skip-gram, 300d, window 10, min_count 5) trained on that year's bill texts (2017-22 from the 2025 project, 2023-24 trained here by `scripts/26` with the same settings). `word`, `count`, `vector` |
+| `data/embeddings/quarterly/w2v_bill_{year}q{1..4}.parquet` | 2.5-6k words each | 32 quarterly Word2Vec models trained here with the same settings (`scripts/17`, `scripts/26`); words used 30+ times in the quarter |
+| `data/embeddings/alignment.npz` | 40 | Orthogonal 300x300 rotations mapping each year and quarter onto the 2022 space (`scripts/18`, `scripts/26`, `legmap.align`) |
+| `data/vectors/firm_year.parquet` | 6,132 | Firm-year vector: mean word vector (that year's bill model) of the firm's LDA lobbying descriptions and issue-code names |
+| `data/vectors/legislator_year.parquet` | 4,349 | Legislator-year vector: mean word vector of the H.R./S. bills they sponsored or cosponsored that year (voting members; `scripts/28`, see `docs/analysis.md` on the 2025 bill-lookup fix) |
+| `data/vectors/bill.parquet` | 56,269 | Bill vector: mean word vector of the bill text (H.R. and S. bills) |
 | `data/meta/firms.csv` | 1,156 | Firms: `firm_id` (our id), name, filings, years. LDA client records grouped by name (`scripts/12`) |
 | `data/meta/firm_sec.csv` | 1,156 | SEC EDGAR match per firm: CIK, ticker, SIC code (1,032 matched, 980 with SIC) |
-| `data/meta/legislators.csv` | 1,718 | Members by Congress: bioguide id, name, party, state, chamber |
-| `data/meta/bills.parquet` | 47,985 | Bills and resolutions of the 115th-117th Congress (govinfo BILLSTATUS): title, policy area, latest action, sponsor, CRS summary |
+| `data/meta/legislators.csv` | 2,266 | Voting members by Congress (115th-118th): bioguide id, name, party, state, chamber |
+| `data/meta/bills.parquet` | 67,300 | Bills and resolutions of the 115th-118th Congress (govinfo BILLSTATUS): title, policy area, latest action, sponsor, CRS summary |
 | `data/meta/issue_codes.csv` | 79 | LDA general issue codes |
-| `data/lda/filings.parquet` | 46,798 | LDA filings of these firms, 2017-2022: registrant, client, period, amount (no lobbyist names) |
-| `data/lda/activities.parquet` | 119,753 | One row per lobbying activity: issue code and description |
-| `data/lda/activity_bills.csv` | 103,668 | Bill numbers found in activity descriptions (`legmap.lda.extract_bills`) |
-| `data/lda/client_firm.csv`, `filing_firm.csv` | 3,585 / 46,798 | LDA client record → `firm_id` (with the grouping rule), filing → `firm_id` |
-| `data/text/lobbying_issues.parquet` | 61,275 | Lobbying descriptions per firm-year-issue code, de-duplicated (for RAG) |
-| `data/graph/edges_firm_bill.csv` | 27,248 | firm → bill (lobbied on), with issue codes |
-| `data/graph/edges_legislator_bill.csv` | 47,974 | legislator → bill (sponsored) |
-| `data/graph/edges_legislator_bill_cosponsor.csv` | 601,506 | legislator → bill (cosponsored, withdrawn ones removed) |
-| `data/graph/edges_firm_legislator.csv` | 427,495 | firm — legislator in a year, `n_bills` = bills the firm lobbied on that the member sponsored or cosponsored |
-| `data/analysis/firm_legislator_cosine.parquet` | 427,495 | the same edges with cosine similarity of the two vectors |
-| `data/analysis/firm_year_connectedness.csv` | 2,505 | firm-year average and bill-weighted average similarity to connected legislators |
+| `data/lda/filings.parquet` | 66,210 | LDA filings of these firms, 2017-2024: registrant, client, period, amount (no lobbyist names) |
+| `data/lda/activities.parquet` | 164,250 | One row per lobbying activity: issue code and description |
+| `data/lda/activity_bills.csv` | 134,587 | Bill numbers found in activity descriptions (`legmap.lda.extract_bills`) |
+| `data/lda/client_firm.csv`, `filing_firm.csv` | 4,198 / 66,210 | LDA client record → `firm_id` (with the grouping rule), filing → `firm_id` |
+| `data/text/lobbying_issues.parquet` | 81,336 | Lobbying descriptions per firm-year-issue code, de-duplicated (for RAG) |
+| `data/graph/edges_firm_bill.csv` | 35,273 | firm → bill (lobbied on), with issue codes |
+| `data/graph/edges_legislator_bill.csv` | 67,289 | legislator → bill (sponsored) |
+| `data/graph/edges_legislator_bill_cosponsor.csv` | 807,442 | legislator → bill (cosponsored, withdrawn ones removed) |
+| `data/graph/edges_firm_legislator.csv` | 521,697 | firm — legislator in a year, `n_bills` = bills the firm lobbied on that the member sponsored or cosponsored |
+| `data/analysis/firm_legislator_cosine.parquet` | 521,697 | the same edges with cosine similarity of the two vectors |
+| `data/analysis/firm_year_connectedness.csv` | 3,331 | firm-year average and bill-weighted average similarity to connected legislators |
 
 Vectors are stored as `fixed_size_list<float16>[300]`. Vectors live in yearly spaces:
 compare a firm, legislator and bill only within the same year.
@@ -77,16 +77,16 @@ The knowledge graph is prebuilt in `build/graph/` (`nodes.parquet`, `edges.parqu
 `python scripts/09_graph.py --out . --legislators raw/congress_legislators`, after downloading
 `legislators-current.csv` and `legislators-historical.csv` from
 [unitedstates/congress-legislators](https://github.com/unitedstates/congress-legislators) into that folder.
-They fill in 150 sponsors and cosponsors who are missing from `data/meta/legislators.csv`
+They fill in 151 sponsors, cosponsors and non-voting delegates who are missing from `data/meta/legislators.csv`
 (written to `data/meta/legislators_other.csv`).
-The **Ask** tab needs a local search index (about 100 MB, not in git):
+The **Ask** tab needs a local search index (about 140 MB, not in git):
 
 ```
 pip install -r requirements-rag.txt
 python scripts/10_rag_index.py --out .     # 30-60 min on a laptop CPU, no API calls
 ```
 
-It embeds about 110,000 documents (bill title + CRS summary, split into chunks; lobbying
+It embeds about 150,000 documents (bill title + CRS summary, split into chunks; lobbying
 issue descriptions) with `BAAI/bge-small-en-v1.5` and searches them two ways, by meaning
 (cosine of embeddings) and by keyword (BM25), merging the two rankings with reciprocal rank
 fusion. For the bills it finds, it adds the sponsor and the lobbying firms from the graph.
@@ -118,6 +118,23 @@ python scripts/17_quarterly_w2v.py --src <original folder> --out .   # 24 quarte
 python scripts/18_align.py --out .                    # Procrustes rotations
 python scripts/19_notebooks.py                        # run notebooks/ (requirements-dev.txt)
 python scripts/07_verify.py --src <original folder> --out .
+```
+
+2023-2024 (118th Congress) are added by steps 20-29 from public downloads kept in the
+git-ignored `source/118/` folder:
+
+```
+python scripts/20_fetch_118.py --root .               # govinfo BILLS/BILLSTATUS/BILLSUM, SEC list, congress-legislators
+python scripts/21_lda_fetch_years.py --root . --years 2023 2024   # LDA.gov filings (about 9 h anonymous)
+python scripts/22_match_firms_118.py --root .         # 2023-24 filings of the existing firms
+python scripts/23_tokenize_bills.py --zips "source/118/govinfo/BILLS-118-*.zip" \
+  --billstatus source/118/govinfo/BILLSTATUS-118-hr.zip source/118/govinfo/BILLSTATUS-118-s.zip \
+  --years 2023,2024 --out source/118/tokens_118.parquet   # the 2025 tokenizer (checked by step 24)
+python scripts/25_link_118.py                          # lobbying text, bill references, sponsors, firm-legislator links
+python scripts/26_models_118.py                        # 2023-24 yearly + quarterly Word2Vec, rotations onto 2022
+python scripts/27_vectors_118.py                       # firm, legislator, bill vectors, cosine, connectedness
+python scripts/28_legislators_corrected.py             # 2017-22 legislator vectors with the congress-aware bill lookup
+python scripts/29_merge_118.py --out .                 # write all of it into data/
 ```
 
 `CLEANUP_LOG.md` records what each step read, wrote and dropped.

@@ -1,4 +1,4 @@
-"""US Lobbying Atlas: explore 2017-2022 bills, lobbying firms and legislators.
+"""US Lobbying Atlas: explore 2017-2024 bills, lobbying firms and legislators.
 
 Run:  streamlit run app/streamlit_app.py
 """
@@ -32,11 +32,11 @@ with st.sidebar:
     st.markdown("### About")
     st.markdown(
         "**US Lobbying Atlas** places U.S. bills, corporate lobbying clients and members of Congress "
-        "in the same word-vector space, one space per year, for **2017-2022** "
-        "(115th-117th Congress).\n\n"
+        "in the same word-vector space, one space per year, for **2017-2024** "
+        "(115th-118th Congress).\n\n"
         "Bills, firms and legislators are each the average of the word vectors of their text: the "
         "bill text, the firm's lobbying descriptions in LDA reports, and the bills the member "
-        "sponsored. A firm is linked to a bill when its lobbying report names the bill, and to a "
+        "sponsored or cosponsored that year. A firm is linked to a bill when its lobbying report names the bill, and to a "
         "legislator when that member sponsored or cosponsored such a bill. Similarity is the "
         "cosine of the two vectors.")
     st.markdown(
@@ -48,7 +48,7 @@ with st.sidebar:
         "effects.</div>", unsafe_allow_html=True)
 
 st.title("US Lobbying Atlas")
-st.caption(f"U.S. bills (115th-117th Congress) and corporate lobbying, 2017-2022, "
+st.caption(f"U.S. bills (115th-118th Congress) and corporate lobbying, 2017-2024, "
            f"placed in yearly word-vector spaces. Showing **{year}**; open the ☰ menu at the top "
            "left to change the year and read how links are made.")
 
@@ -72,7 +72,7 @@ with tab_words:
     quarters = align.quarterly_dir().exists()
     c0, c1, c2 = st.columns([1, 2, 1])
     q = c0.selectbox("Quarter", ["Whole year", "Q1", "Q2", "Q3", "Q4"] if quarters else ["Whole year"],
-                     help="Quarterly spaces are trained on one quarter's bills (663-3,300 each), so rare "
+                     help="Quarterly spaces are trained on one quarter's bills (663-3,601 each), so rare "
                           "words have noisier neighbors than in the yearly space.")
     period = str(year) if q == "Whole year" else f"{year}q{q[1]}"
     label = str(year) if q == "Whole year" else f"{year} {q}"

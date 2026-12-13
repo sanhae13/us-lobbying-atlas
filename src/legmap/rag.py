@@ -246,8 +246,8 @@ def expand(hits: pd.DataFrame, years: tuple[int, int] | None = None, max_firms: 
 
 # ---- generation
 
-SYSTEM = """You answer questions about U.S. bills (115th-117th Congress) and corporate lobbying \
-reports filed in 2017-2022, using only the numbered sources given to you.
+SYSTEM = """You answer questions about U.S. bills (115th-118th Congress) and corporate lobbying \
+reports filed in 2017-2024, using only the numbered sources given to you.
 
 Rules:
 - Use only facts stated in the sources. If they do not answer the question, say so plainly.

@@ -1,0 +1,633 @@
+{
+ "current (RRF k=60, 1:1, pool 200, per_ref 2, k 20)": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.425,
+   "hit@10": 0.675,
+   "hit@20": 0.75,
+   "MRR": 0.169
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.822,
+   "hit@20": 0.933,
+   "MRR": 0.666
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.32,
+   "hit@5": 0.48,
+   "hit@10": 0.6,
+   "hit@20": 0.72,
+   "MRR": 0.409
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 0.95,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.86
+  },
+  "E_topic": {
+   "P@10": 0.568,
+   "P@20": 0.543
+  },
+  "known_item_avg": {
+   "hit@5": 0.642,
+   "hit@20": 0.851,
+   "MRR": 0.526
+  }
+ },
+ "dense only": {
+  "A_bill_number": {
+   "hit@1": 0.0,
+   "hit@5": 0.0,
+   "hit@10": 0.0,
+   "hit@20": 0.0,
+   "MRR": 0.0
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.533,
+   "hit@5": 0.8,
+   "hit@10": 0.889,
+   "hit@20": 0.956,
+   "MRR": 0.654
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.2,
+   "hit@5": 0.36,
+   "hit@10": 0.44,
+   "hit@20": 0.6,
+   "MRR": 0.276
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.575,
+   "hit@5": 0.8,
+   "hit@10": 0.875,
+   "hit@20": 0.95,
+   "MRR": 0.686
+  },
+  "E_topic": {
+   "P@10": 0.686,
+   "P@20": 0.648
+  },
+  "known_item_avg": {
+   "hit@5": 0.49,
+   "hit@20": 0.626,
+   "MRR": 0.404
+  }
+ },
+ "BM25 only": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.675,
+   "hit@10": 0.75,
+   "hit@20": 0.775,
+   "MRR": 0.288
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.422,
+   "hit@5": 0.578,
+   "hit@10": 0.644,
+   "hit@20": 0.733,
+   "MRR": 0.494
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.28,
+   "hit@5": 0.52,
+   "hit@10": 0.6,
+   "hit@20": 0.68,
+   "MRR": 0.379
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.9,
+   "hit@5": 0.95,
+   "hit@10": 0.975,
+   "hit@20": 0.975,
+   "MRR": 0.913
+  },
+  "E_topic": {
+   "P@10": 0.445,
+   "P@20": 0.402
+  },
+  "known_item_avg": {
+   "hit@5": 0.681,
+   "hit@20": 0.791,
+   "MRR": 0.518
+  }
+ },
+ "no bge query prefix": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.45,
+   "hit@10": 0.675,
+   "hit@20": 0.725,
+   "MRR": 0.175
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.689,
+   "hit@10": 0.844,
+   "hit@20": 0.933,
+   "MRR": 0.66
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.28,
+   "hit@5": 0.4,
+   "hit@10": 0.6,
+   "hit@20": 0.64,
+   "MRR": 0.369
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.775,
+   "hit@5": 0.95,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.842
+  },
+  "E_topic": {
+   "P@10": 0.564,
+   "P@20": 0.543
+  },
+  "known_item_avg": {
+   "hit@5": 0.622,
+   "hit@20": 0.825,
+   "MRR": 0.512
+  }
+ },
+ "RRF k=5": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.475,
+   "hit@10": 0.675,
+   "hit@20": 0.75,
+   "MRR": 0.171
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.578,
+   "hit@5": 0.778,
+   "hit@10": 0.867,
+   "hit@20": 0.956,
+   "MRR": 0.671
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.36,
+   "hit@5": 0.52,
+   "hit@10": 0.6,
+   "hit@20": 0.68,
+   "MRR": 0.451
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 0.975,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.875
+  },
+  "E_topic": {
+   "P@10": 0.564,
+   "P@20": 0.564
+  },
+  "known_item_avg": {
+   "hit@5": 0.687,
+   "hit@20": 0.846,
+   "MRR": 0.542
+  }
+ },
+ "RRF k=20": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.475,
+   "hit@10": 0.675,
+   "hit@20": 0.75,
+   "MRR": 0.171
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.867,
+   "hit@20": 0.933,
+   "MRR": 0.672
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.36,
+   "hit@5": 0.52,
+   "hit@10": 0.64,
+   "hit@20": 0.68,
+   "MRR": 0.441
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.775,
+   "hit@5": 0.95,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.852
+  },
+  "E_topic": {
+   "P@10": 0.582,
+   "P@20": 0.57
+  },
+  "known_item_avg": {
+   "hit@5": 0.664,
+   "hit@20": 0.841,
+   "MRR": 0.534
+  }
+ },
+ "RRF k=120": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.4,
+   "hit@10": 0.675,
+   "hit@20": 0.75,
+   "MRR": 0.166
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.689,
+   "hit@10": 0.822,
+   "hit@20": 0.911,
+   "MRR": 0.662
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.32,
+   "hit@5": 0.48,
+   "hit@10": 0.56,
+   "hit@20": 0.64,
+   "MRR": 0.398
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 0.95,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.86
+  },
+  "E_topic": {
+   "P@10": 0.573,
+   "P@20": 0.523
+  },
+  "known_item_avg": {
+   "hit@5": 0.63,
+   "hit@20": 0.825,
+   "MRR": 0.522
+  }
+ },
+ "weights dense:BM25 = 2:1": {
+  "A_bill_number": {
+   "hit@1": 0.0,
+   "hit@5": 0.0,
+   "hit@10": 0.0,
+   "hit@20": 0.0,
+   "MRR": 0.0
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.578,
+   "hit@5": 0.8,
+   "hit@10": 0.889,
+   "hit@20": 0.933,
+   "MRR": 0.667
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.28,
+   "hit@5": 0.52,
+   "hit@10": 0.56,
+   "hit@20": 0.6,
+   "MRR": 0.382
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.775,
+   "hit@5": 0.925,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.833
+  },
+  "E_topic": {
+   "P@10": 0.645,
+   "P@20": 0.614
+  },
+  "known_item_avg": {
+   "hit@5": 0.561,
+   "hit@20": 0.633,
+   "MRR": 0.471
+  }
+ },
+ "weights dense:BM25 = 1:2": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.675,
+   "hit@10": 0.75,
+   "hit@20": 0.775,
+   "MRR": 0.288
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.511,
+   "hit@5": 0.689,
+   "hit@10": 0.756,
+   "hit@20": 0.867,
+   "MRR": 0.595
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.36,
+   "hit@5": 0.48,
+   "hit@10": 0.6,
+   "hit@20": 0.64,
+   "MRR": 0.426
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 0.95,
+   "hit@10": 0.975,
+   "hit@20": 0.975,
+   "MRR": 0.865
+  },
+  "E_topic": {
+   "P@10": 0.518,
+   "P@20": 0.466
+  },
+  "known_item_avg": {
+   "hit@5": 0.698,
+   "hit@20": 0.814,
+   "MRR": 0.544
+  }
+ },
+ "pool 50": {
+  "A_bill_number": {
+   "hit@1": 0.0,
+   "hit@5": 0.45,
+   "hit@10": 0.675,
+   "hit@20": 0.75,
+   "MRR": 0.162
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.8,
+   "hit@20": 0.933,
+   "MRR": 0.664
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.32,
+   "hit@5": 0.48,
+   "hit@10": 0.6,
+   "hit@20": 0.64,
+   "MRR": 0.404
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 0.95,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.86
+  },
+  "E_topic": {
+   "P@10": 0.591,
+   "P@20": 0.57
+  },
+  "known_item_avg": {
+   "hit@5": 0.648,
+   "hit@20": 0.831,
+   "MRR": 0.523
+  }
+ },
+ "pool 1000": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.4,
+   "hit@10": 0.675,
+   "hit@20": 0.725,
+   "MRR": 0.161
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.844,
+   "hit@20": 0.933,
+   "MRR": 0.666
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.32,
+   "hit@5": 0.48,
+   "hit@10": 0.6,
+   "hit@20": 0.68,
+   "MRR": 0.408
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.775,
+   "hit@5": 0.95,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.848
+  },
+  "E_topic": {
+   "P@10": 0.568,
+   "P@20": 0.548
+  },
+  "known_item_avg": {
+   "hit@5": 0.635,
+   "hit@20": 0.835,
+   "MRR": 0.521
+  }
+ },
+ "per_ref 1": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.45,
+   "hit@10": 0.675,
+   "hit@20": 0.75,
+   "MRR": 0.17
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.844,
+   "hit@20": 0.933,
+   "MRR": 0.666
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.32,
+   "hit@5": 0.56,
+   "hit@10": 0.56,
+   "hit@20": 0.72,
+   "MRR": 0.402
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 1.0,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.87
+  },
+  "E_topic": {
+   "P@10": 0.564,
+   "P@20": 0.536
+  },
+  "known_item_avg": {
+   "hit@5": 0.68,
+   "hit@20": 0.851,
+   "MRR": 0.527
+  }
+ },
+ "per_ref 3": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.425,
+   "hit@10": 0.675,
+   "hit@20": 0.725,
+   "MRR": 0.168
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.822,
+   "hit@20": 0.933,
+   "MRR": 0.666
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.32,
+   "hit@5": 0.48,
+   "hit@10": 0.6,
+   "hit@20": 0.6,
+   "MRR": 0.401
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 0.925,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.856
+  },
+  "E_topic": {
+   "P@10": 0.564,
+   "P@20": 0.552
+  },
+  "known_item_avg": {
+   "hit@5": 0.635,
+   "hit@20": 0.815,
+   "MRR": 0.523
+  }
+ },
+ "per_ref off": {
+  "A_bill_number": {
+   "hit@1": 0.025,
+   "hit@5": 0.425,
+   "hit@10": 0.675,
+   "hit@20": 0.725,
+   "MRR": 0.168
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.822,
+   "hit@20": 0.933,
+   "MRR": 0.666
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.32,
+   "hit@5": 0.48,
+   "hit@10": 0.64,
+   "hit@20": 0.64,
+   "MRR": 0.406
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 0.925,
+   "hit@10": 0.975,
+   "hit@20": 1.0,
+   "MRR": 0.855
+  },
+  "E_topic": {
+   "P@10": 0.564,
+   "P@20": 0.566
+  },
+  "known_item_avg": {
+   "hit@5": 0.635,
+   "hit@20": 0.825,
+   "MRR": 0.523
+  }
+ },
+ "current + bill-number routing": {
+  "A_bill_number": {
+   "hit@1": 1.0,
+   "hit@5": 1.0,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 1.0
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.822,
+   "hit@20": 0.933,
+   "MRR": 0.666
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.32,
+   "hit@5": 0.48,
+   "hit@10": 0.6,
+   "hit@20": 0.72,
+   "MRR": 0.409
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.8,
+   "hit@5": 0.95,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.86
+  },
+  "E_topic": {
+   "P@10": 0.568,
+   "P@20": 0.543
+  },
+  "known_item_avg": {
+   "hit@5": 0.785,
+   "hit@20": 0.913,
+   "MRR": 0.733
+  }
+ },
+ "RRF k=20 + bill-number routing": {
+  "A_bill_number": {
+   "hit@1": 1.0,
+   "hit@5": 1.0,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 1.0
+  },
+  "B_bill_paraphrase": {
+   "hit@1": 0.6,
+   "hit@5": 0.711,
+   "hit@10": 0.867,
+   "hit@20": 0.933,
+   "MRR": 0.672
+  },
+  "C_lobby_paraphrase": {
+   "hit@1": 0.36,
+   "hit@5": 0.52,
+   "hit@10": 0.64,
+   "hit@20": 0.68,
+   "MRR": 0.441
+  },
+  "D_firm_year_issue": {
+   "hit@1": 0.775,
+   "hit@5": 0.95,
+   "hit@10": 1.0,
+   "hit@20": 1.0,
+   "MRR": 0.852
+  },
+  "E_topic": {
+   "P@10": 0.582,
+   "P@20": 0.57
+  },
+  "known_item_avg": {
+   "hit@5": 0.795,
+   "hit@20": 0.903,
+   "MRR": 0.741
+  }
+ },
+ "_recall_by_k": {
+  "5": 0.642,
+  "10": 0.774,
+  "20": 0.851,
+  "30": 0.866,
+  "50": 0.884
+ }
+}

@@ -3,6 +3,7 @@
   pip install -r requirements-rag.txt
   python scripts/10_rag_index.py --out .            # about 30-60 min on a laptop CPU
   python scripts/10_rag_index.py --out . --limit 2000   # quick test build
+  python scripts/10_rag_index.py --out . --pack --version v2   # dist/rag-index-v2.zip for a release
 
 Documents
   bill    title + policy area + CRS summary. Summaries longer than CHUNK_CHARS
@@ -92,12 +93,12 @@ def lobby_docs() -> pd.DataFrame:
         firm=d.firm, bill_ids=d.bill_ids.fillna(""), text=text))
 
 
-def pack(root: Path):
+def pack(root: Path, version: str):
     import hashlib
     import zipfile
     src, dist = rag_dir(root), root / "dist"
     dist.mkdir(exist_ok=True)
-    z = dist / "rag-index-v1.zip"
+    z = dist / f"rag-index-{version}.zip"
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for name in ("docs.parquet", "dense.npy", "meta.json"):
             zf.write(src / name, name)
@@ -111,9 +112,10 @@ def main():
     ap.add_argument("--batch", type=int, default=64)
     ap.add_argument("--pack", action="store_true",
                     help="only zip the built index into dist/ for a GitHub release and print its sha256")
+    ap.add_argument("--version", default="v2", help="release name for --pack: dist/rag-index-<version>.zip")
     a = ap.parse_args()
     if a.pack:
-        return pack(a.out)
+        return pack(a.out, a.version)
     t0 = time.time()
 
     bills, lobby = bill_docs(), lobby_docs()

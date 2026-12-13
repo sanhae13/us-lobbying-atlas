@@ -6,7 +6,7 @@
 4. proximity_by_party       proximity of firms to Democratic vs Republican legislators linked to them
 
 Everything here is descriptive. Proximity is the cosine between a firm's lobbying
-text and the bills a legislator sponsored; it is not evidence of contact or influence.
+text and the bills a legislator sponsored or cosponsored; it is not evidence of contact or influence.
 """
 from __future__ import annotations
 
