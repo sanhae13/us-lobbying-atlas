@@ -97,3 +97,4 @@
 {"time": "2026-12-13 17:53:35", "step": "09_graph", "nodes": {"bill": 67300, "firm": 1156, "legislator": 974, "issue": 79, "area": 33}, "edges": {"linked": 521697, "sponsored": 67289, "area": 67087, "lobbied": 35273, "issue": 26205}, "dropped_malformed_bill_ids": {}, "edges_without_node": 0, "legislators_filled": 151, "legislators_still_missing": 0, "size_mb": 4.58, "seconds": 2.6}
 {"step": "10_rag_index", "time": "2026-12-13 18:25:42", "model": "BAAI/bge-small-en-v1.5", "bill_chunks": 68115, "bills": 67300, "lobbying_docs": 81336, "dim": 384, "limit": 0, "minutes": 37.3, "mb": 133.0}
 {"time": "2026-12-13 18:27:35", "step": "07_verify", "files": 142, "total_mb": 301.0, "result": "passed"}
+{"time": "2026-12-13 22:37:57", "step": "07_verify", "files": 157, "total_mb": 301.1, "result": "passed"}

@@ -151,6 +151,26 @@ each other, not with 3.1.
 - Topical precision (E) is flat across models (0.48-0.51): the fusion with BM25, not the model,
   decides it.
 
+### 3.3 Index v2 (2017-2024)
+
+Index v2 adds the 118th Congress: 67,300 bills → 68,115 chunks, 81,336 lobbying documents.
+The same 172 questions, app settings, raw numbers in `eval/results/fusion_v2.json`
+(`fusion.json` stays the v1 record):
+
+| | v1 | v2 |
+| --- | --- | --- |
+| A. bill number, hit@5, fusion only | 0.675 | 0.425 |
+| A. bill number, hit@5, with routing (as shipped) | 1.000 | 1.000 |
+| B. bill paraphrase, MRR | 0.632 | 0.666 |
+| C. lobbying paraphrase, hit@20 | 0.72 | 0.72 |
+| D. firm-year-issue, MRR | 0.875 | 0.860 |
+| E. topic, P@10 | 0.609 | 0.568 |
+| known-item average, hit@20, with routing | 0.913 | 0.913 |
+
+Without routing, bill-number questions drop because the 118th Congress reuses numbers
+(H.R. 2420 exists in 2021 and 2023); routing on the year in the question removes the drop.
+The question set has no 2023-2024 questions yet.
+
 ## 4. Prompt size: k and graph expansion
 
 Approximate tokens of the prompt sent to Claude (system prompt + sources, 4 characters ≈ 1 token),
