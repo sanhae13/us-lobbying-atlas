@@ -280,18 +280,35 @@ def prompt(question: str, srcs: list[dict]) -> str:
 
 
 _CITE = re.compile(r"\[S(\d+)\]")
-_SENT = re.compile(r"(?<=[.!?])\s+|\n+")
+# A sentence ends at . ! ? followed by a space and a capital letter, quote, bracket or bold marker, unless the
+# word before the stop is an abbreviation: "Sen. Moran", "H.R. 1" and "(S. 2691)" are one sentence, not three.
+# A citation written after the stop ("... Act. [S3]") stays with its sentence because "[" does not start one.
+_SENT_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z\"'“(*])")
+_ABBREV = re.compile(r"(?:\b(?:H\.R|S|Sen|Rep|Res|Con|J|Inc|Corp|Co|Ltd|L\.L\.C|Jr|Sr|Dr|Mr|Ms|Mrs|St|No|Nos|Pub|"
+                     r"U\.S|U\.S\.A|vs|e\.g|i\.e|etc|Gov|Dept|Sec|Art|Fig)|\b[A-Z])\.$")
+_MARKDOWN = re.compile(r"\*\*|__|^\s*(?:[-*+]|\d+[.)]|#+)\s+")
+
+
+def sentences(text: str) -> list[str]:
+    """Split an answer into sentences, one list item or line at a time, without markdown markers."""
+    out = []
+    for line in text.splitlines():
+        line = _MARKDOWN.sub("", line).strip()
+        parts: list[str] = []
+        for p in _SENT_END.split(line):
+            if parts and _ABBREV.search(parts[-1]):
+                parts[-1] += " " + p
+            else:
+                parts.append(p)
+        out += [p.strip() for p in parts if p.strip()]
+    return out
 
 
 def check_citations(text: str, n_sources: int) -> dict:
     """Citation check: unknown source numbers and sentences without any citation."""
     cited = {int(m) for m in _CITE.findall(text)}
     unknown = sorted(c for c in cited if not 1 <= c <= n_sources)
-    uncited = []
-    for s in _SENT.split(text):
-        s = s.strip(" -*#\t")
-        if len(s) > 40 and not _CITE.search(s) and not s.endswith(":"):
-            uncited.append(s)
+    uncited = [s for s in sentences(text) if len(s) > 40 and not _CITE.search(s) and not s.endswith(":")]
     return dict(cited=sorted(cited - set(unknown)), unknown=unknown, uncited=uncited)
 
 
