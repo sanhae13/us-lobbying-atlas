@@ -186,6 +186,60 @@ def route(q: str, mask: np.ndarray) -> list[int]:
     return [int(i) for i in idx[:ROUTE_MAX]]
 
 
+# ---- firm routing: a firm named in the question gets its own documents.
+# Without it a firm with dozens of reports a year (AbbVie filed 58 in 2019) was represented by the two that
+# ranked best overall, and the answer could claim the firm never named a bill that its other reports do name.
+FIRM_MAX = 8  # at most this many documents of named firms, picked by the usual hybrid score
+_SUFFIX_WORDS = frozenset("inc incorporated corp corporation co company companies llc lp plc ltd limited holdings "
+                          "holding group the and of services sa nv ag de".split())
+# One-word firm names that are also everyday words or members' surnames ("Southern border", "Rep. Kelly"):
+# these firms are found by their longer name only.
+_AMBIGUOUS = frozenset("apache ball bed block bowman carrier delta enact fox global harrison ignite kelly kirby lindsay "
+                       "liquidity marcus mosaic news oasis orion post premier republic rev sleep southern stem stride "
+                       "triumph universal williams".split())
+
+
+def _firm_key(name: str) -> str:
+    """'ABBVIE INC.' -> 'abbvie', 'THE BOEING COMPANY' -> 'boeing', 'JOHNSON & JOHNSON SERVICES INC' ->
+    'johnson & johnson'. Text in brackets ('(FORMERLY ...)') and after a comma is dropped."""
+    name = re.sub(r"\(.*?\)|,.*$", " ", name.lower())
+    words = [w for w in re.findall(r"[a-z0-9&'.-]+", name)]
+    while words and words[-1].strip(".") in _SUFFIX_WORDS:
+        words.pop()
+    while words and words[0] == "the":
+        words.pop(0)
+    return " ".join(words).strip(" .")
+
+
+@lru_cache(maxsize=1)
+def _firm_keys() -> dict[str, str]:
+    """Matching key -> firm name as stored on the documents. Keys shorter than 3 letters are left out."""
+    names = index().docs.firm.dropna().unique()
+    keys = {}
+    for n in names:
+        k = _firm_key(n)
+        if len(k.replace(" ", "")) >= 3 and k not in _AMBIGUOUS:
+            keys.setdefault(k, n)
+    return keys
+
+
+def firm_mentions(q: str) -> list[str]:
+    """Firm names (as stored) that q names. A one-word name must be written with a capital letter
+    ("Visa", "Target"), so ordinary words do not match; longer names match in any case."""
+    out = []
+    low = q.lower()
+    for key, name in _firm_keys().items():
+        m = re.search(r"(?<![a-z0-9])" + re.escape(key) + r"(?![a-z0-9])", low)
+        if not m:
+            continue
+        if " " not in key and not q[m.start()].isupper():
+            continue
+        out.append(name)
+    # "Johnson & Johnson" also contains "Johnson": keep only names not inside a longer match
+    keys = {n: _firm_key(n) for n in out}
+    return [n for n in out if not any(keys[n] != keys[o] and keys[n] in keys[o] for o in out)]
+
+
 def search(q: str, k: int = 20, years: tuple[int, int] | None = None,
            kinds: tuple[str, ...] = ("bill", "lobby"), issue: str | None = None,
            per_ref: int = 2) -> pd.DataFrame:
@@ -201,11 +255,22 @@ def search(q: str, k: int = 20, years: tuple[int, int] | None = None,
         mask &= ((docs.issue == issue) | (docs.kind == "bill")).to_numpy()
     if not mask.any():
         return docs.iloc[0:0].assign(score=[], dense_rank=[], bm25_rank=[], routed=[])
-    dr = _ranks(ix.dense @ embed_query(q), mask, POOL)
+    qv = embed_query(q)
+    dr = _ranks(ix.dense @ qv, mask, POOL)
     toks = tokenize(q)
     br = _ranks(np.asarray(ix.bm25.get_scores(toks)), mask, POOL) if toks else {}
     fused = {i: 1 / (RRF_K + dr.get(i, 10**9)) + 1 / (RRF_K + br.get(i, 10**9)) for i in set(dr) | set(br)}
     routed = route(q, mask)
+    firms = firm_mentions(q)
+    if firms:
+        fmask = mask & docs.firm.isin(firms).to_numpy()
+        asked = {y for y in map(int, _YEAR.findall(q)) if 2000 <= y <= 2100}
+        if asked and (fmask & docs.year.isin(asked).to_numpy()).any():
+            fmask &= docs.year.isin(asked).to_numpy()  # "AbbVie ... in 2019": that year's reports
+        fdr = _ranks(ix.dense @ qv, fmask, FIRM_MAX * 4)
+        fbr = _ranks(np.asarray(ix.bm25.get_scores(toks)), fmask, FIRM_MAX * 4) if toks else {}
+        ffused = {i: 1 / (RRF_K + fdr.get(i, 10**9)) + 1 / (RRF_K + fbr.get(i, 10**9)) for i in set(fdr) | set(fbr)}
+        routed += [i for i in sorted(ffused, key=ffused.get, reverse=True) if i not in set(routed)][:FIRM_MAX]
     for i in routed:  # above any fused score (at most 2 / (RRF_K + 1))
         fused[i] = 1.0
     order = routed + [i for i in sorted(fused, key=fused.get, reverse=True) if i not in set(routed)]
@@ -213,7 +278,8 @@ def search(q: str, k: int = 20, years: tuple[int, int] | None = None,
                                   dense_rank=[dr.get(i) for i in order],
                                   bm25_rank=[br.get(i) for i in order],
                                   routed=[i in set(routed) for i in order])
-    out = out[out.groupby(["kind", "ref", "year"]).cumcount() < per_ref]
+    # per_ref caps chunks of one bill or firm per year; routed documents (named bills, named firms) are exempt
+    out = out[out.routed | (out.groupby(["kind", "ref", "year"]).cumcount() < per_ref)]
     return out.head(k).reset_index(drop=True)
 
 
@@ -255,6 +321,8 @@ Rules:
 - Name bills by their id as written in the sources (for example hr41-115).
 - The sources are a sample: about 1,150 firms (mostly large listed companies), not all lobbying. Do not describe totals as \
 complete counts.
+- The sources are the top search results, not every document. When something is not in them, say the sources shown do \
+not mention it; never conclude that it does not exist or that a firm did not lobby on it.
 - Answer in the language of the question. Be concise: a short paragraph or a few bullets."""
 
 
@@ -310,6 +378,36 @@ def check_citations(text: str, n_sources: int) -> dict:
     unknown = sorted(c for c in cited if not 1 <= c <= n_sources)
     uncited = [s for s in sentences(text) if len(s) > 40 and not _CITE.search(s) and not s.endswith(":")]
     return dict(cited=sorted(cited - set(unknown)), unknown=unknown, uncited=uncited)
+
+
+# ---- non-English questions: the encoder (bge-small) and BM25 only know English, so a Korean question found
+# unrelated documents. With a key, Haiku rewrites the question as an English search query first; the answer
+# is still written from the original question, in its language.
+TRANSLATE_MODEL = "claude-haiku-5-5"
+_NON_LATIN = re.compile(r"[^\x00-\x7f\u00c0-\u024f\u2000-\u206f]")
+
+
+def needs_translation(q: str) -> bool:
+    """True when a fifth or more of the letters are outside the Latin script (Korean, Chinese, ...)."""
+    letters = [c for c in q if c.isalpha()]
+    return bool(letters) and sum(bool(_NON_LATIN.match(c)) for c in letters) / len(letters) >= 0.2
+
+
+def english_query(question: str, api_key: str) -> dict:
+    """English search query for a non-English question, written by Haiku with the user's key.
+    Returns the query and token usage."""
+    if not api_key:
+        raise ValueError("an API key is required")
+    import anthropic
+    client = anthropic.Anthropic(api_key=api_key)
+    resp = client.messages.create(
+        model=TRANSLATE_MODEL, max_tokens=1000, output_config={"effort": "low"},
+        system="Rewrite the question as one short English search query for U.S. bill summaries and corporate "
+               "lobbying reports. Keep bill numbers, names, years and Congress numbers. Reply with the query only.",
+        messages=[{"role": "user", "content": question}])
+    text = " ".join(b.text for b in resp.content if b.type == "text").strip().strip('"')
+    return dict(query=text or question, input_tokens=resp.usage.input_tokens,
+                output_tokens=resp.usage.output_tokens)
 
 
 def answer(question: str, srcs: list[dict], api_key: str, model: str = "claude-sonnet-5-5") -> dict:

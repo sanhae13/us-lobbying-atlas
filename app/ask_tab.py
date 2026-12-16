@@ -12,7 +12,8 @@ import streamlit as st
 
 from legmap import load, rag
 
-PRICE = {"claude-sonnet-5-5": (2.0, 10.0), "claude-haiku-5-5": (0.10, 0.50)}  # $ per 1M tokens in/out
+PRICE = {"claude-sonnet-5-5": (2.0, 10.0), "claude-sonnet-5": (2.0, 10.0),  # Sonnet 5: refusal fallback
+         "claude-haiku-5-5": (0.10, 0.50)}  # $ per 1M tokens in/out
 EXAMPLES = [
     "Which firms lobbied on telehealth bills in 2020?",
     "What did pharmaceutical companies lobby for on drug pricing in 2019?",
@@ -97,11 +98,19 @@ def render_ask():
 
     if go and q.strip() and kinds:
         _warm()
+        sq, tr = q, None
+        if key and rag.needs_translation(q):
+            try:
+                with st.spinner("Translating the question for search..."):
+                    tr = rag.english_query(q, api_key=key.strip())
+                sq = tr["query"]
+            except Exception:  # noqa: BLE001 (search with the original words instead)
+                tr = None
         with st.spinner("Searching..."):
-            hits = rag.search(q, k=20, years=years, kinds=tuple(kinds), issue=issue)
+            hits = rag.search(sq, k=20, years=years, kinds=tuple(kinds), issue=issue)
             facts = rag.expand(hits, years=years)
             srcs = rag.sources(hits, facts)
-        res = dict(q=q, hits=hits, facts=facts, srcs=srcs, answer=None, error=None)
+        res = dict(q=q, sq=sq, tr=tr, hits=hits, facts=facts, srcs=srcs, answer=None, error=None)
         if not key:
             res["error"] = "Showing sources only. Enter your Claude API key above to get a written answer."
         elif srcs:
@@ -116,6 +125,11 @@ def render_ask():
     if not res:
         return
     srcs = res["srcs"]
+    if res.get("tr"):
+        st.caption(f"Searched in English as: “{res['sq']}”")
+    elif rag.needs_translation(res["q"]):
+        st.info("Search works in English. Ask in English, or enter your API key to have the question "
+                "translated for the search.")
     if not srcs:
         st.info("Nothing matched. Try a wider year range or other words.")
         return
@@ -133,6 +147,9 @@ def render_ask():
                     st.markdown("- " + re.sub(r"([\\`*_{}\[\]()#+\-.!|>~<])", r"\\\1", s))
         pin, pout = PRICE.get(a["model"], (0, 0))
         cost = (a["input_tokens"] * pin + a["output_tokens"] * pout) / 1e6
+        if res.get("tr"):  # the Haiku call that translated the question
+            tin, tout = PRICE[rag.TRANSLATE_MODEL]
+            cost += (res["tr"]["input_tokens"] * tin + res["tr"]["output_tokens"] * tout) / 1e6
         st.caption(f"{a['model']} · {a['input_tokens']:,} input + {a['output_tokens']:,} output tokens "
                    f"· about ${cost:.3f} · cited {len(chk['cited'])} of {len(srcs)} sources")
     elif res["error"]:
