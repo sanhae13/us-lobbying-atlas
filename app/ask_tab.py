@@ -74,8 +74,9 @@ def render_ask():
                "and cite them as [S#]. The firm sample is about 1,150 companies, not all lobbying.")
 
     with st.form("ask"):
-        q = st.text_area("Question", value=st.session_state.get("ask_q", ""), height=80,
-                         placeholder=f"e.g. {EXAMPLES[0]}")
+        # A key, not value=: a widget whose value= changes between runs is a new widget, so after the
+        # first answer the next edit was thrown away and the previous question asked again.
+        q = st.text_area("Question", key="ask_q", height=80, placeholder=f"e.g. {EXAMPLES[0]}")
         c1, c2, c3, c4 = st.columns([2, 2, 2, 2])
         years = c1.slider("Years", 2017, 2024, (2017, 2024))
         kinds = c2.multiselect("Search in", ["bill", "lobby"], default=["bill", "lobby"],
@@ -92,7 +93,6 @@ def render_ask():
             st.markdown(f"- {e}")
 
     if go and q.strip() and kinds:
-        st.session_state.ask_q = q
         _warm()
         with st.spinner("Searching..."):
             hits = rag.search(q, k=20, years=years, kinds=tuple(kinds), issue=issue)
