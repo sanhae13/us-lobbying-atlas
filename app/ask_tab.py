@@ -87,6 +87,9 @@ def render_ask():
         key = st.text_input("Your Claude API key (to write an answer)", type="password",
                             help="Get one at platform.claude.com. It is used for this request only, "
                                  "is not saved, and is billed to your account. Leave empty to see sources only.")
+        st.caption("Your key is sent only to the Claude API, through this app's server, to write this answer. "
+                   "It is not saved, logged or shown anywhere and is kept only while this browser tab is open. "
+                   "[See the code](https://github.com/sanhae13/us-lobbying-atlas/blob/main/app/ask_tab.py)")
         go = st.form_submit_button("Ask", type="primary")
     with st.expander("Example questions"):
         for e in EXAMPLES:
@@ -126,8 +129,8 @@ def render_ask():
             st.warning(f"Cites sources that do not exist: {', '.join(f'S{c}' for c in chk['unknown'])}")
         if chk["uncited"]:
             with st.expander(f"{len(chk['uncited'])} sentence(s) without a citation, check these"):
-                for s in chk["uncited"]:
-                    st.markdown(f"- {s}")
+                for s in chk["uncited"]:  # escaped, or "2691) and ..." renders as a numbered list
+                    st.markdown("- " + re.sub(r"([\\`*_{}\[\]()#+\-.!|>~<])", r"\\\1", s))
         pin, pout = PRICE.get(a["model"], (0, 0))
         cost = (a["input_tokens"] * pin + a["output_tokens"] * pout) / 1e6
         st.caption(f"{a['model']} · {a['input_tokens']:,} input + {a['output_tokens']:,} output tokens "

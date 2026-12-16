@@ -82,3 +82,19 @@ def test_route_picks_the_congress(monkeypatch):
         assert rag.route("H.R. 2420 (2021)", ~docs.ref.eq("hr2420-117").to_numpy()) == [0]  # filters apply
     finally:
         rag._bill_keys.cache_clear()
+
+
+def test_citation_check_keeps_abbreviations_in_one_sentence():
+    # Pasted from a real answer: the old splitter cut after "Sen.", "H.R." and "(S." and flagged the pieces.
+    text = ("**AI bills from the 118th Congress named in the sources:**\n"
+            "- s3205-118, Federal Artificial Intelligence Risk Management Act of 2023 (Sen. Moran) [S22]\n"
+            "- Boeing monitored tax reform issues, including H.R. 1 [S11].\n"
+            "These include the National AI Commission Act (H.R. 4223), the AI Labeling Act (S. 2691) and the "
+            "AI Leadership to Enable Accountable Deployment Act (S. 2293) [S18].\n"
+            "- **Travere Therapeutics**: its reports list H.R. 7078 and H.R. 7663 [S8][S12].\n"
+            "Donald J. Trump is named in one resolution summary as the winner. [S10]\n"
+            "This sentence has no citation at all and is long enough to be flagged. Short one.")
+    chk = rag.check_citations(text, n_sources=30)
+    assert chk["unknown"] == []
+    assert chk["uncited"] == ["This sentence has no citation at all and is long enough to be flagged."]
+    assert "Sen. Moran" in rag.sentences(text)[1]
