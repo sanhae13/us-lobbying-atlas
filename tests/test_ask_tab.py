@@ -32,6 +32,11 @@ def _app():
         return dict(text=f"Answer to {q} [S1].", model=model, stop_reason="end_turn",
                     input_tokens=10, output_tokens=5)
     rag.answer = answer
+    rag.english_query = lambda q, api_key: dict(query="tariffs on Chinese imports 2018", input_tokens=50,
+                                                 output_tokens=10)
+    searched = st.session_state.setdefault("searched", [])
+    search = rag.search
+    rag.search = lambda q, **kw: (searched.append(q), search(q, **kw))[1]
     ask_tab.render_ask()
 
 
@@ -45,7 +50,7 @@ def restore_modules():
     import ask_tab
     from legmap import load, rag
     saved = [(m, n, getattr(m, n)) for m, names in [
-        (rag, ["available", "search", "expand", "answer"]), (ask_tab, ["_warm", "_issue_codes"]),
+        (rag, ["available", "search", "expand", "answer", "english_query"]), (ask_tab, ["_warm", "_issue_codes"]),
         (load, ["bill_url"])] for n in names]
     yield
     for m, n, f in saved:
@@ -61,3 +66,14 @@ def test_each_edit_asks_the_new_question(restore_modules):
         at.run()
         assert at.text_area[0].value == q
     assert at.session_state["asked"] == ["first question", "second question", "third question"]
+
+
+def test_non_english_question_is_searched_in_english(restore_modules):
+    at = AppTest.from_function(_app, default_timeout=30).run()
+    at.text_input[0].input("sk-test")
+    at.text_area[0].input("2018년 중국산 수입품 관세와 관련해 어떤 기업들이 로비했나요?")
+    at.button[0].click()
+    at.run()
+    assert at.session_state["searched"] == ["tariffs on Chinese imports 2018"]
+    assert at.session_state["asked"] == ["2018년 중국산 수입품 관세와 관련해 어떤 기업들이 로비했나요?"]
+    assert any("Searched in English as" in c.value for c in at.caption)

@@ -98,3 +98,26 @@ def test_citation_check_keeps_abbreviations_in_one_sentence():
     assert chk["unknown"] == []
     assert chk["uncited"] == ["This sentence has no citation at all and is long enough to be flagged."]
     assert "Sen. Moran" in rag.sentences(text)[1]
+
+
+def test_firm_key_drops_legal_suffixes():
+    assert rag._firm_key("ABBVIE INC.") == "abbvie"
+    assert rag._firm_key("THE BOEING COMPANY") == "boeing"
+    assert rag._firm_key("JOHNSON & JOHNSON SERVICES INC") == "johnson & johnson"
+    assert rag._firm_key("PALO ALTO NETWORKS, INC.") == "palo alto networks"
+    assert rag._firm_key("INTUIT, INC. AND AFFILIATES (FORMERLY INTUIT, INC.)") == "intuit"
+
+
+def test_needs_translation():
+    assert rag.needs_translation("2018년 중국산 수입품 관세와 관련해 어떤 기업들이 로비했나요?")
+    assert rag.needs_translation("H.R. 3에 로비한 기업은?")
+    assert not rag.needs_translation("Which firms lobbied on tariffs on Chinese imports in 2018?")
+    assert not rag.needs_translation("Did Nestlé or L'Oréal lobby on café tariffs?")
+
+
+@pytest.mark.skipif(not rag.available(), reason="needs the built index")
+def test_firm_mentions():
+    assert rag.firm_mentions("What did AbbVie lobby for on drug pricing in 2019?") == ["ABBVIE INC."]
+    assert rag.firm_mentions("Which firms lobbied on telehealth bills in 2020?") == []
+    assert rag.firm_mentions("Did johnson & johnson lobby on telehealth?") == ["JOHNSON & JOHNSON SERVICES INC"]
+    assert rag.firm_mentions("Bills on the Southern border sponsored by Rep. Kelly") == []
