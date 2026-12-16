@@ -89,8 +89,7 @@ def render_ask():
                             help="Get one at platform.claude.com. It is used for this request only, "
                                  "is not saved, and is billed to your account. Leave empty to see sources only.")
         st.caption("Your key is sent only to the Claude API, through this app's server, to write this answer. "
-                   "It is not saved, logged or shown anywhere and is kept only while this browser tab is open. "
-                   "[See the code](https://github.com/sanhae13/us-lobbying-atlas/blob/main/app/ask_tab.py)")
+                   "It is not saved, logged or shown anywhere and is kept only while this browser tab is open.")
         go = st.form_submit_button("Ask", type="primary")
     with st.expander("Example questions"):
         for e in EXAMPLES:
