@@ -7,7 +7,7 @@ Word-embedding issue map, knowledge graph and retrieval data built from U.S. bil
 are placed in the same yearly word-vector space, so you can see which policy issues a
 firm's lobbying sits close to, and which legislators it is tied to.
 
-Derived from a 2025 course project ("Lobbying for Connection"). Only processed,
+Derived from an individual study conducted in 2025 . Only processed,
 embedded outputs are published here; see `DATA_SOURCES.md`.
 
 ## Data
