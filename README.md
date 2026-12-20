@@ -1,44 +1,143 @@
 # US Lobbying Atlas (2017-2024)
 
-[한국어](README.ko.md)
+**[Open the live app](https://us-lobbying-atlas.streamlit.app/)** · [한국어](README.ko.md)
 
-Word-embedding issue map, knowledge graph and retrieval data built from U.S. bill texts
-(115th-118th Congress) and corporate lobbying disclosures. Firms, legislators and bills
-are placed in the same yearly word-vector space, so you can see which policy issues a
-firm's lobbying sits close to, and which legislators it is tied to.
+Which policy issues does a company's lobbying sit close to, and which members of Congress
+work on the same bills? This atlas puts **U.S. bills, lobbying firms and legislators on one
+map per year** (2017-2024, 115th-118th Congress) and links them in a knowledge graph, so you
+can browse those questions instead of reading thousands of filings.
 
-Derived from an individual study conducted in 2025 . Only processed,
-embedded outputs are published here; see `DATA_SOURCES.md`.
+Everything is built from public records: bill texts and bill status from govinfo, lobbying
+disclosures from LDA.gov, member lists from Congress, and industry codes from SEC EDGAR.
+
+## What it does
+
+### Issue map: where a firm's lobbying sits among that year's bills
+
+![Issue map, 2020, coloured by policy area, with Boeing selected](docs/screenshots/issue_map.jpg)
+
+Each dot is a bill, a firm or a legislator, placed by the words in its text. Bills on the same
+topic cluster together (health in blue, taxation in red, defense in orange above). Pick any
+firm, legislator or bill and the map marks its nearest neighbors and lists the closest bills,
+firms and legislators. In 2020, Boeing's lobbying text sits next to the defense authorization
+act and Indo-Pacific security bills, and its nearest firms are Textron, Lockheed Martin and
+Huntington Ingalls.
+
+### Knowledge graph: who is connected to whom, through which bills
+
+![Graph centered on Boeing: bills lobbied on, issue codes and linked legislators](docs/screenshots/graph.jpg)
+
+Center the graph on a firm, legislator, bill, issue code or policy area to see its links:
+bills a firm lobbied on, the issue codes it reported, members who sponsored those bills, and
+the bills each member sponsored. Expand one or two steps, filter by year and link type, click
+a node to move to it, or find the shortest chain between two firms or legislators.
+
+### Other tabs
+
+| Tab | What you can do |
+| --- | --- |
+| **Words** | See a word's nearest words in a year or a quarter, e.g. how *pandemic* moves from *influenza, ebola* to *covid* in 2020 |
+| **Ask** | Ask a question in plain English; the app finds bill summaries, lobbying descriptions and graph links and answers with numbered sources. Without an API key it shows the sources only |
+| **Analysis** | Four short analyses: how event words change, text proximity by industry, issues firms lobbied on each year, party of linked legislators ([summary](docs/analysis.md)) |
+| **Data** | Counts of what is in the data, how links are made, and how well the Ask search finds the right sources |
+
+## What you can learn from it
+
+- **What a company lobbied on, and when.** For example, firms piling onto the CARES Act in
+  2020 (234 sample firms named it) or the Inflation Reduction Act in 2022.
+- **Which legislators work on the same bills a firm lobbies on**, and how close their bill
+  texts are to the firm's lobbying text.
+- **Which firms lobby alike.** Firms near each other on the map write about the same issues,
+  often within one industry.
+- **How the language of Congress shifts with events**: *ukraine* goes from *crimea, minsk* to
+  *invasion, unprovoked* in 2022; *semiconductor* picks up *reshoring, chips* in 2020.
+- **Where issues moved year to year**: trade and tariffs in 2018, appropriations, health and
+  disaster relief in 2020.
+
+> **What the links do not mean.** A link or a high similarity is not evidence of contact,
+> coordination or influence between a firm and a legislator. It shows that their texts deal
+> with the same bills and words. The firm sample (1,156 mostly listed companies) is not all
+> lobbying clients.
+
+## How it works
+
+1. **Word vectors per year.** A Word2Vec model (300 dimensions) is trained on each year's bill
+   texts, plus one per quarter.
+2. **One vector per item.** A bill is the average word vector of its text; a firm, the average
+   of its lobbying descriptions that year; a legislator, the average of the bills they
+   sponsored or cosponsored that year. Similarity is the cosine of two vectors.
+3. **Links.** A firm is linked to a bill when its lobbying report names the bill, and to a
+   legislator when that member sponsored or cosponsored such a bill.
+4. **Map and search.** Bills are laid out in 2D with UMAP; firms and legislators sit at the
+   centre of their 10 most similar bills. The Ask tab searches about 150,000 bill-summary and
+   lobbying passages by meaning and by keyword, then asks Claude to answer from them.
+
+Each year has its own space, so compare items only within the same year.
+
+## Run the app
+
+The quickest way is the [live app](https://us-lobbying-atlas.streamlit.app/) (it may take a
+minute to wake up). To run it on your own computer you need Python 3.11 or newer.
+
+**1. Install**
+
+```bash
+git clone https://github.com/sanhae13/us-lobbying-atlas.git
+cd us-lobbying-atlas
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+**2. Start**
+
+```bash
+streamlit run app/streamlit_app.py
+```
+
+The map, graph, words, analysis and data tabs work right away; their data is in the
+repository.
+
+**3. Optional: the Ask tab**
+
+The Ask tab needs a search index (about 120 MB). The easiest way is to let the app download
+the prebuilt one:
+
+```bash
+pip install -r app/requirements.txt
+export LEGMAP_INDEX_URL=https://github.com/sanhae13/us-lobbying-atlas/releases/download/rag-index-v2/rag-index-v2.zip
+export LEGMAP_INDEX_SHA256=b0abb3a35536ce46771056719992d361b4aed99858419e945e88b8a39b6c2bdb
+streamlit run app/streamlit_app.py
+```
+
+On Windows PowerShell, use `$env:LEGMAP_INDEX_URL="..."` instead of `export`. You can also
+build the index yourself (`pip install -r requirements-rag.txt`, then
+`python scripts/10_rag_index.py --out .`, 30-60 minutes on a laptop CPU).
+
+To get written answers, paste your own Claude API key into the Ask tab. The key is used for
+that session only; the app never saves it or reads one from files or environment variables.
+A question costs about $0.03 with Claude Sonnet 5.5 or $0.002 with Claude Haiku 5.5.
+
+To host your own copy on Streamlit Community Cloud, see [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## Data
 
-| Path | Rows | What it is |
-| --- | --- | --- |
-| `data/embeddings/w2v_bill_{2017..2024}.parquet` | 13-19k words each | Word2Vec (skip-gram, 300d, window 10, min_count 5) trained on that year's bill texts (2017-22 from the 2025 project, 2023-24 trained here by `scripts/26` with the same settings). `word`, `count`, `vector` |
-| `data/embeddings/quarterly/w2v_bill_{year}q{1..4}.parquet` | 2.5-6k words each | 32 quarterly Word2Vec models trained here with the same settings (`scripts/17`, `scripts/26`); words used 30+ times in the quarter |
-| `data/embeddings/alignment.npz` | 40 | Orthogonal 300x300 rotations mapping each year and quarter onto the 2022 space (`scripts/18`, `scripts/26`, `legmap.align`) |
-| `data/vectors/firm_year.parquet` | 6,132 | Firm-year vector: mean word vector (that year's bill model) of the firm's LDA lobbying descriptions and issue-code names |
-| `data/vectors/legislator_year.parquet` | 4,349 | Legislator-year vector: mean word vector of the H.R./S. bills they sponsored or cosponsored that year (voting members; `scripts/28`, see `docs/analysis.md` on the 2025 bill-lookup fix) |
-| `data/vectors/bill.parquet` | 56,269 | Bill vector: mean word vector of the bill text (H.R. and S. bills) |
-| `data/meta/firms.csv` | 1,156 | Firms: `firm_id` (our id), name, filings, years. LDA client records grouped by name (`scripts/12`) |
-| `data/meta/firm_sec.csv` | 1,156 | SEC EDGAR match per firm: CIK, ticker, SIC code (1,032 matched, 980 with SIC) |
-| `data/meta/legislators.csv` | 2,266 | Voting members by Congress (115th-118th): bioguide id, name, party, state, chamber |
-| `data/meta/bills.parquet` | 67,300 | Bills and resolutions of the 115th-118th Congress (govinfo BILLSTATUS): title, policy area, latest action, sponsor, CRS summary |
-| `data/meta/issue_codes.csv` | 79 | LDA general issue codes |
-| `data/lda/filings.parquet` | 66,210 | LDA filings of these firms, 2017-2024: registrant, client, period, amount (no lobbyist names) |
-| `data/lda/activities.parquet` | 164,250 | One row per lobbying activity: issue code and description |
-| `data/lda/activity_bills.csv` | 134,587 | Bill numbers found in activity descriptions (`legmap.lda.extract_bills`) |
-| `data/lda/client_firm.csv`, `filing_firm.csv` | 4,198 / 66,210 | LDA client record → `firm_id` (with the grouping rule), filing → `firm_id` |
-| `data/text/lobbying_issues.parquet` | 81,336 | Lobbying descriptions per firm-year-issue code, de-duplicated (for RAG) |
-| `data/graph/edges_firm_bill.csv` | 35,273 | firm → bill (lobbied on), with issue codes |
-| `data/graph/edges_legislator_bill.csv` | 67,289 | legislator → bill (sponsored) |
-| `data/graph/edges_legislator_bill_cosponsor.csv` | 807,442 | legislator → bill (cosponsored, withdrawn ones removed) |
-| `data/graph/edges_firm_legislator.csv` | 521,697 | firm — legislator in a year, `n_bills` = bills the firm lobbied on that the member sponsored or cosponsored |
-| `data/analysis/firm_legislator_cosine.parquet` | 521,697 | the same edges with cosine similarity of the two vectors |
-| `data/analysis/firm_year_connectedness.csv` | 3,331 | firm-year average and bill-weighted average similarity to connected legislators |
+All files in `data/` are derived from public records; raw texts are not included
+([sources](DATA_SOURCES.md)).
 
-Vectors are stored as `fixed_size_list<float16>[300]`. Vectors live in yearly spaces:
-compare a firm, legislator and bill only within the same year.
+| What | Size | Files |
+| --- | --- | --- |
+| Bills of the 115th-118th Congress: title, policy area, sponsor, CRS summary | 67,300 | `data/meta/bills.parquet` |
+| Firms (lobbying clients, with SEC industry codes) | 1,156 | `data/meta/firms.csv`, `firm_sec.csv` |
+| Legislators (voting members, with party and state) | 2,266 | `data/meta/legislators.csv` |
+| Lobbying filings and activities, 2017-2024 | 66,210 filings / 164,250 activities | `data/lda/` |
+| Vectors: bills, firm-years, legislator-years | 56,269 / 6,132 / 4,349 | `data/vectors/` |
+| Word2Vec models: 8 yearly, 32 quarterly, with alignment | 40 | `data/embeddings/` |
+| Graph links: firm-bill, legislator-bill, firm-legislator | 35k / 875k / 522k | `data/graph/` |
+
+Keys: `firm_id` (e.g. `F0187`), `bioguide_id` (member of Congress), `bill_id`
+(`{type}{number}-{congress}`, e.g. `hr748-116`). Vectors are 300-d float16. The full file
+list with columns and notes is in [docs/DATA.md](docs/DATA.md).
 
 ```python
 import numpy as np, pyarrow.parquet as pq
@@ -46,95 +145,26 @@ t = pq.read_table("data/vectors/firm_year.parquet")
 V = np.stack(t.column("vector").to_numpy(zero_copy_only=False)).astype("float32")
 ```
 
-Keys: `firm_id` (`F0001`…, assigned in `scripts/12_lda_firms.py`), `bioguide_id` (Congress member id),
-`bill_id` (`{type}{number}-{congress}`, e.g. `hr41-115`).
+## Repository
 
-## Run the app
+| Folder | Contents |
+| --- | --- |
+| `app/` | Streamlit app |
+| `src/legmap/` | Library: loading, vectors, map, graph, search, analyses |
+| `data/`, `build/` | Published data; prebuilt map coordinates and graph |
+| `scripts/` | Numbered build steps ([how to rebuild](docs/REBUILD.md)) |
+| `notebooks/`, `docs/` | Analysis notebooks, analysis summary, retrieval evaluation, deployment |
+| `tests/` | `pip install -r requirements-dev.txt`, then `pytest` |
 
-```
-python -m venv .venv
-.venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run app/streamlit_app.py
-```
+## Background
 
-the **Issue map** tab shows each year's bills, firms and legislators on one 2D map
-(colour by type, policy area, industry or party; click or search an item to list its nearest
-bills, firms and legislators by 300-d cosine). The **Graph** tab draws the links around any
-firm, legislator, bill, issue code or policy area (one or two steps, filtered by year and link
-type; click a node to re-center), lists the most similar items by text, and finds the shortest
-chain between two firms or legislators through lobbied and sponsored bills. The **Ask** tab
-answers questions from bill summaries, lobbying descriptions and graph links, citing each
-source as [S#] (see below). The **Words** tab lists a word's nearest words in a year or quarter.
-The **Analysis** tab shows four descriptive analyses (event words over time, proximity by
-industry, issues lobbied on, party of linked legislators); see `docs/analysis.md` and `notebooks/`.
+This started as an individual research project in 2025 on firms' lobbying and their ties to
+legislators. The atlas publishes the text and network parts of that work and extends them to
+2024; it also corrects how the 2025 code looked up legislators' bills for 2019-2022
+([details](docs/analysis.md#5-2023-2024-and-a-correction-to-the-2025-legislator-vectors)).
+Firm financial data from the original study is licensed and not included.
 
-Map coordinates are prebuilt in `build/map_coords.parquet`. To rebuild them:
-`pip install umap-learn` then `python scripts/08_map_coords.py --out .`. Bills are laid out with
-UMAP; each firm and legislator is placed at the centre of its 10 most similar bills, after
-removing each type's mean vector (`legmap.vecs.center_by_kind`).
-The knowledge graph is prebuilt in `build/graph/` (`nodes.parquet`, `edges.parquet`). To rebuild it:
-`python scripts/09_graph.py --out . --legislators raw/congress_legislators`, after downloading
-`legislators-current.csv` and `legislators-historical.csv` from
-[unitedstates/congress-legislators](https://github.com/unitedstates/congress-legislators) into that folder.
-They fill in 151 sponsors, cosponsors and non-voting delegates who are missing from `data/meta/legislators.csv`
-(written to `data/meta/legislators_other.csv`).
-The **Ask** tab needs a local search index (about 140 MB, not in git):
+## License
 
-```
-pip install -r requirements-rag.txt
-python scripts/10_rag_index.py --out .     # 30-60 min on a laptop CPU, no API calls
-```
-
-It embeds about 150,000 documents (bill title + CRS summary, split into chunks; lobbying
-issue descriptions) with `BAAI/bge-small-en-v1.5` and searches them two ways, by meaning
-(cosine of embeddings) and by keyword (BM25), merging the two rankings with reciprocal rank
-fusion. For the bills it finds, it adds the sponsor and the lobbying firms from the graph.
-To get a written answer, each user enters their own Claude API key in the tab; the app never
-reads a key from `.env`, environment variables or a local login, and the key is not saved.
-Without a key the tab shows the sources only. A question costs roughly $0.03 with
-Claude Sonnet 5.5 or $0.002 with Claude Haiku 5.5.
-
-Instead of building it, you can point the app at a prebuilt index zip with the environment
-variables `LEGMAP_INDEX_URL` and `LEGMAP_INDEX_SHA256`; it is downloaded on first use. With
-`fastembed` installed the app embeds queries without PyTorch. See `docs/DEPLOY.md`.
-
-Tests: `pip install -r requirements-dev.txt; pytest`.
-
-## Rebuild
-
-Steps 02, 03, 05 and 07 read the original project folder (yearly Word2Vec models, bill
-texts, legislator vectors). Steps 11-16 rebuild everything else from public sources:
-
-```
-python scripts/lda_fetch.py ...                       # LDA.gov filings -> raw/lda/ (see the script)
-python scripts/11_lda_parse.py --out .                # filings, activities, issue codes
-python scripts/12_lda_firms.py --out .                # firm ids
-python scripts/15_bills_govinfo.py --out .            # bills, sponsors, cosponsors (raw/govinfo/BILLSTATUS-*.zip)
-python scripts/13_lda_links.py --out .                # bill numbers in lobbying text, firm-bill links
-python scripts/14_sec_sic.py --out .                  # SEC CIK/SIC; needs SEC_USER_AGENT="name email" in .env
-python scripts/16_lda_vectors.py --src <original folder> --out .   # firm vectors, firm-legislator links, cosine
-python scripts/17_quarterly_w2v.py --src <original folder> --out .   # 24 quarterly models (about 4 min)
-python scripts/18_align.py --out .                    # Procrustes rotations
-python scripts/19_notebooks.py                        # run notebooks/ (requirements-dev.txt)
-python scripts/07_verify.py --src <original folder> --out .
-```
-
-2023-2024 (118th Congress) are added by steps 20-29 from public downloads kept in the
-git-ignored `source/118/` folder:
-
-```
-python scripts/20_fetch_118.py --root .               # govinfo BILLS/BILLSTATUS/BILLSUM, SEC list, congress-legislators
-python scripts/21_lda_fetch_years.py --root . --years 2023 2024   # LDA.gov filings (about 9 h anonymous)
-python scripts/22_match_firms_118.py --root .         # 2023-24 filings of the existing firms
-python scripts/23_tokenize_bills.py --zips "source/118/govinfo/BILLS-118-*.zip" \
-  --billstatus source/118/govinfo/BILLSTATUS-118-hr.zip source/118/govinfo/BILLSTATUS-118-s.zip \
-  --years 2023,2024 --out source/118/tokens_118.parquet   # the 2025 tokenizer (checked by step 24)
-python scripts/25_link_118.py                          # lobbying text, bill references, sponsors, firm-legislator links
-python scripts/26_models_118.py                        # 2023-24 yearly + quarterly Word2Vec, rotations onto 2022
-python scripts/27_vectors_118.py                       # firm, legislator, bill vectors, cosine, connectedness
-python scripts/28_legislators_corrected.py             # 2017-22 legislator vectors with the congress-aware bill lookup
-python scripts/29_merge_118.py --out .                 # write all of it into data/
-```
-
-`CLEANUP_LOG.md` records what each step read, wrote and dropped.
+Code: [MIT](LICENSE). Data in `data/`: CC BY 4.0. Lobbying data comes from LDA.gov; the
+Senate Office of Public Records cannot vouch for data or analyses derived from it.
