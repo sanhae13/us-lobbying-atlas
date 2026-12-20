@@ -124,6 +124,10 @@ V = np.stack(t.column("vector").to_numpy(zero_copy_only=False)).astype("float32"
 
 2025년 기업 로비와 의원 연결에 관한 개인 연구 프로젝트에서 출발했습니다. 그중 텍스트와 네트워크 부분을 공개하고 2024년까지 늘렸으며, 2025년 코드가 2019–22년 의원 법안을 찾던 방식의 오류도 바로잡았습니다([자세히](docs/analysis.md#5-2023-2024-and-a-correction-to-the-2025-legislator-vectors)). 원래 연구의 기업 재무 자료는 라이선스 데이터라 넣지 않았습니다.
 
+## 인용
+
+데이터나 앱을 쓰셨다면 [CITATION.cff](CITATION.cff)로 인용해 주세요(GitHub의 "Cite this repository" 버튼에서 APA, BibTeX 형식을 볼 수 있습니다).
+
 ## 라이선스
 
 코드: [MIT](LICENSE). `data/`의 데이터: CC BY 4.0. 로비 데이터는 LDA.gov에서 가져왔으며, 미 상원 공공기록실(Senate Office of Public Records)은 이를 가공한 데이터나 분석을 보증하지 않습니다.

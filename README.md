@@ -164,6 +164,10 @@ legislators. The atlas publishes the text and network parts of that work and ext
 ([details](docs/analysis.md#5-2023-2024-and-a-correction-to-the-2025-legislator-vectors)).
 Firm financial data from the original study is licensed and not included.
 
+## Citation
+
+If you use this data or app, please cite it with [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button gives APA and BibTeX).
+
 ## License
 
 Code: [MIT](LICENSE). Data in `data/`: CC BY 4.0. Lobbying data comes from LDA.gov; the
