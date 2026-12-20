@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data or app, please cite it as below."
+title: "US Lobbying Atlas (2017-2024)"
+abstract: "Word-embedding issue map, knowledge graph and retrieval data built from U.S. bill texts (115th-118th Congress) and corporate lobbying disclosures."
+type: software
+authors:
+  - alias: "sanhae13"
+repository-code: "https://github.com/sanhae13/us-lobbying-atlas"
+url: "https://us-lobbying-atlas.streamlit.app/"
+license: MIT
+date-released: "2026-12-20"
+keywords:
+  - lobbying
+  - congress
+  - word2vec
+  - knowledge-graph
+  - rag
