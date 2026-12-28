@@ -30,7 +30,8 @@ orbis_cols = {"zscore", "altscore", "ebit", "total_asset", "bvdid", "gvkey", "wo
 
 skip = {"private_patterns.txt", "PRIVATE_NOTES.md", ".env"}
 files = [p for p in out.rglob("*") if p.is_file() and ".git" not in p.parts
-         and not {"source", ".venv", "raw", ".ruff_cache", ".pytest_cache", "__pycache__", "rag", "dist"} & set(p.relative_to(out).parts) and p.name not in skip]
+         and not {"source", ".venv", "raw", ".ruff_cache", ".pytest_cache", "__pycache__", "rag", "dist"} & set(p.relative_to(out).parts) and p.name not in skip
+         and not {out / "build" / "web_cache", out / "web" / "site" / "data"} & set(p.parents)]  # built, never committed
 total = 0
 for p in files:
     mb = size_mb(p); total += mb

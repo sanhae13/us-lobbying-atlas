@@ -13,7 +13,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt pytest ruff
-      - run: ruff check src app tests scripts
+      - run: ruff check src app tests scripts web
       - run: pytest -q
       # release checks: sensitive strings, Orbis columns, file sizes.
       # The original project folder is not in CI, so the vector round-trip check is skipped there.
