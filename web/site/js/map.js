@@ -10,7 +10,7 @@ export const COLORS = {
 };
 const TYPE_COLOR = { bill: "soft", firm: "c2", legislator: "c1" };
 const COLOR_BY = [["bill", "Policy area of bills"], ["firm", "Industry of firms"], ["legislator", "Party of legislators"], ["type", "Type"]];
-const EXAMPLES = [["firm", "THE BOEING COMPANY", 2020], ["firm", "ABBVIE INC.", 2019], ["legislator", "Warren, Elizabeth", 2022], ["bill", "hr748-116", 2020]];
+const EXAMPLES = [["firm", "THE BOEING COMPANY", 2020], ["firm", "ABBVIE INC.", 2019], ["legislator", "Warren, Elizabeth", 2022], ["bill", "hr748-116", 2019]];
 const NAMES = { "THE BOEING COMPANY": "Boeing in 2020", "ABBVIE INC.": "AbbVie in 2019", "Warren, Elizabeth": "Elizabeth Warren in 2022", "hr748-116": "The CARES Act" };
 const DIM = 300, STEP = 5;
 
@@ -244,6 +244,8 @@ export default function open(page) {
     if (fresh) { prepare(); scale = 1; left = top = 0; }
     const hit = id ? find(id) : null;
     chosen = hit ? points.findIndex((p) => p.kind === hit.kind && p.no === hit.no) : -1;
+    // A bill is on the map of one year only, so go there. A firm or member without text in this year is told so
+    if (hit?.kind === "bill" && chosen < 0) return jump(hit);
     if (hit && chosen < 0) { side.replaceChildren(el("h2", {}, about(hit.kind, hit.no).name), el("p", {}, `It has no text in ${year}, so it is not on this map.`), el("button.main", { type: "button", onclick: () => jump(hit) }, "Go to the nearest year that has it")); draw(); }
     else if (chosen < 0) { intro(); draw(); }
     // Titles arrive after the drawing, so the map does not wait for them
