@@ -30,7 +30,8 @@ export async function nearest(year, row, k) {
 }
 
 export default function open(page) {
-  let year = 2020, colorBy = "bill", hidden = new Set(), map = null, points = [], places = [], chosen = -1, near = null, hover = -1, most = STEP, colors = palette(), turn = 0;
+  let year = 2020, colorBy = "bill", hidden = new Set(), map = null, points = [], places = [], chosen = -1, near = null, hover = -1, most = STEP, turn = 0;
+  const colors = palette();
   let frame = [0, 1, 0, 1], scale = 1, left = 0, top = 0, width = 0, height = 0, queued = false;
   const canvas = el("canvas", { tabIndex: 0, role: "img" }), ctx = canvas.getContext("2d");
   const side = el("aside", { ariaLabel: "Details" }), key = el("div.key");
@@ -198,7 +199,6 @@ export default function open(page) {
     e.preventDefault();
   });
   new ResizeObserver(() => { width = canvas.clientWidth; height = canvas.clientHeight; canvas.width = width * devicePixelRatio; canvas.height = height * devicePixelRatio; paint(); }).observe(canvas);
-  matchMedia("(prefers-color-scheme:dark)").addEventListener("change", () => { colors = palette(); draw(); });
   document.fonts.ready.then(draw);
 
   function intro() {

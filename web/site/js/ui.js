@@ -18,7 +18,7 @@ export function el(what, props = {}, ...children) {
 }
 
 export const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-/** Colours as the browser resolves them, because a canvas cannot read light-dark(). */
+/** Colours as the browser resolves them, because a canvas cannot read CSS variables. */
 export function palette() {
   const probe = document.body.appendChild(el("i", { hidden: true })), out = {};
   for (const name of ["bg", "ink", "soft", "line", "accent", "card", "rest", "c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8"]) { probe.style.color = `var(--${name})`; out[name] = getComputedStyle(probe).color; }
