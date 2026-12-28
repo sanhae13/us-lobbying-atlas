@@ -5,6 +5,7 @@ The first test needs only node. The second needs the site's data (sh web/build.s
 import functools
 import http.server
 import json
+import re
 import shutil
 import subprocess
 import threading
@@ -109,3 +110,17 @@ def test_keyword_search_matches(address):
         assert (np.diff(scores[rest]) < 1e-3).all(), q  # best first by rank_bm25's own scores
         if rest and not firms:
             assert scores[rest[0]] > np.sort(np.delete(scores, list(named)))[-1] - 1e-3, q
+
+
+def test_stamp_moves_code_to_a_content_address(tmp_path):
+    from web.stamp import stamp
+    for name in ("index.html", "style.css", "js", "vendor"):
+        src = ROOT / "web/site" / name
+        (shutil.copytree if src.is_dir() else shutil.copyfile)(src, tmp_path / name)
+    page = (tmp_path / "index.html").read_text(encoding="utf-8")
+    first = stamp(tmp_path)
+    for link in re.findall(r'(?:href|src)="(app/[^"]+)"', (tmp_path / "index.html").read_text(encoding="utf-8")):
+        assert link.startswith(f"app/{first}/") and (tmp_path / link).is_file()
+    (tmp_path / "index.html").write_text(page, encoding="utf-8")
+    (tmp_path / "style.css").write_text("body{}")
+    assert stamp(tmp_path) != first

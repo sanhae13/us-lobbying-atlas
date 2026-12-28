@@ -39,6 +39,7 @@ python -m http.server 8123 -d web/site   # http://localhost:8123
 | `site/js/graph.js`, `search.js`, `ask-text.js` | The same rules as `legmap.graph` and `legmap.rag`; `tests/test_web.py` compares them |
 | `site/js/encoder.js` | Worker that turns a question into a vector. The first question downloads about 60 MB, after that the browser keeps it |
 | `site/_headers` | Security and caching rules read by Pages |
+| `stamp.py` | On Cloudflare, copies the code to `site/app/<hash>/` and points `index.html` there, so that nobody gets a new page with an old stylesheet |
 
 On the 172 questions of [retrieval_eval.md](retrieval_eval.md) and the 2017-2024 index, the site's
 search finds a correct document in the top 5 for 0.78 of the known-item questions and in the top 20
