@@ -84,7 +84,7 @@ export default function open(page) {
     }).sort((a, b) => b.n - a.n);
     const named = colored === null ? KINDS.map((k) => [TYPE_COLOR[k], KIND_NAME[k]]) : [...Object.entries(COLORS[colored]).map(([g, c]) => [c, g.replace(/^Mfg: /, "")]), ...(colored === "legislator" ? [] : [["rest", colored === "bill" ? "Other areas, named on the map" : "Other industries"]])];
     key.replaceChildren(
-      el("details", { open: innerWidth > 900 }, el("summary", {}, "Colors and types"), el("ul", {}, named.map(([c, text]) => el("li", {}, el("i", { style: { background: `var(--${c})` } }), text))),
+      el("details", { open: canvas.clientWidth > 900 }, el("summary", {}, "Colors and types"), el("ul", {}, named.map(([c, text]) => el("li", {}, el("i", { style: { background: `var(--${c})` } }), text))),
         el("div.types", {}, KINDS.map((k) => el("label", {}, el("input", { type: "checkbox", checked: !hidden.has(k), onchange: (e) => { e.target.checked ? hidden.delete(k) : hidden.add(k); draw(); } }), el("i.shape", { className: `shape ${k}` }), KIND_NAME[k])))));
     canvas.setAttribute("aria-label", `Map of ${year}: ${num(map.n[0])} bills, ${num(map.n[1])} firms and ${num(map.n[2])} legislators. Use the search box to pick one and read its nearest neighbors.`);
     draw();
