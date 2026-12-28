@@ -24,10 +24,9 @@ main:focus{outline:0}
 
 header{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:20px;height:var(--head);padding-inline:20px;background:var(--bg);border-bottom:1px solid var(--line)}
 .brand{font-size:19px;font-weight:740;letter-spacing:-.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
-.sister{display:grid;padding:6px 18px 7px;border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);font-size:15px;line-height:1.35;text-decoration:none;white-space:nowrap;transition:border-color .2s,color .2s}
-.sister span{font-size:13px;color:var(--soft)}
-.sister b{font-weight:600}.sister b::after{content:" →" / "";color:var(--accent)}
-.sister:hover{border-color:var(--accent);color:var(--accent)}
+.sister{padding:8px 0;color:var(--soft);font-size:13px;text-decoration:none;white-space:nowrap}
+.sister b{font-weight:400;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}.sister::after{content:" →" / ""}
+.sister:hover,.sister:hover b{color:var(--ink);text-decoration-color:currentColor}
 nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav a{padding:10px 14px;border-radius:10px;color:var(--soft);text-decoration:none;white-space:nowrap;font-weight:520}
 nav a:hover{color:var(--ink)}
@@ -180,7 +179,7 @@ td:not(.n){min-width:120px}
   :root{--head:120px}
   header{flex-wrap:wrap;gap:0 14px;align-content:center;justify-content:space-between}
   nav{order:3;flex:1 0 100%;margin:0 -16px;padding-inline:10px}nav a{padding-block:9px}
-  .sister{padding:4px 12px 5px;font-size:14px;border-radius:14px}.sister span{font-size:12px}.brand{font-size:17px}
+  .sister{font-size:12px}.brand{font-size:17px}
   section:is(.map,.graph){display:block;height:auto}
   .stage{height:calc(100dvh - var(--head) - 96px);min-height:440px}.graph .stage{height:auto}.graph .figure{flex:none;height:max(460px,64dvh)}
   aside{border-left:0;border-top:1px solid var(--line);overflow:visible;padding:20px 16px 48px}
