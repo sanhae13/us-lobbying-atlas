@@ -6,7 +6,7 @@ type: software
 authors:
   - alias: "sanhae13"
 repository-code: "https://github.com/sanhae13/us-lobbying-atlas"
-url: "https://us-lobbying-atlas.streamlit.app/"
+url: "https://lobby-atlas.xsellem.com/"
 license: MIT
 date-released: "2026-12-20"
 keywords:

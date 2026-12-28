@@ -48,6 +48,8 @@ with st.sidebar:
         "effects.</div>", unsafe_allow_html=True)
 
 st.title("US Lobbying Atlas")
+st.info("The atlas has moved to **[lobby-atlas.xsellem.com](https://lobby-atlas.xsellem.com/)**. It opens faster and never sleeps. "
+        "This older version is no longer updated.")
 st.caption(f"U.S. bills (115th-118th Congress) and corporate lobbying, 2017-2024, "
            f"placed in yearly word-vector spaces. Showing **{year}**; open the ☰ menu at the top "
            "left to change the year and read how links are made.")
